@@ -1,82 +1,80 @@
 # Doku_Generator
 
-A small command-line tool that generates a Markdown `TypesPublisher` page from a local
-[Mindustry](https://github.com/Anuken/Mindustry) source checkout, with per-type, per-language
-YAML translations for the type and field Javadoc.
+English | [Chinese](README_zh_CN.md)
 
-The legacy MediaWiki publishers are still kept compiling in `dokugen.publisher`, but they
-no longer upload anything; the new Types pipeline is the only CLI path.
+Doku_Generator reads a local Mindustry source checkout and writes one Markdown
+`TypesPublisher` page for a chosen language. Type and field Javadoc are translated through
+per-type YAML files.
 
 ## Requirements
 
-- JDK 21 (the project is compiled with a Java 21 toolchain; Gradle wrapper 9.3.1)
-- The latest Mindustry (MDT) source code prepared in a sibling directory of this project (default: `../Mindustry`). 请在项目同级目录下自备最新 Mindustry（MDT）源代码。
-- Network access on the first automatic Mindustry jar build (Gradle dependencies)
+- JDK 21
+- The latest Mindustry (MDT) source code in a sibling directory of this project
+  (default: `../Mindustry`)
+- Network access for the first Gradle and Mindustry builds
 
-## Commands
+No Mindustry jar is stored in this repository.
+
+## Build and run
 
 Run from the project root. On Windows use `gradlew.bat` instead of `./gradlew`.
 
 ```text
-# Add a language: creates translations/<lang>/_ui.yaml plus one YAML for every type
+# Add a language: creates translations/<lang>/_ui.yaml and one YAML per type
 ./gradlew run --args="lang add zh_CN"
 
-# Generate the single Markdown page for a language
+# Generate one Markdown page for a language
 ./gradlew run --args="generate --lang zh_CN"
 
-# Generate English (default; no markers, no translation files needed)
+# Generate English (the default; uses the source Javadoc directly)
 ./gradlew run --args="generate --lang en"
 
-# Select another source checkout / output file / prebuilt jar
+# Select a source checkout, output file, or prebuilt jar
 ./gradlew run --args="generate --lang zh_CN --src ../Mindustry --out output/TypesPublisher.zh_CN.md"
 ./gradlew run --args="generate --lang zh_CN --jar ../Mindustry/desktop/build/libs/Mindustry.jar"
 
-# Force the Mindustry Gradle build even when the existing jar looks current
+# Force the Mindustry jar build
 ./gradlew run --args="generate --lang zh_CN --rebuild"
 
-# List known languages
+# List available languages
 ./gradlew run --args="lang list"
 ```
 
-`generate` options:
+The first Gradle compile builds the Mindustry desktop jar from the sibling source when
+`../Mindustry/desktop/build/libs/Mindustry.jar` does not exist. The generator reuses that
+jar and rebuilds it when it is older than the Mindustry sources. The tool does not leave
+edits in the Mindustry source tree; generated build metadata is restored after jar builds.
+
+### `generate` options
 
 | option | default | meaning |
 | --- | --- | --- |
-| `--lang <code>` | `en` | page language; `en` always uses the English source Javadoc |
+| `--lang <code>` | `en` | page language; `en` uses the English source Javadoc |
 | `--src <dir>` | `../Mindustry` | Mindustry repository root or its `core/src` directory |
 | `--out <file>` | `output/TypesPublisher.<lang>.md` | Markdown output file |
-| `--jar <file>` | auto | use an already built Mindustry fat jar and skip Gradle |
-| `--rebuild` | off | force the automatic Mindustry jar build |
+| `--jar <file>` | auto | use an already built Mindustry fat jar and skip the jar build |
+| `--rebuild` | off | force the Mindustry jar build |
 | `--help` | | show help |
 
-The Mindustry jar is rebuilt automatically when it is missing or older than the checked-in
-sources. If `../Mindustry/desktop/build/libs/Mindustry.jar` does not exist yet, the first
-Gradle compile builds it from the sibling source automatically (`prepareMindustryJar`). The
-build is incremental, so later runs are usually fast. The generator itself does not edit
-Mindustry sources. Mindustry's annotation processor normally updates
-`annotations/src/main/resources/classids.properties` during a build; both the Gradle
-bootstrap and the runtime extractor snapshot and restore that build-generated change (the
-runtime extractor also restores other tracked files that became newly dirty in a git
-checkout) after Gradle finishes.
+## Output
 
-## Generated Markdown
+One file is written per run: `output/TypesPublisher.<lang>.md`. The `output/` directory is
+ignored by git.
 
-One file per run: `output/TypesPublisher.<lang>.md`. The `output/` directory is ignored by git.
-
-- Top comment records the Mindustry commit and clean/dirty state and the output language.
-- Contents list, then one section per type, sorted by type name.
-- Each section has the direct superclass, the class Javadoc, and a field table
-  (`name`, `type`, `default`, `description`).
-- `--lang en` uses the English source Javadoc and adds no fallback markers.
-- For other languages, a missing translation falls back to the English source with a visible
-  `*(Untranslated)*`-style marker. If the English source changed after the translation was
-  made, the page falls back to the new English text and marks it `*(Needs update)*`.
-- Structural labels (`Types`, `Fields`, `Untranslated`, ...) come from
-  `translations/<lang>/_ui.yaml`; missing labels fall back to English.
+- The file header records the Mindustry commit, clean/dirty state, and output language.
+- A contents list is followed by one section per type, sorted by type name.
+- Each section contains the direct superclass, the class Javadoc, and a field table with
+  name, type, default value, and description.
+- `--lang en` uses the English source Javadoc and adds no translation markers.
+- Other languages fall back to the English source with a visible `*(Untranslated)*` marker
+  when no translation exists, or with `*(Needs update)*` when the English source changed
+  after the translation was made.
+- Structural labels (`Types`, `Fields`, `Untranslated`, and others) come from
+  `translations/<lang>/_ui.yaml` and fall back to English when missing.
 
 ## Translation files
 
-`translations/<lang>/<package/path>/<Type>.yaml` is one type per file:
+`translations/<lang>/<package/path>/<Type>.yaml` contains one type:
 
 ```yaml
 schema: 1
@@ -84,13 +82,13 @@ type: "mindustry.type.Item"
 doc:
   source: "Base class for all items."
   sourceHash: "sha256:..."
-  translation: "所有物品的基类。"
+  translation: "Base class for item content."
   translationHash: "sha256:..."
 fields:
   health:
     source: "Health value."
     sourceHash: "sha256:..."
-    translation: "生命值"
+    translation: "Health."
     translationHash: "sha256:..."
 removed:
   oldField:
@@ -100,66 +98,49 @@ removed:
     translationHash: "..."
 ```
 
-For translators:
-
-- Only edit a `translation` value. Leave `source`, `sourceHash`, and `translationHash` alone.
-- Leave `translation` empty until you have a translation. On the next `generate`, the tool
-  sees the changed translation text, records `translationHash`, and updates `sourceHash` so
-  the new translation is shown as current.
-- `source` and `sourceHash` are maintained by the tool. `sourceHash` is the hash of the
-  source the translation was made from; it is not bumped when the source changes, which is
-  what makes outdated translations detectable. `sourceHash` is computed from normalized raw
-  Javadoc text (whitespace/reflowing is ignored).
-- If a field is removed from the source, its entry moves to `removed` in the same file and
-  is restored if the field comes back. If a whole type is removed, its file moves under
-  `<lang>/_removed/` and is restored the same way.
-- Files use UTF-8 and LF. Keys are stable (`type` + field name), so fields can be added or
-  removed without line-alignment problems. Writing is deterministic and only rewrites files
-  whose content changed.
-
-`_ui.yaml` has the same small source/translation structure for labels:
+`_ui.yaml` uses the same source/translation structure for page labels:
 
 ```yaml
 schema: 1
 strings:
   title:
     source: "Types"
-    translation: "类型"
+    translation: "Type Reference"
 ```
 
-`lang add <code>` creates the language directory, `_ui.yaml`, and all current type files in
-one command. `generate` synchronizes every existing language before rendering the requested
-one, so one run after a Mindustry upgrade updates all translation bases and marks only the
-entries that actually changed.
+### Translation workflow
 
-See [`translations/README.md`](translations/README.md) for a short translator-oriented guide
-(in Chinese).
+- To add a language, run `lang add <code>`. This creates the language directory, `_ui.yaml`,
+  and a YAML file for every current type.
+- Edit only the `translation` values in the YAML files. `source`, `sourceHash`, and
+  `translationHash` are managed by the tool.
+- Leave `translation` empty until a translation is available. On the next `generate`, the
+  tool detects the changed translation text and records the current source as its base.
+- `sourceHash` is the hash of the source the translation was made from. It is not changed
+  when the source changes, which makes outdated translations detectable. Whitespace and
+  Javadoc reflowing are ignored when computing it.
+- When a field is no longer present in the source, its entry moves to the `removed` map of
+  the same YAML file. A type that leaves the source is moved under `<lang>/_removed/`. Both
+  are restored if they appear in the source again.
+- Files use UTF-8 and LF. Keys are stable (`type` plus field name), and writing is
+  deterministic; only files whose content changed are rewritten.
+- `lang add <code>` creates the full skeleton in one command. `generate` synchronizes every
+  existing language before rendering the requested language, so one run after a Mindustry
+  update marks only entries whose source actually changed.
 
-## How defaults and types are found
+## How it works
 
-- Types are read from `<src>/core/src` with JavaParser. The scope is the old TypesPublisher
-  scope: `Content`, `Effect`, `Ability`, `BulletType`, `Weapon`, `Weather`, `DrawBlock` and
-  their subclasses. Only type Javadoc and fields are generated (no methods).
-- The old field filters are preserved: private/static/protected/final fields, unsupported
-  field types, generic types other than `Seq`/`Set`, lambda initializers, and `id`/`lastConfig`
-  are skipped.
-- Field defaults prefer the runtime value. The tool builds/reuses the Mindustry desktop fat
-  jar and runs a mock headless bootstrap in a child JVM to instantiate each type and read
-  field values. If a type cannot be instantiated, that field's default falls back to the
-  source initializer. The child run is cached under `build/cache/`.
-
-## Legacy code
-
-- Wiki upload/update code and jwiki/okhttp usage are removed.
-- Blocks/Items/Liquids/Units/Statuses/Map publishers keep their MediaWiki text-generation
-  methods and still compile, but their `publish()` methods no longer upload or write to a
-  wiki. They are not called by the new CLI.
-- The old `locale/*.properties` files were generated wiki text, not translation data, and
-  have been removed.
-- No Mindustry jar is stored in this repository. The legacy classes and the runtime extractor
-  compile against the jar produced from the sibling Mindustry source; if that jar is missing,
-  `prepareMindustryJar` builds it during Gradle compilation. The Types scanner and renderer do
-  not use Mindustry classes at compile time.
+- Types are read from `<src>/core/src` with JavaParser. The type set consists of `Content`,
+  `Effect`, `Ability`, `BulletType`, `Weapon`, `Weather`, `DrawBlock`, and their subclasses.
+  Only type Javadoc and fields are generated; methods are not included.
+- Fields are skipped when they are private, static, protected, or final; when they use
+  unsupported types such as `Texture` or `Consume`; when they use a generic type other than
+  `Seq` or `Set`; when their initializer contains a lambda; or when they are named `id` or
+  `lastConfig`.
+- Default values prefer runtime values. The tool builds or reuses the Mindustry desktop
+  jar, then starts a mock headless bootstrap in a child JVM to instantiate each type and
+  read field values. If a type cannot be instantiated, that field's default falls back to
+  the source initializer. The child run is cached under `build/cache/`.
 
 ## Tests
 
@@ -167,5 +148,5 @@ See [`translations/README.md`](translations/README.md) for a short translator-or
 ./gradlew test
 ```
 
-The tests cover Javadoc-to-Markdown conversion, type scanning and the legacy field rules,
-YAML round-tripping, translation sync/stale/archive behavior, and Markdown rendering.
+The test suite covers Javadoc-to-Markdown conversion, type scanning, the field filters,
+YAML round-tripping, translation synchronization, and Markdown rendering.
