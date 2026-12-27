@@ -1,0 +1,70 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawFlame"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  flameColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameRadius:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameRadiusIn:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameRadiusInMag:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameRadiusMag:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameRadiusScl:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameX:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flameY:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightAlpha:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightRadius:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightSinMag:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightSinScl:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

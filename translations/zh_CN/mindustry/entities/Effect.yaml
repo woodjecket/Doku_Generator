@@ -1,0 +1,50 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.Effect"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  baseRotation:
+    source: "Amount added to rotation"
+    sourceHash: "sha256:639eb4d1d9d625fe90825b019172f88a014395d92c42397ed06e461d8ee8c718"
+    translation: ""
+    translationHash: ""
+  clip:
+    source: "Clip size."
+    sourceHash: "sha256:2e6737a3b3dc91d486b4d0d3ff04f8585741ae3ef21a8983648166a1670f6bf8"
+    translation: ""
+    translationHash: ""
+  followParent:
+    source: "If true, parent unit is data are followed."
+    sourceHash: "sha256:fbcd3c4e6f17a83e304f7396aa6352cadb2bfa004bd17f417502039b28385acf"
+    translation: ""
+    translationHash: ""
+  layer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  layerDuration:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lifetime:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  rotWithParent:
+    source: "If this and followParent are true, the effect will offset and rotate with the parent's rotation."
+    sourceHash: "sha256:6a1888cd15ca017916fe376cba6c1cb88ba7b29720b07c08ab26d6f5c20959ff"
+    translation: ""
+    translationHash: ""
+  startDelay:
+    source: "Time delay before the effect starts"
+    sourceHash: "sha256:7b068c9ebacf2eca8e26f0009adf149a4ca8aeb021adf9e47f96fd2f9442695e"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,30 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.defense.Door"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  chainEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  closefx:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  doorSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  openfx:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

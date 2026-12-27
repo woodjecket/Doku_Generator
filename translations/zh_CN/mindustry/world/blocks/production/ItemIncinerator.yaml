@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.ItemIncinerator"
+doc:
+  source: "Incinerator that accepts only items and optionally requires a liquid, e.g. slag."
+  sourceHash: "sha256:dec52b71c1565990b8526409801869c8a7ee672b537020b7d2e3232c2b97aabc"
+  translation: ""
+  translationHash: ""
+fields:
+  effect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  effectChance:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,85 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.effect.WaveEffect"
+doc:
+  source: "Effect that renders a basic shockwave."
+  sourceHash: "sha256:05e4311055a8c853b5562e0f8860f4b77940b502e9557ba28fc2848fc31b2958"
+  translation: ""
+  translationHash: ""
+fields:
+  colorFrom:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  colorTo:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  interp:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightInterp:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightOpacity:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightScl:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  offsetX:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  offsetY:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  rotation:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  sides:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  sizeFrom:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  sizeTo:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  strokeFrom:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  strokeTo:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

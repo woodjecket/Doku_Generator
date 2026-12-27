@@ -1,0 +1,85 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.GenericCrafter"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  craftEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  craftTime:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  drawer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  dumpExtraLiquid:
+    source: "if true, crafters with multiple liquid outputs will dump excess when there's still space for at least one liquid type"
+    sourceHash: "sha256:b2222c93641ae0f758ce6a15eb7152ca209f532a10b27b7bc4780220e61eddc8"
+    translation: ""
+    translationHash: ""
+  ignoreLiquidFullness:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  legacyReadWarmup:
+    source: "Only used for legacy cultivator blocks."
+    sourceHash: "sha256:a66d8131e0a09e93a262cc9e519b5efbeb8e28e6ba7dbaf11094bd7e0f57bbd4"
+    translation: ""
+    translationHash: ""
+  liquidOutputDirections:
+    source: "Liquid output directions, specified in the same order as outputLiquids. Use -1 to dump in every direction. Rotations are relative to block."
+    sourceHash: "sha256:2b86c6f1fe95d1a27832db48ecebfd5d64aafe54a0229cd3cc227bee652201d9"
+    translation: ""
+    translationHash: ""
+  outputItem:
+    source: "Written to outputItems as a single-element array if outputItems is null."
+    sourceHash: "sha256:098d195248f543fb7a0699d238f65ecabd7ad9f0526dfc558fc927b5d13fbf5f"
+    translation: ""
+    translationHash: ""
+  outputItems:
+    source: "Overwrites outputItem if not null."
+    sourceHash: "sha256:88aef536243cc04a9a4c4bd268ee284e94ba036a16db0c640789d4594736c736"
+    translation: ""
+    translationHash: ""
+  outputLiquid:
+    source: "Written to outputLiquids as a single-element array if outputLiquids is null."
+    sourceHash: "sha256:83ee3d0c0b9ec1794fdb8c2d12c488550b7d4f2e9105a6dcd7618371fc834af8"
+    translation: ""
+    translationHash: ""
+  outputLiquids:
+    source: "Overwrites outputLiquid if not null."
+    sourceHash: "sha256:4255d27514a5b09571b6e2bf75a5f0c97542925fef131eead2f628131fa812d7"
+    translation: ""
+    translationHash: ""
+  updateEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  updateEffectChance:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  updateEffectSpread:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  warmupSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

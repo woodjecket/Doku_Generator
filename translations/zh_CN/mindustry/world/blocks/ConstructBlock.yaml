@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.ConstructBlock"
+doc:
+  source: "A block in the process of construction."
+  sourceHash: "sha256:46e758ba9cc81e84a30a8418004d4ad97262bb1f98e44bf32919141e54745444"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

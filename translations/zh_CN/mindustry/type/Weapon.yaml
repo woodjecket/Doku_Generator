@@ -1,0 +1,355 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.Weapon"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  activeSound:
+    source: "sound looped when shooting"
+    sourceHash: "sha256:fbb80a31abb7c6158c334b16c2ea8a01f414d53572341bfb3ab3742854a84683"
+    translation: ""
+    translationHash: ""
+  activeSoundVolume:
+    source: "volume of active sound"
+    sourceHash: "sha256:b0eb445951157af5158f7dc4bb245b77027d2ba7b7966eaa24f0aab8d794521d"
+    translation: ""
+    translationHash: ""
+  aiControllable:
+    source: "whether this weapon can be automatically aimed by the unit"
+    sourceHash: "sha256:693c53345e81c7228536600fbf1c172c7165154c797bab7b130da9b0062618e7"
+    translation: ""
+    translationHash: ""
+  aimChangeSpeed:
+    source: "Speed at which the turret can change its bullet \"aim\" distance. This is only used for point laser bullets."
+    sourceHash: "sha256:419b13921f9e1d7012f0a13fcf2d7b127ebc29b1f2833245fe6b831d06c5fc5b"
+    translation: ""
+    translationHash: ""
+  alternate:
+    source: "whether to shoot the weapons in different arms one after another, rather than all at once; only valid when mirror = true"
+    sourceHash: "sha256:0ddfcd874b1a4b3e302498fdd30f77c18c0308c6e5714d893b6a11d2bc3d21fa"
+    translation: ""
+    translationHash: ""
+  alwaysContinuous:
+    source: "whether this weapon uses continuous fire without reloading; implies continuous = true"
+    sourceHash: "sha256:8277453104497effd439343f44ca4768671053ab67da10fa19660fcd0a4451c5"
+    translation: ""
+    translationHash: ""
+  alwaysShooting:
+    source: "whether this weapon is always shooting, regardless of targets ore cone"
+    sourceHash: "sha256:06fcb0edb361fe0304a221190f728d6f36d2bf34a04bc7b9be77dcdb2b2262d4"
+    translation: ""
+    translationHash: ""
+  autoTarget:
+    source: "whether to automatically target relevant units in update(); only works when controllable = false."
+    sourceHash: "sha256:c48ececf79cba7c1da5f3ab722b2191bf6d68381c8a21c8251e5e2e8fd7be05f"
+    translation: ""
+    translationHash: ""
+  baseRotation:
+    source: "rotation at which this weapon starts at."
+    sourceHash: "sha256:221fbdda4518904841b8dcea24a8ef603387c780a5edf89f4f6aeb6b024cf98b"
+    translation: ""
+    translationHash: ""
+  bullet:
+    source: "bullet shot"
+    sourceHash: "sha256:421f0d9fa2a49f5aef2f2216eaa395a8759a13fee8d294f359e12b8ddd4fd3e0"
+    translation: ""
+    translationHash: ""
+  chargeSound:
+    source: "sound used for weapons that have a delay"
+    sourceHash: "sha256:930635adfa083553d52ff96751e0b04f7a108ef8fde1b45841a29564290472e3"
+    translation: ""
+    translationHash: ""
+  continuous:
+    source: "whether to hold the bullet in place while firing; it will still require reload."
+    sourceHash: "sha256:12b52a274d1af96f1f04694d1761c9615db89306608fd2b440078d6a0566160f"
+    translation: ""
+    translationHash: ""
+  controllable:
+    source: "whether this weapon can be aimed manually by players"
+    sourceHash: "sha256:a8a06904857aa4f1cacc10b43f25e7bc8d3b9d8c6fe94edef9b0f83aaae03888"
+    translation: ""
+    translationHash: ""
+  cooldownTime:
+    source: "ticks to cool down the heat region"
+    sourceHash: "sha256:7065625e204a05cc5643394662e7070e72148e846ba925fb58cef2eee0e64789"
+    translation: ""
+    translationHash: ""
+  display:
+    source: "whether weapon should appear in the stats of a unit with this weapon"
+    sourceHash: "sha256:2c219a354c3d01a69a0aa3cd7e8c0f9ccadb8498f2dc63df6a2f7074fb4ff423"
+    translation: ""
+    translationHash: ""
+  ejectEffect:
+    source: "shell ejection effect"
+    sourceHash: "sha256:fdc4ad3b391e67a8e13b82768865c5952612c29345b9a8d6d855970cad83a0d3"
+    translation: ""
+    translationHash: ""
+  extraLife:
+    source: "extra lifetime that is added as a fraction"
+    sourceHash: "sha256:e1e9cdf189e4fd81b00bef6c63aa58f384420cf08caa9acfd9c57aeb32fe3233"
+    translation: ""
+    translationHash: ""
+  extraVelocity:
+    source: "extra velocity that is added as a fraction"
+    sourceHash: "sha256:5adc10a5a41feced23ff80801cd0b77a991a835f6a8f1b12781a654459efc006"
+    translation: ""
+    translationHash: ""
+  flipSprite:
+    source: "whether to flip the weapon's sprite when rendering. internal use only - do not set!"
+    sourceHash: "sha256:1c4c32ab5def9f9d8fddbb6baa5c3d1848cd5a8d989926b6b1a327caeff8c324"
+    translation: ""
+    translationHash: ""
+  heatColor:
+    source: "heat region tint"
+    sourceHash: "sha256:e471c4627f5c882aea1aa4236114feab74a2a50fa08ab06db33e0e3900ad9ff8"
+    translation: ""
+    translationHash: ""
+  ignoreRotation:
+    source: "whether shooter rotation is ignored when shooting."
+    sourceHash: "sha256:c6f185ad2222452548f7c77c34c9d56c73a1f13ac42781d3e04aef6160cea103"
+    translation: ""
+    translationHash: ""
+  inaccuracy:
+    source: "inaccuracy of degrees of each shot"
+    sourceHash: "sha256:6a5fe9e16780db31e296393d51dcd1f1382f511dfbac6849b50b02290b222933"
+    translation: ""
+    translationHash: ""
+  initialShootSound:
+    source: "sound used when this weapon first fires; for continuous weapons only"
+    sourceHash: "sha256:cab72ab2ed7125a3424e2067af01f2cd08e496ee3067276a3113723e5a12054e"
+    translation: ""
+    translationHash: ""
+  layerOffset:
+    source: "draw Z offset relative to the default value"
+    sourceHash: "sha256:2d8272f9c805b80bdcacd7b3f8dcb6adb53719982fca735ed180e7240c747947"
+    translation: ""
+    translationHash: ""
+  lifeRnd:
+    source: "fraction of lifetime that is random"
+    sourceHash: "sha256:a95e8efc26ecab5aba154f424b9412b0c2f5529293ca821b917cdd65e5b92c57"
+    translation: ""
+    translationHash: ""
+  linearWarmup:
+    source: "If true, shoot warmup is linear instead of a curve."
+    sourceHash: "sha256:9c4f456fb47f0270907eceeb24562d308121233409b00804308167ff9beaf099"
+    translation: ""
+    translationHash: ""
+  maxShootVelocity:
+    source: "max velocity at which this weapon to shoot. -1 to disable the limit."
+    sourceHash: "sha256:13db714e17a72813226a3dd5ce8c59d489515ae1087491adb5801b0f72720d4d"
+    translation: ""
+    translationHash: ""
+  minShootVelocity:
+    source: "min velocity required for this weapon to shoot. -1 to disable the limit."
+    sourceHash: "sha256:6791148c2f2253f730edaacfea7c94470c1a001c07089e9406768ce534b15e8f"
+    translation: ""
+    translationHash: ""
+  minWarmup:
+    source: "minimum weapon warmup before firing (this is not linear, do NOT use 1!)"
+    sourceHash: "sha256:c36d476c0f6f900a9a78b6c244bd36895e38e9eefa8313e76eed8c41ab99718f"
+    translation: ""
+    translationHash: ""
+  mirror:
+    source: "whether to create a flipped copy of this weapon upon initialization. default: true"
+    sourceHash: "sha256:bac415171a7832468e11849434712a383526cea7a7da34177e9de20a84690a9c"
+    translation: ""
+    translationHash: ""
+  name:
+    source: "displayed weapon region"
+    sourceHash: "sha256:1bd83faa5b272119578292be2a9f011016657436400f6bfc990a198ee0edd66a"
+    translation: ""
+    translationHash: ""
+  noAttack:
+    source: "If true, this weapon cannot be used to attack targets."
+    sourceHash: "sha256:797a2bd5aa5e851d61f143f26c6dfb749f3ec71a81b37b798f4f2fa6b6d8a95b"
+    translation: ""
+    translationHash: ""
+  otherSide:
+    source: "internal value used for alternation - do not change!"
+    sourceHash: "sha256:0f1ff06668c93b9f4ee5ff09e2cb50652f6ea75630aea84e32448f461cd1afce"
+    translation: ""
+    translationHash: ""
+  parentizeEffects:
+    source: "should the shoot effects follow the unit (effects need followParent set to true for this to work)"
+    sourceHash: "sha256:8cbbcd6cb8c92cbcecbb0d6f9272d535b3afaac43176ff82dc88aefde6c574ba"
+    translation: ""
+    translationHash: ""
+  parts:
+    source: "extra animated parts"
+    sourceHash: "sha256:b228a687f62dd18787746c0eb972e823bc504be4fe54674d1d86a636bbe93141"
+    translation: ""
+    translationHash: ""
+  predictTarget:
+    source: "whether to perform target trajectory prediction"
+    sourceHash: "sha256:576795f6415266f727fddebf3b394300bbd840779db9a9a71f967c56e2a3f733"
+    translation: ""
+    translationHash: ""
+  recoil:
+    source: "visual weapon knockback."
+    sourceHash: "sha256:c4824ba739ebd37f377fdef4c4be84ca8a768494c7a2c297fe783f4fc25c2ae0"
+    translation: ""
+    translationHash: ""
+  recoilPow:
+    source: "power curve applied to visual recoil"
+    sourceHash: "sha256:dfcdabdca925a2f96214922746a434c08cade47ab7b4221515e853a231d9d45e"
+    translation: ""
+    translationHash: ""
+  recoilTime:
+    source: "time taken for weapon to return to starting position in ticks. uses reload time by default"
+    sourceHash: "sha256:8c87bd9e34fa5d7f81aed1001117b3693965c75bed3c2954d63f14665e4081bb"
+    translation: ""
+    translationHash: ""
+  recoils:
+    source: "Number of additional counters for recoil."
+    sourceHash: "sha256:b6c426fc5e8d955c9c971b55f6bc098ac42a2f3e1333bc30ae89c38f19284cef"
+    translation: ""
+    translationHash: ""
+  reload:
+    source: "weapon reload in frames"
+    sourceHash: "sha256:ab2ba6ca14a89c6d17348f275eda16872288445d67af8fbc17b6ac9707b2de18"
+    translation: ""
+    translationHash: ""
+  rotate:
+    source: "whether to rotate toward the target independently of unit"
+    sourceHash: "sha256:f3c3f2d1ea6d8b2f10608753fe90b5f2db3d37ec122131300bf46284038630e5"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: "rotation speed of weapon when rotation is enabled, in degrees/t"
+    sourceHash: "sha256:f2f2606bd3dcd6bde1798a5871ae1389b512e2725881d9aacee78e4092dc4dab"
+    translation: ""
+    translationHash: ""
+  rotationLimit:
+    source: "Cone in which the weapon can rotate relative to its mount."
+    sourceHash: "sha256:3944a362d946c79329bd04a454050c1d58eb08318eaddc22084d5c87ad2b910b"
+    translation: ""
+    translationHash: ""
+  shadow:
+    source: "radius of shadow drawn under the weapon; <0 to disable"
+    sourceHash: "sha256:96814252a0ce953aa6a18fb5b280f52b24c6cad96dac12b34d108b5def96ab91"
+    translation: ""
+    translationHash: ""
+  shake:
+    source: "intensity and duration of each shot's screen shake"
+    sourceHash: "sha256:e73a88f5d91e09cc2e0356443326314be23a2253ec4d095577216368532600bd"
+    translation: ""
+    translationHash: ""
+  shoot:
+    source: "pattern used for bullets"
+    sourceHash: "sha256:3ef5cf6b8a200fead34470511f4eef1b7ab2d11ff1d9af3f8d2930875ddd2e06"
+    translation: ""
+    translationHash: ""
+  shootCone:
+    source: "The half-radius of the cone in which shooting will start."
+    sourceHash: "sha256:204bad4b0f346b2df5492a981d3becc19acc5cdb7588ad20d99985ca115dcd76"
+    translation: ""
+    translationHash: ""
+  shootOnDeath:
+    source: "whether this weapon should fire when its owner dies"
+    sourceHash: "sha256:44462ef63ed5d1eff66d0f92b0a27f8cc62c5a126b0d711b1a0dd0f84ac68fbf"
+    translation: ""
+    translationHash: ""
+  shootOnDeathEffect:
+    source: "If not null and shootOnDeath == true, overrides the weapon's shoot effect only when its owner dies."
+    sourceHash: "sha256:9a88d4a121a9ce5b082e2e9e63d70a3508fe3bf7947364ee7700a856d834d549"
+    translation: ""
+    translationHash: ""
+  shootSound:
+    source: "sound used for shooting"
+    sourceHash: "sha256:6604afb263f420d3187b00d2e73c4696469ce863a4e239086db48e8056626fc2"
+    translation: ""
+    translationHash: ""
+  shootSoundVolume:
+    source: "volume of the shoot sound"
+    sourceHash: "sha256:db647feb5472facf5e444b4e1b4a155317f0ae726a6c47c0a03718fd801a63ba"
+    translation: ""
+    translationHash: ""
+  shootStatusDuration:
+    source: "status effect duration when shot"
+    sourceHash: "sha256:221bc00fcd53e10db7bc4c0fcd26524da47eebd5b71bd131364eca310bdbb139"
+    translation: ""
+    translationHash: ""
+  shootWarmupSpeed:
+    source: "lerp speed for shoot warmup, only used for parts"
+    sourceHash: "sha256:e3bc6d93739bc7f26fa312e757a83248da59aa38e0ab5b490f0a241b1b2b5d45"
+    translation: ""
+    translationHash: ""
+  shootX:
+    source: "projectile/effect offsets from center of weapon"
+    sourceHash: "sha256:4d9659dac16ee8159501d58c8f6040471c2c3f1013b4509940fbbee3045f06d7"
+    translation: ""
+    translationHash: ""
+  shootY:
+    source: "projectile/effect offsets from center of weapon"
+    sourceHash: "sha256:4d9659dac16ee8159501d58c8f6040471c2c3f1013b4509940fbbee3045f06d7"
+    translation: ""
+    translationHash: ""
+  showStatSprite:
+    source: "Whether to show the sprite of the weapon in the database."
+    sourceHash: "sha256:707c26871f163cf6f4f0d6fe396b568bd30ae59472b631a0cc30bbaddbbf3199"
+    translation: ""
+    translationHash: ""
+  smoothReloadSpeed:
+    source: "lerp speed for shoot warmup, only used for parts"
+    sourceHash: "sha256:e3bc6d93739bc7f26fa312e757a83248da59aa38e0ab5b490f0a241b1b2b5d45"
+    translation: ""
+    translationHash: ""
+  soundPitchMax:
+    source: "random sound pitch range"
+    sourceHash: "sha256:b07d02ded4c20462e308b7f4d55bc695560abf0a2957e88e73dc18d15b3c7ff3"
+    translation: ""
+    translationHash: ""
+  soundPitchMin:
+    source: "random sound pitch range"
+    sourceHash: "sha256:b07d02ded4c20462e308b7f4d55bc695560abf0a2957e88e73dc18d15b3c7ff3"
+    translation: ""
+    translationHash: ""
+  targetInterval:
+    source: "ticks to wait in-between targets"
+    sourceHash: "sha256:7690ba54d261e46e37c2e6bd14e916911bef56ee73acb231262a50be3f5085ad"
+    translation: ""
+    translationHash: ""
+  targetSwitchInterval:
+    source: "ticks to wait in-between targets"
+    sourceHash: "sha256:7690ba54d261e46e37c2e6bd14e916911bef56ee73acb231262a50be3f5085ad"
+    translation: ""
+    translationHash: ""
+  top:
+    source: "whether to draw the outline on top."
+    sourceHash: "sha256:7d80df89c17883927e51b7a2dd7a8237aad6e82403f1b8e979973df6f79efc78"
+    translation: ""
+    translationHash: ""
+  useAttackRange:
+    source: "if true, this weapon is used for attack range calculations"
+    sourceHash: "sha256:87d3ce3337f6318d5dd6568e1718db5fd66ba32bdd68d5042b162bc95b959cde"
+    translation: ""
+    translationHash: ""
+  velocityRnd:
+    source: "fraction of velocity that is random"
+    sourceHash: "sha256:fe1bb168a8c1979594f2bc8d9021196677cedd39faeed92c7d9ef7354f5d9ee8"
+    translation: ""
+    translationHash: ""
+  x:
+    source: "offsets of weapon position on unit"
+    sourceHash: "sha256:95f3178746a459cec3ef2740eec141aabf6187ff3a0dc1bf0a69353e05ea1bb3"
+    translation: ""
+    translationHash: ""
+  xRand:
+    source: "Random spread on the X/Y axis."
+    sourceHash: "sha256:7c753a92e1a1aacee2e531f3061eb0a09921ec3a688e0fa6dd21d0e1a76add16"
+    translation: ""
+    translationHash: ""
+  y:
+    source: "offsets of weapon position on unit"
+    sourceHash: "sha256:95f3178746a459cec3ef2740eec141aabf6187ff3a0dc1bf0a69353e05ea1bb3"
+    translation: ""
+    translationHash: ""
+  yRand:
+    source: "Random spread on the X/Y axis."
+    sourceHash: "sha256:7c753a92e1a1aacee2e531f3061eb0a09921ec3a688e0fa6dd21d0e1a76add16"
+    translation: ""
+    translationHash: ""
+removed: {}

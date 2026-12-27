@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.legacy.LegacyBlock"
+doc:
+  source: "Any subclass of this will be removed upon world load."
+  sourceHash: "sha256:1ec0248c447904c52c0d5af884c71f6f27420c78c9f18cd5045d3bd11ef0cc15"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

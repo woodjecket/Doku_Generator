@@ -1,0 +1,110 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.SectorPreset"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  addStartingItems:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  allowLaunchLoadout:
+    source: "Whether to allow users to specify the resources they take to this map."
+    sourceHash: "sha256:de631d7ab564db22e59df57a5ae40036ca36362fb0cbd7950ae6bd6341e4fb7d"
+    translation: ""
+    translationHash: ""
+  allowLaunchSchematics:
+    source: "Whether to allow users to specify a custom launch schematic for this map."
+    sourceHash: "sha256:474dd3b8b6e61a983d1328be228ea1b1208edf0d26c11d76bcf67f4e6f9b0d84"
+    translation: ""
+    translationHash: ""
+  attackAfterWaves:
+    source: "If true, switches to attack mode after waves end."
+    sourceHash: "sha256:622b95e24b05605ab556dba02a1178e206aa85f0e2f532dca229095f74c8eba5"
+    translation: ""
+    translationHash: ""
+  captureWave:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  difficulty:
+    source: "Difficulty, 0-10."
+    sourceHash: "sha256:bcec7b34b211d2fa2d3881e765d8a725f95235e8bc86878340faf529cb1af3d8"
+    translation: ""
+    translationHash: ""
+  isLastSector:
+    source: "If true, this is the last sector in its planetary campaign."
+    sourceHash: "sha256:bcec643a171f9fae40ac767818e1de5172be349d28cdb7789f0bc45a927bab7a"
+    translation: ""
+    translationHash: ""
+  noLighting:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  originalPosition:
+    source: "The original position of this sector; used for migration. Internal use for vanilla campaign only!"
+    sourceHash: "sha256:598af5db0c042806551a15adcdb39476c231767ed6e53d1b6e9125bbc99d1f58"
+    translation: ""
+    translationHash: ""
+  outline:
+    source: "Set to false to disable outline generation."
+    sourceHash: "sha256:25b71080feb3b9d3c9a128e1bfccebeb3435b85234673f588f31f7af9a5e418e"
+    translation: ""
+    translationHash: ""
+  outlineColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  outlineRadius:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  overrideLaunchDefaults:
+    source: "If true, uses this sector's launch fields instead"
+    sourceHash: "sha256:36e0fdf1698b1efa71f754ee897c94bb6b0f7c9b241d957691b066b62b861d4a"
+    translation: ""
+    translationHash: ""
+  planet:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  requireUnlock:
+    source: "If true, this sector must be unlocked before landing is permitted."
+    sourceHash: "sha256:0c63f0ee6243a29e7cd8134aa1415670677c13c3cfa4aff43e4498944d44cc63"
+    translation: ""
+    translationHash: ""
+  sector:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shieldSectors:
+    source: "Sectors that prevent this sector from being landed on until they are completed."
+    sourceHash: "sha256:e8c2a10e8bef49bc981ae9986e9f492fd589eac96a8f4efb01b8549991eb4130"
+    translation: ""
+    translationHash: ""
+  showHidden:
+    source: "If true, the icon and name is shown, even when it's a 'hidden' always-unlocked sector. TODO: this field may be changed, not sure how it should work"
+    sourceHash: "sha256:f8ea04f3aae425e6f7f0b1946c7dd1b85cb99ce8392f477508d58bee890f7d78"
+    translation: ""
+    translationHash: ""
+  showSectorLandInfo:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  startWaveTimeMultiplier:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

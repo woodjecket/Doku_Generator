@@ -1,0 +1,30 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.Pump"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  consumeTime:
+    source: "Interval in-between item consumptions, if applicable."
+    sourceHash: "sha256:185fdddf77e21308daca2459972b378d341c77791bc54144f554c8552371307d"
+    translation: ""
+    translationHash: ""
+  drawer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  pumpAmount:
+    source: "Pump amount per tile."
+    sourceHash: "sha256:8301b920928fd96ef36857508e9b8f85a89a14e902c08e4b93d03d142ba4bb2b"
+    translation: ""
+    translationHash: ""
+  warmupSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

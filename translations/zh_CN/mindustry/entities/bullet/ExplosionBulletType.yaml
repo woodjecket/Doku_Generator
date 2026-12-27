@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.bullet.ExplosionBulletType"
+doc:
+  source: "Template class for a non-drawing bullet type that makes an explosion and disappears instantly."
+  sourceHash: "sha256:ead688e811af6f5d8b450ddc52b980c47ffe8fd5762328e6bfe93f0899b8cd29"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

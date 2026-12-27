@@ -1,0 +1,25 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.payloads.Constructor"
+doc:
+  source: "Configurable BlockProducer variant."
+  sourceHash: "sha256:87081f9ff030b5652fd3591d9f2ab4be020eca7985dc762fc9ef809e04a27f20"
+  translation: ""
+  translationHash: ""
+fields:
+  filter:
+    source: "Empty seq for no filter."
+    sourceHash: "sha256:0a6a6d92fd811746e8b51e1523de3a698cf14ab2ee2f74a0b5240ab820b39e55"
+    translation: ""
+    translationHash: ""
+  maxBlockSize:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  minBlockSize:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

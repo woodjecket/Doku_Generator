@@ -1,0 +1,140 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.ShieldArcAbility"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  angle:
+    source: "Angle of shield arc."
+    sourceHash: "sha256:ee9a0ef4d9711313d3110d0f7881f8391403a40ef02106c37751f1c15f42ac60"
+    translation: ""
+    translationHash: ""
+  angleOffset:
+    source: "Offset parameters for shield."
+    sourceHash: "sha256:7b429d080ac77360c988f46aa1998760b8a59a16ccd3d1f9a9633ebf8fdc5cb4"
+    translation: ""
+    translationHash: ""
+  breakSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  chanceDeflect:
+    source: "Bullet deflection chance. -1 to disable"
+    sourceHash: "sha256:4d878dbe1ec0d291b212d3b6f8262ca50fb0e8fd06eee5da7a6a0b6a55038d55"
+    translation: ""
+    translationHash: ""
+  color:
+    source: "Color override of the shield. Uses unit shield colour by default."
+    sourceHash: "sha256:c81764e5f8c6f84264356a7386841c1d28f737c13674358ac44c0ed0792c2220"
+    translation: ""
+    translationHash: ""
+  cooldown:
+    source: "Cooldown after the shield is broken, in ticks."
+    sourceHash: "sha256:48ce1339fb7b996b73c558038db9e21e3cc87f335067388257d8481cc15d7441"
+    translation: ""
+    translationHash: ""
+  deflectSound:
+    source: "Deflection sound."
+    sourceHash: "sha256:1f2e2397771c98c2b5bfaa07bf1a06030b8738242ded1d70498b0f35095443f2"
+    translation: ""
+    translationHash: ""
+  drawArc:
+    source: "Whether to draw the arc line."
+    sourceHash: "sha256:3eeeb2cf19430918e602e020ff25fb9abc7e954e734768b5266a4feaae936598"
+    translation: ""
+    translationHash: ""
+  hitSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  hitSoundVolume:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  max:
+    source: "Maximum shield."
+    sourceHash: "sha256:4ac12b272ea63035ce9a8cb4977ad2249b34d054f089925f60bb6aa71626d32f"
+    translation: ""
+    translationHash: ""
+  missileUnitMultiplier:
+    source: "Multiplier for shield damage taken from missile units."
+    sourceHash: "sha256:849bdfbe2b2fe75e6ab1b87dc48c143a685117cfe4d0f9726e63c670c3fc522f"
+    translation: ""
+    translationHash: ""
+  offsetRegion:
+    source: "If true, sprite position will be influenced by x/y."
+    sourceHash: "sha256:31d79744cb96fde41df0aea52731dc34751d022fdbe24f93b846bca676ea7f0b"
+    translation: ""
+    translationHash: ""
+  pushDiffLayer:
+    source: "If pushUnits is true, allow ground units to push air or air units to push ground"
+    sourceHash: "sha256:f6e124dd1aa25689ca5afcbffab98341914453f3e3eadcc73e82fb61e4320146"
+    translation: ""
+    translationHash: ""
+  pushEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  pushUnits:
+    source: "If true, enemy units are pushed out."
+    sourceHash: "sha256:a71965fdaafed948847e4453fd82fe0f63dd71c2da4ef42d5004182b095dd816"
+    translation: ""
+    translationHash: ""
+  radius:
+    source: "Shield radius."
+    sourceHash: "sha256:8ab5ba5752cde9aabef5220dcb70f0be88558183b5ec5985bf9c1d010a1651ba"
+    translation: ""
+    translationHash: ""
+  reflectBuildingDamage:
+    source: "Multiplier for reflected bullet building damage. -1 to disable"
+    sourceHash: "sha256:b5552d9a7a584f0168fefe8a6ddb6054fb10656af2567206ff96e32157c8f2ca"
+    translation: ""
+    translationHash: ""
+  reflectTime:
+    source: "Time multiplier for reflected bullets."
+    sourceHash: "sha256:87969589a44cebef7c44c47e13031b95e429abe0c9336c1715f99acaea87731c"
+    translation: ""
+    translationHash: ""
+  reflectVel:
+    source: "Velocity multiplier for reflected bullets on the opposite axis. Negative values = concave, positive values = convex"
+    sourceHash: "sha256:8372d22be0192deb1800b3e26cc61e45698e84f8ad38fcc6ff5a4f66c2fadf92"
+    translation: ""
+    translationHash: ""
+  regen:
+    source: "Shield regen speed in damage/tick."
+    sourceHash: "sha256:b3ab3b50e718155301fd02e078436bee9761f5cd6ab5523721171e1543700661"
+    translation: ""
+    translationHash: ""
+  region:
+    source: "If not null, will be drawn on top."
+    sourceHash: "sha256:9029d6d59f24822e193e48ef930f54be6903a7ae6a982be40aab96c36d3eba91"
+    translation: ""
+    translationHash: ""
+  whenShooting:
+    source: "If true, only activates when shooting."
+    sourceHash: "sha256:dffe3e233de4254b656bbfbdc9211783b878a22625f1da5714f20f9a21462d72"
+    translation: ""
+    translationHash: ""
+  width:
+    source: "Width of shield line."
+    sourceHash: "sha256:39ab25b2c2ed2f0ee7a2fa862ddb340369f990831c2624669561a42c30078951"
+    translation: ""
+    translationHash: ""
+  x:
+    source: "Offset parameters for shield."
+    sourceHash: "sha256:7b429d080ac77360c988f46aa1998760b8a59a16ccd3d1f9a9633ebf8fdc5cb4"
+    translation: ""
+    translationHash: ""
+  y:
+    source: "Offset parameters for shield."
+    sourceHash: "sha256:7b429d080ac77360c988f46aa1998760b8a59a16ccd3d1f9a9633ebf8fdc5cb4"
+    translation: ""
+    translationHash: ""
+removed: {}

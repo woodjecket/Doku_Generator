@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.effect.SeqEffect"
+doc:
+  source: "Renders multiple particle effects in sequence. Will not work correctly for effects that modify life dynamically. Z layer of child effects is ignored."
+  sourceHash: "sha256:d0b696a12bbbbfe4f7f6a034b7c105e3bf12ad9b1ffeb3aa0e93a5b908862338"
+  translation: ""
+  translationHash: ""
+fields:
+  effects:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

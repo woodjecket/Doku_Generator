@@ -1,0 +1,33 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+strings:
+  title:
+    source: "Types"
+    translation: ""
+  contents:
+    source: "Contents"
+    translation: ""
+  inheritsFrom:
+    source: "Inherits from"
+    translation: ""
+  fields:
+    source: "Fields"
+    translation: ""
+  fieldName:
+    source: "Name"
+    translation: ""
+  fieldType:
+    source: "Type"
+    translation: ""
+  fieldDefault:
+    source: "Default"
+    translation: ""
+  fieldDescription:
+    source: "Description"
+    translation: ""
+  untranslated:
+    source: "Untranslated"
+    translation: ""
+  outdated:
+    source: "Needs update"
+    translation: ""

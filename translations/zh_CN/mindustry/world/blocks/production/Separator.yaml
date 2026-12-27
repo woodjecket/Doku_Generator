@@ -1,0 +1,25 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.Separator"
+doc:
+  source: "Extracts a random list of items from an input item and an input liquid."
+  sourceHash: "sha256:4c5048ce4bcb3c76f5b6a2a4afbaf04fc710551097e0f97c70942365f6da9f8c"
+  translation: ""
+  translationHash: ""
+fields:
+  craftTime:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  drawer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  results:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

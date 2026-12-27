@@ -1,0 +1,40 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawPower"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  drawPlan:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  emptyLightColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  fullLightColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  layer:
+    source: "Any number <=0 disables layer changes."
+    sourceHash: "sha256:8f79cf3f07de1ba1c03e3fadaa2e3ab42d7814655a079f7eeae751d195410112"
+    translation: ""
+    translationHash: ""
+  mixcol:
+    source: "If false, fades between emptyRegion and fullRegion instead of mixcol between empty and full colors."
+    sourceHash: "sha256:d21dbbf43b8724bc016692e0ae6813ce953fc4d7b523ed781b6b867d0c5ef375"
+    translation: ""
+    translationHash: ""
+  suffix:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,120 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.effect.TriangleEffect"
+doc:
+  source: "Creates a triangle with heavily customizable parameters."
+  sourceHash: "sha256:1d355bf7002a355a08adf45fb2049c794cda9292fd4af8f96b05d37ba69ce92e"
+  translation: ""
+  translationHash: ""
+fields:
+  colorFrom:
+    source: "Triangle color."
+    sourceHash: "sha256:e1cc5043c830b7bc3be7815d20b35bc8588e0388cfc94099a0f669303175407f"
+    translation: ""
+    translationHash: ""
+  colorInterp:
+    source: "Triangle color interpolation. Null to use interp."
+    sourceHash: "sha256:962cf14268f8356f0807d353dcde52e22fbf336f3734c62a8106aa3a444479c4"
+    translation: ""
+    translationHash: ""
+  colorTo:
+    source: "Triangle color."
+    sourceHash: "sha256:e1cc5043c830b7bc3be7815d20b35bc8588e0388cfc94099a0f669303175407f"
+    translation: ""
+    translationHash: ""
+  endX:
+    source: "Controls the starting and ending positions of the triangle."
+    sourceHash: "sha256:4599813e9f2115b3be333c9910662bd0b828689501cb2fac036351eea2ea78ea"
+    translation: ""
+    translationHash: ""
+  endY:
+    source: "Controls the starting and ending positions of the triangle."
+    sourceHash: "sha256:4599813e9f2115b3be333c9910662bd0b828689501cb2fac036351eea2ea78ea"
+    translation: ""
+    translationHash: ""
+  flippable:
+    source: "Gives the effect flipping compatability like casing effects."
+    sourceHash: "sha256:05558f8bcc5c64b0391a7b4b51db8a2df9a1c7203318d79eec9f1ac9f83c428d"
+    translation: ""
+    translationHash: ""
+  heightFrom:
+    source: "Controls the initial and final positions of each point on the triangle."
+    sourceHash: "sha256:962eb254e9e5dc36e56e25a113312651d846083a91a8cbacf958616a881ed212"
+    translation: ""
+    translationHash: ""
+  heightInterp:
+    source: "Height interpolation. Null to use interp."
+    sourceHash: "sha256:f573621d09369c9487546b8e67ff3faf5fc024db48daf6eba45f012855a18011"
+    translation: ""
+    translationHash: ""
+  heightTo:
+    source: "Controls the initial and final positions of each point on the triangle."
+    sourceHash: "sha256:962eb254e9e5dc36e56e25a113312651d846083a91a8cbacf958616a881ed212"
+    translation: ""
+    translationHash: ""
+  interp:
+    source: "Triangle position interpolation. Also used as a fallback."
+    sourceHash: "sha256:8b9e2e40b3ce9dd25e0e37444e865f438a4e67a4295532144bf4461f6b4074bd"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "Color of the light the triangle emits."
+    sourceHash: "sha256:d1124e139134fc1131c5d6faa1cdabd26f28d48349ee6856f768665fb2434db9"
+    translation: ""
+    translationHash: ""
+  lightOpacityFrom:
+    source: "Triangle light properties."
+    sourceHash: "sha256:99efced6097302d27fa9ce863c13affd3f27cdeacdebe11207ab4a3f46163bb1"
+    translation: ""
+    translationHash: ""
+  lightOpacityTo:
+    source: "Triangle light properties."
+    sourceHash: "sha256:99efced6097302d27fa9ce863c13affd3f27cdeacdebe11207ab4a3f46163bb1"
+    translation: ""
+    translationHash: ""
+  lightScl:
+    source: "Triangle light properties."
+    sourceHash: "sha256:99efced6097302d27fa9ce863c13affd3f27cdeacdebe11207ab4a3f46163bb1"
+    translation: ""
+    translationHash: ""
+  offset:
+    source: "Rotation offset."
+    sourceHash: "sha256:2b80ca0f5191e457e8c71fd2ad0b2a5aea26448ece7c1faa801a1ed5c63eb284"
+    translation: ""
+    translationHash: ""
+  spin:
+    source: "Spin in degrees/tick."
+    sourceHash: "sha256:9274f1e43f77a8cfda2aae8acbfd338f1b31a8f32ea9317b9d8a91db45fa026b"
+    translation: ""
+    translationHash: ""
+  startX:
+    source: "Controls the starting and ending positions of the triangle."
+    sourceHash: "sha256:4599813e9f2115b3be333c9910662bd0b828689501cb2fac036351eea2ea78ea"
+    translation: ""
+    translationHash: ""
+  startY:
+    source: "Controls the starting and ending positions of the triangle."
+    sourceHash: "sha256:4599813e9f2115b3be333c9910662bd0b828689501cb2fac036351eea2ea78ea"
+    translation: ""
+    translationHash: ""
+  useRotation:
+    source: "Whether the rotation adds with the parent"
+    sourceHash: "sha256:428f735ab48a17155c25897d8fc0c64bf11c49d464d6b0eaf64d44319dfd382e"
+    translation: ""
+    translationHash: ""
+  widthFrom:
+    source: "Controls the initial and final positions of each point on the triangle."
+    sourceHash: "sha256:962eb254e9e5dc36e56e25a113312651d846083a91a8cbacf958616a881ed212"
+    translation: ""
+    translationHash: ""
+  widthInterp:
+    source: "Width interpolation. Null to use interp."
+    sourceHash: "sha256:b97f71d91ebed0000bc8a278dbcc2374ee25240cc48e73ff193d40b7699052ca"
+    translation: ""
+    translationHash: ""
+  widthTo:
+    source: "Controls the initial and final positions of each point on the triangle."
+    sourceHash: "sha256:962eb254e9e5dc36e56e25a113312651d846083a91a8cbacf958616a881ed212"
+    translation: ""
+    translationHash: ""
+removed: {}

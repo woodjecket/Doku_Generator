@@ -1,0 +1,75 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.power.NuclearReactor"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  ambientCooldownTime:
+    source: "time taken to cool down if no fuel is inputted even if coolant is not present"
+    sourceHash: "sha256:e1d8383b78398382f69a07d992b6b9d7429d76e3823a8771543d9c8f19245ed4"
+    translation: ""
+    translationHash: ""
+  coolColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  coolantPower:
+    source: "heat removed per unit of coolant"
+    sourceHash: "sha256:6bf646a0891aca4e5d880a38ae78810e9480ba1426d7fbc662189d78ca09a30e"
+    translation: ""
+    translationHash: ""
+  flashThreshold:
+    source: "heat threshold at which lights start flashing"
+    sourceHash: "sha256:0265761a627113be451a5dafa01a44649b7d9be285ee27073d993ced9cc49a43"
+    translation: ""
+    translationHash: ""
+  fuelItem:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  heatConsumeRate:
+    source: "rate at which fuel consumption scales with heat"
+    sourceHash: "sha256:3895442fcccbd6fbdad4cb80485edd3c5f10f30df03d40b1e9612d69fe3d3527"
+    translation: ""
+    translationHash: ""
+  heatOutput:
+    source: "max heat this block can output per side"
+    sourceHash: "sha256:f08df5fc2927340d258bb9e6077572cc8e68cb3bae6eb4a3c9b7dcc5d4ae4c90"
+    translation: ""
+    translationHash: ""
+  heatWarmupRate:
+    source: "rate at which heat progress increases"
+    sourceHash: "sha256:cb43a89924a70d3b6bb6cef896b794c4e073a878c8c9e7ec5e79901ab46acf05"
+    translation: ""
+    translationHash: ""
+  heating:
+    source: "heating per frame * fullness"
+    sourceHash: "sha256:3d62417355c5519b6d08cf7f9812ae6e08bfdedc5a125af6a64659e944c6f73f"
+    translation: ""
+    translationHash: ""
+  hotColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  itemDuration:
+    source: "ticks to consume 1 fuel"
+    sourceHash: "sha256:f462c8bf150ff3c2adfb125a1f118f21f3417646d00037662f7014fabbf53b33"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  smokeThreshold:
+    source: "threshold at which block starts smoking"
+    sourceHash: "sha256:e15e753285a93da5007b2e4f69be3eea61be350a0205d9e4f20242a3e64375ad"
+    translation: ""
+    translationHash: ""
+removed: {}

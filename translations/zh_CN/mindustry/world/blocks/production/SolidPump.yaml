@@ -1,0 +1,40 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.SolidPump"
+doc:
+  source: "Pump that makes liquid from solids and takes in power. Only works on solid floor blocks."
+  sourceHash: "sha256:3891017bee5905db0a787d85a31a82e0af55498aec5f6ced03a10b93d0fc2e08"
+  translation: ""
+  translationHash: ""
+fields:
+  attribute:
+    source: "Attribute that is checked when calculating output."
+    sourceHash: "sha256:7e4029a5655ad28a09c63a3accdd00e1c49b4100003c95c0cafd4c54d545e2e8"
+    translation: ""
+    translationHash: ""
+  baseEfficiency:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  result:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  updateEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  updateEffectChance:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

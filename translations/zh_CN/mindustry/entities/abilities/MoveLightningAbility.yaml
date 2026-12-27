@@ -1,0 +1,90 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.MoveLightningAbility"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  alternate:
+    source: "Whether the spawn side alternates"
+    sourceHash: "sha256:d3e971147ae4e1a72f3e27e812b8c2bfcae16a1ecf5ec356de32f4bd6382b532"
+    translation: ""
+    translationHash: ""
+  bullet:
+    source: "Bullet type that is fired. Can be null"
+    sourceHash: "sha256:8cebcadbf9d311c80e9014913e1b80d80ab9f11a93df57e8c152a5684df00b35"
+    translation: ""
+    translationHash: ""
+  bulletAngle:
+    source: "Bullet angle parameters"
+    sourceHash: "sha256:8c1eccc2bc051078447c3ddfe1c15e0aca35121f840cd7a1a4481203643ba2df"
+    translation: ""
+    translationHash: ""
+  bulletSpread:
+    source: "Bullet angle parameters"
+    sourceHash: "sha256:8c1eccc2bc051078447c3ddfe1c15e0aca35121f840cd7a1a4481203643ba2df"
+    translation: ""
+    translationHash: ""
+  chance:
+    source: "Chance of firing every tick. Set >= 1 to always fire lightning every tick at max speed"
+    sourceHash: "sha256:2fedd68baccde103d36b515e1f668e2be89009b44f745dd8e07f7e7f9f183280"
+    translation: ""
+    translationHash: ""
+  color:
+    source: "Lightning color"
+    sourceHash: "sha256:29b868f5eef76b8618b150b980887fb71578049d13e8d66f1af09ed0c18a8d78"
+    translation: ""
+    translationHash: ""
+  damage:
+    source: "Lightning damage"
+    sourceHash: "sha256:cd3fe61a562e38cff382074d770aaa06e8a6b9585154be52d94920aea7435d0f"
+    translation: ""
+    translationHash: ""
+  heatRegion:
+    source: "Jittering heat sprite like the shield on v5 Javelin"
+    sourceHash: "sha256:6b24fb4b094d064bcc29c806af08f2b3bff5092904dde16f92e627d41c57e55b"
+    translation: ""
+    translationHash: ""
+  length:
+    source: "Length of the lightning. <= 0 to disable"
+    sourceHash: "sha256:888a9ea2615849dba2d49afefc3fcaf6f7b40d022003910395a34a80010b1b4c"
+    translation: ""
+    translationHash: ""
+  maxSpeed:
+    source: "Speeds for when to start lightninging and when to stop getting faster"
+    sourceHash: "sha256:c75adda8b9d81ab8bef290d75e746841d1cffe8341b7d232d006544dbb5ee248"
+    translation: ""
+    translationHash: ""
+  minSpeed:
+    source: "Speeds for when to start lightninging and when to stop getting faster"
+    sourceHash: "sha256:c75adda8b9d81ab8bef290d75e746841d1cffe8341b7d232d006544dbb5ee248"
+    translation: ""
+    translationHash: ""
+  parentizeEffects:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shootEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shootSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  x:
+    source: "Offset along the X axis"
+    sourceHash: "sha256:9839565f92903cfb23f270bb3ab6eb0167dedfe205e7f1843f25313f010a5d6d"
+    translation: ""
+    translationHash: ""
+  y:
+    source: "Shifts where the lightning spawns along the Y axis"
+    sourceHash: "sha256:fd7f70f431474207de1c24a70d0b45bbf1c38ee408dcd8c0d11dbcea91bddd20"
+    translation: ""
+    translationHash: ""
+removed: {}

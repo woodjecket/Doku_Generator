@@ -1,0 +1,50 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.ArmorPlateAbility"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  color:
+    source: "Color of the shine. If null, uses team color."
+    sourceHash: "sha256:d6d9f1beb3a828fc53b4070b05df0e0094433f5376aafdf228a0e3acdb4055ba"
+    translation: ""
+    translationHash: ""
+  drawPlate:
+    source: "Whether to draw the plate region."
+    sourceHash: "sha256:ec7ee04ac21b42a1db8319506e6d927f19026a1f9f06437935f7a123430f44ff"
+    translation: ""
+    translationHash: ""
+  drawShine:
+    source: "Whether to draw the shine over the plate region."
+    sourceHash: "sha256:7d0a4465afc11ba0e09a4464e03e7c4a2217a736db289870b09621ad69766843"
+    translation: ""
+    translationHash: ""
+  healthMultiplier:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  plateSuffix:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shineSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shineSuffix:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  z:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

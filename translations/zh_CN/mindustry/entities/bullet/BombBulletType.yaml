@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.bullet.BombBulletType"
+doc:
+  source: "Template class for an unmoving shrinking bullet."
+  sourceHash: "sha256:567f5ae040203b815a088ee9bc50d43feddf42f7960700cb96cd921159551482"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawBlock"
+doc:
+  source: "An implementation of custom rendering behavior for a crafter block. This is used mostly for mods."
+  sourceHash: "sha256:a23cc64b9fdb5e61263ca2dea1508253af46986558c449175c8ddd1da3bd9a64"
+  translation: ""
+  translationHash: ""
+fields:
+  iconOverride:
+    source: "If set, the icon is overridden to be these strings, in order. Each string is a suffix."
+    sourceHash: "sha256:2094532e3eb432baa9e1503f71216d7f10e3cb87ec7b08161dd049db243323f5"
+    translation: ""
+    translationHash: ""
+removed: {}

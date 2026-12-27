@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.RegenAbility"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  amount:
+    source: "Amount healed as a flat amount per tick."
+    sourceHash: "sha256:91331a19517748c041e6f6100d8db9245f970a8f4370089c5b02de74c5fa7248"
+    translation: ""
+    translationHash: ""
+  percentAmount:
+    source: "Amount healed as percent per tick."
+    sourceHash: "sha256:cd8943a83859137daedd026e640001d297d3dbb32db43578f7e001c2f8010832"
+    translation: ""
+    translationHash: ""
+removed: {}

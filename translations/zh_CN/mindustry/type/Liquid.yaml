@@ -1,0 +1,115 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.Liquid"
+doc:
+  source: "A better name for this class would be \"fluid\", but it's too late for that."
+  sourceHash: "sha256:0ccf130237305788dfb50a7e400b465e38899baca3b7829848b7793bbc98153c"
+  translation: ""
+  translationHash: ""
+fields:
+  barColor:
+    source: "Color used in bars."
+    sourceHash: "sha256:dfb6c8c91d9e9367fe0407ba99574d24fde10dcb104a391b78b06bdd15f9ea17"
+    translation: ""
+    translationHash: ""
+  blockReactive:
+    source: "whether this fluid reacts in blocks at all (e.g. slag with water)"
+    sourceHash: "sha256:8ddf792cd0727efe085b190cb4d89b2587472d00879ce100ed0bc6f2723d1a0a"
+    translation: ""
+    translationHash: ""
+  boilPoint:
+    source: "Temperature at which this liquid vaporizes. This isn't just boiling."
+    sourceHash: "sha256:48da35c413439fbf771d87d08380dcd40a395c8e4a92b2024bce07340cd0f136"
+    translation: ""
+    translationHash: ""
+  canStayOn:
+    source: "Liquids this puddle can stay on, e.g. oil on water."
+    sourceHash: "sha256:b3569b17966122e918056765412da9012c47112fce5c45eb615062f6b8180171"
+    translation: ""
+    translationHash: ""
+  capPuddles:
+    source: "If true, puddle size is capped."
+    sourceHash: "sha256:8246cc7c6cdced8662743c8177dd382bd351d8114420965b97dd50f6d8e1d847"
+    translation: ""
+    translationHash: ""
+  color:
+    source: "Color used in pipes and on the ground."
+    sourceHash: "sha256:e1a928e6c4336ae3cc3321e1f5e2a344a5f80ac79537cdeae610e8ea1dc47a7c"
+    translation: ""
+    translationHash: ""
+  coolant:
+    source: "if false, this liquid cannot be a coolant"
+    sourceHash: "sha256:a4567023ee5b19dce52fc3b2046ff01b8f146cd21bdbfe9459d0b45c26dd9afe"
+    translation: ""
+    translationHash: ""
+  explosiveness:
+    source: "how prone to exploding this liquid is, when heated. 0 = nothing, 1 = nuke"
+    sourceHash: "sha256:b201b91988c3f119959c4b4436fa43e3986466d35b39cd99dd3b4ecfe333839c"
+    translation: ""
+    translationHash: ""
+  flammability:
+    source: "0-1, 0 is completely not flammable, anything above that may catch fire when exposed to heat, 0.5+ is very flammable."
+    sourceHash: "sha256:5a530d8e59ad9d151cce18f9fe3925d620959fe9fb3abc79b6532419e9c9e0fe"
+    translation: ""
+    translationHash: ""
+  gas:
+    source: "If true, this fluid is treated as a gas (and does not create puddles)"
+    sourceHash: "sha256:54ea0716d8ac83adc7348835679b0f6a62bbbee803378c702a190260a242fbaf"
+    translation: ""
+    translationHash: ""
+  gasColor:
+    source: "Color of this liquid in gas form."
+    sourceHash: "sha256:3da62a7cfeaa121564fc1c327fd5dcd253c823ee3ab1f4439e348f8075726137"
+    translation: ""
+    translationHash: ""
+  heatCapacity:
+    source: "how much heat this liquid can store. 0.4=water (decent), anything lower is probably less dense and bad at cooling."
+    sourceHash: "sha256:a11413289770dde4b2336171abf57cd8a54d33903dc1a8a4b6211f63fb0ff9a0"
+    translation: ""
+    translationHash: ""
+  hidden:
+    source: "If true, this liquid is hidden in most UI."
+    sourceHash: "sha256:3ed74020ce2139a83099afa1d9e9eac681e5c261ed5c63abdaec81e57b4073d4"
+    translation: ""
+    translationHash: ""
+  incinerable:
+    source: "if true, this liquid can be incinerated in the incinerator block."
+    sourceHash: "sha256:41c1d6fe96da36221e72eb86355330d1f8e029d0596f40ba2be92dade9aed430"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "Color used to draw lights. Note that the alpha channel is used to dictate brightness."
+    sourceHash: "sha256:214e870f6d54751d61547f9d8eb32f53f16c61b5c8244144366291006da54371"
+    translation: ""
+    translationHash: ""
+  moveThroughBlocks:
+    source: "if true, this liquid can move through blocks as a puddle."
+    sourceHash: "sha256:3577ccaf526fa73fcb01dd07df595690c8690e86506d823a14155b2e3c247950"
+    translation: ""
+    translationHash: ""
+  particleEffect:
+    source: "Effect shown in puddles."
+    sourceHash: "sha256:84dac4d78913c4d6e796b41c950748f3eba7baf2807aee6e360b3a706ac41c0f"
+    translation: ""
+    translationHash: ""
+  particleSpacing:
+    source: "Particle effect rate spacing in ticks."
+    sourceHash: "sha256:1bb6c17d42cdab415b547b7bfca56869bc036d299303c026361f5f356eca4e4d"
+    translation: ""
+    translationHash: ""
+  temperature:
+    source: "temperature: 0.5 is 'room' temperature, 0 is very cold, 1 is molten hot"
+    sourceHash: "sha256:42964939090621251eb07f5f2a939e9eea09e629b0e4cc1dbb035e8b7e2002fe"
+    translation: ""
+    translationHash: ""
+  vaporEffect:
+    source: "Effect when this liquid vaporizes."
+    sourceHash: "sha256:48e1b633755fee173a5d0395262a52a0f3c362785159659cb51e4abb86110d88"
+    translation: ""
+    translationHash: ""
+  viscosity:
+    source: "how thick this liquid is. 0.5=water (relatively viscous), 1 would be something like tar (very slow)."
+    sourceHash: "sha256:6946fa98828e3bfe1e307bb9dbcf2e3bb8755020d76398a7d5fc100117040989"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.effect.MultiEffect"
+doc:
+  source: "Renders multiple particle effects at once."
+  sourceHash: "sha256:accb017c2fcd9f7124b1522322af5bed7973b19e033c20d0be24f5635ca51abf"
+  translation: ""
+  translationHash: ""
+fields:
+  effects:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

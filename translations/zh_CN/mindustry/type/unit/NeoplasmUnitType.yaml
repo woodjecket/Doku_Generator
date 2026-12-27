@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.unit.NeoplasmUnitType"
+doc:
+  source: "This is just a preset. Contains no new behavior."
+  sourceHash: "sha256:506bbd3b5275f273960c6d09674b2280d37901ba2a3f4e70c155f118c53708ff"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

@@ -1,0 +1,95 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.Drill"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  blockedItem:
+    source: "Special exemption item that this drill can't mine."
+    sourceHash: "sha256:82bcd0ffad27618a0b38625df599e18c3e7f779224fb58c27aff30770893e593"
+    translation: ""
+    translationHash: ""
+  blockedItems:
+    source: "Special exemption items that this drill can't mine."
+    sourceHash: "sha256:ae52cdc477a741249a45f09968d70089e5f66b3cc0db55b1c2aa83b70e5a8e9d"
+    translation: ""
+    translationHash: ""
+  drawMineItem:
+    source: "Whether to draw the item this drill is mining."
+    sourceHash: "sha256:b3c20064b7b7fabe5d9f4f7fa34a8ddd9c874b5e9413b854b3bed769bfd7f9ad"
+    translation: ""
+    translationHash: ""
+  drawRim:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  drawSpinSprite:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  drillEffect:
+    source: "Effect played when an item is produced. This is colored."
+    sourceHash: "sha256:c65c3650ac4d2f22728d73d4cdfe3cad39343d5abc7e95e879919a478b4b479e"
+    translation: ""
+    translationHash: ""
+  drillEffectChance:
+    source: "Chance of displaying the effect. Useful for extremely fast drills."
+    sourceHash: "sha256:3bfc58368b2958e38a96879ba7d538c435e5d16eff524d695c507e80c0c50c41"
+    translation: ""
+    translationHash: ""
+  drillEffectRnd:
+    source: "Drill effect randomness. Block size by default."
+    sourceHash: "sha256:3a7ae3feda69441a39f9fd9119fc98b31259e11c5f16b22dc3c2f9c4b924458d"
+    translation: ""
+    translationHash: ""
+  drillTime:
+    source: "Base time to drill one ore, in frames."
+    sourceHash: "sha256:27822741940d9cc704cced8f110f8e9f96e1b68c282085dbeaa9df6304fdcc99"
+    translation: ""
+    translationHash: ""
+  hardnessDrillMultiplier:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  heatColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  liquidBoostIntensity:
+    source: "How many times faster the drill will progress when boosted by liquid."
+    sourceHash: "sha256:fd225b64fde74770eae3827ab541155fd79887271115c7266671fa35b38e382e"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: "Speed the drill bit rotates at."
+    sourceHash: "sha256:35728af3f2279e8ee670e9263b5745d6a6147c6d3a1605c526ed29defb5e836e"
+    translation: ""
+    translationHash: ""
+  tier:
+    source: "Maximum tier of blocks this drill can mine."
+    sourceHash: "sha256:a31575a7fcc809202c26cb3769d2393e9d84c2ccc125c84fe065a8c434697eb7"
+    translation: ""
+    translationHash: ""
+  updateEffect:
+    source: "Effect randomly played while drilling."
+    sourceHash: "sha256:c2fca6988b1e5d4ba39e1c46be0bc14038aafaf90a3837f8bcc10a92ca9c5c17"
+    translation: ""
+    translationHash: ""
+  updateEffectChance:
+    source: "Chance the update effect will appear."
+    sourceHash: "sha256:5731fad655f2bc130f0564f1afca4197906fe7333377573a9cee4c0098f5ddfc"
+    translation: ""
+    translationHash: ""
+  warmupSpeed:
+    source: "Speed at which the drill speeds up."
+    sourceHash: "sha256:a9d98c504133140d83f0e65f53cb38943b5c558b2775822d919eabd7fb4a6ddb"
+    translation: ""
+    translationHash: ""
+removed: {}

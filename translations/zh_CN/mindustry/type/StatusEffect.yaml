@@ -1,0 +1,135 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.StatusEffect"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  applyColor:
+    source: "Tint color of apply effect."
+    sourceHash: "sha256:d1f54111b8c3b7354578223e129c9724aefb8047b9315518e46f5f81010759ad"
+    translation: ""
+    translationHash: ""
+  applyEffect:
+    source: "Effect that is displayed once when applied to a unit."
+    sourceHash: "sha256:992ea14e7f2d3f742a24a873118d114347e33f203027fc61048184fc9cae0b1e"
+    translation: ""
+    translationHash: ""
+  applyExtend:
+    source: "Whether the apply effect should display even if effect is already on the unit."
+    sourceHash: "sha256:5a99f0709807d6b3e95374f59ffcf452eec04be1937746ee80bfd13f01472b22"
+    translation: ""
+    translationHash: ""
+  buildSpeedMultiplier:
+    source: "Unit build speed multiplier."
+    sourceHash: "sha256:3d50c1361cd01f717fcd006c1a7ed1b7d5336660b00ff1380860921e48a956cc"
+    translation: ""
+    translationHash: ""
+  color:
+    source: "Tint color of effect."
+    sourceHash: "sha256:52c6591dce34a29603a892e88a5606c616fd05496dc0179dddae3cb32cdac098"
+    translation: ""
+    translationHash: ""
+  damage:
+    source: "Damage per frame."
+    sourceHash: "sha256:91bb8d101e9b225c6c5d0039d749b3ad865428af73a0b366907e9fd6dbc34c8d"
+    translation: ""
+    translationHash: ""
+  damageMultiplier:
+    source: "Damage dealt by the unit with the effect."
+    sourceHash: "sha256:90a99a07140d7cf90a556cd133b6c648c01846e012887fd2bbaeb6270fcee8df"
+    translation: ""
+    translationHash: ""
+  disarm:
+    source: "Unit weapon(s) disabled."
+    sourceHash: "sha256:377e4d94b5599f0901f223c9efcc45fdeb9560a89dfb23aba3f43cac45ccdecf"
+    translation: ""
+    translationHash: ""
+  dragMultiplier:
+    source: "Unit drag multiplier."
+    sourceHash: "sha256:62a4a56c1c5953daa1ac44ab192076a1029047fbead0f7efc4124210fbcb0c30"
+    translation: ""
+    translationHash: ""
+  dynamic:
+    source: "Special flag for the dynamic effect type with custom stats - do not use."
+    sourceHash: "sha256:b6a40f33e98de1ea57e3d4b978cf37aac8d864071fa2232805ae11bc7e9c8f15"
+    translation: ""
+    translationHash: ""
+  effect:
+    source: "Effect that happens randomly on top of the affected unit."
+    sourceHash: "sha256:7fe239677c177c8e636e4ee8c446f539d9ccd714cba310072c7d4babdd085706"
+    translation: ""
+    translationHash: ""
+  effectChance:
+    source: "Chance of visual effect(s) appearing."
+    sourceHash: "sha256:3c084782a39684925b83a487504f43f5f135a3608d6dda8995442f82559159c7"
+    translation: ""
+    translationHash: ""
+  healthMultiplier:
+    source: "Unit health multiplier."
+    sourceHash: "sha256:126101edd1ac27c66f796e841d9058adad6a75fbcbe957185a150902ededf326"
+    translation: ""
+    translationHash: ""
+  intervalDamage:
+    source: "Damage dealt by interval damage."
+    sourceHash: "sha256:a79aa7025f384443a39edb30160d7c3da3555ca8eb5e52135830c78cff70fd84"
+    translation: ""
+    translationHash: ""
+  intervalDamagePierce:
+    source: "If true, interval damage is armor piercing."
+    sourceHash: "sha256:6a61977979d9a3f9f1c5e4974c7f5240a50d1a1931f76d63d104faf010eac24e"
+    translation: ""
+    translationHash: ""
+  intervalDamageTime:
+    source: "Spacing (in ticks) between interval damage. <=0 to disable."
+    sourceHash: "sha256:8694213d92058fb97aa90d8438d20e43129b4ce4347bd2aa4d70a0294522d744"
+    translation: ""
+    translationHash: ""
+  outline:
+    source: "Set to false to disable outline generation."
+    sourceHash: "sha256:25b71080feb3b9d3c9a128e1bfccebeb3435b85234673f588f31f7af9a5e418e"
+    translation: ""
+    translationHash: ""
+  parentizeApplyEffect:
+    source: "Should the apply effect be given a parent."
+    sourceHash: "sha256:3b6af524d8d928fba9bbe67df8b9e58191bfff91ccb0b5ebe14f2032f3bd17c5"
+    translation: ""
+    translationHash: ""
+  parentizeEffect:
+    source: "Should the effect be given a parent."
+    sourceHash: "sha256:6a7a0c597c0c0110c873d3c24bd740f01ed2c135aba3887483ec090b6ebe8a72"
+    translation: ""
+    translationHash: ""
+  permanent:
+    source: "If true, the effect never disappears."
+    sourceHash: "sha256:dc40ce184b6025852f5de012b23d622d3482a20f3a880ed11308750321d3315a"
+    translation: ""
+    translationHash: ""
+  reactive:
+    source: "If true, this effect will only react with other effects and cannot be applied."
+    sourceHash: "sha256:87b9ba9d779e74fd783b31c63f3fabab23dfc0db7911bea3fad057d3def78c1b"
+    translation: ""
+    translationHash: ""
+  reloadMultiplier:
+    source: "Unit reload multiplier."
+    sourceHash: "sha256:88e7cc1e3cce9684feb4c25985ce5a2eceb44348a70dd55b9e45d781dd5cc969"
+    translation: ""
+    translationHash: ""
+  show:
+    source: "Whether to show this effect in the database."
+    sourceHash: "sha256:193504249e2957c8b2a471e742390a1a39eb797ba42ca9d7bd6f3552c54302ad"
+    translation: ""
+    translationHash: ""
+  speedMultiplier:
+    source: "Unit speed multiplier."
+    sourceHash: "sha256:07764382eadbb5716511b765dfedace26fe702daa47365285c4da4c45ab87f2b"
+    translation: ""
+    translationHash: ""
+  transitionDamage:
+    source: "Damage dealt upon transition to an affinity."
+    sourceHash: "sha256:1b9aa1db8cab523daec0de184a1bd22fef7f369f5bf74e63da7be31e77101d5a"
+    translation: ""
+    translationHash: ""
+removed: {}

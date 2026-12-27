@@ -1,0 +1,895 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.bullet.BulletType"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  absorbable:
+    source: "Whether this projectile can be absorbed by shields."
+    sourceHash: "sha256:698f22e943c2a20546bf8f9f4a8586f94c50bb6aa7fa9049159532946caed581"
+    translation: ""
+    translationHash: ""
+  accel:
+    source: "Acceleration per frame."
+    sourceHash: "sha256:64a673cdd4dba1fa5bf853674562bde582d9810411719f0918576a3707bb84ec"
+    translation: ""
+    translationHash: ""
+  ammoMultiplier:
+    source: "How many bullets get created per ammo item/liquid."
+    sourceHash: "sha256:1b53d92845ee361717ef14aac8783ca5508fa999c4779586bd99c9bee9568042"
+    translation: ""
+    translationHash: ""
+  angleOffset:
+    source: "Angle offset applied to bullet when spawned each time."
+    sourceHash: "sha256:c9d063cc717479076d6a0a8b4297b233a4462ab5c331bd990c7c930f03ef94f2"
+    translation: ""
+    translationHash: ""
+  armorMultiplier:
+    source: "Multiplies the unit/building armor used in damage calculations. Used for armor weakness, armor piercing, and anti-armor."
+    sourceHash: "sha256:7f01ba126dc589fe9394a1f9bab319709f079dae797f89067bcdd5a1ee72cb0a"
+    translation: ""
+    translationHash: ""
+  blockArmorMultiplier:
+    source: "Multiplies only the building armor used in damage calculations."
+    sourceHash: "sha256:ba9d25598e80c1ef62ca11a458665589565546455b8199bd0f9ae7b5bf1bc3f5"
+    translation: ""
+    translationHash: ""
+  buildingDamageMultiplier:
+    source: "Multiplier of how much base damage is done to tiles."
+    sourceHash: "sha256:2aa60c280160d92206abac30b349e1d3258588d0186abdca96086fe2c23dd32d"
+    translation: ""
+    translationHash: ""
+  bulletInterval:
+    source: "Interval, in ticks, between which bullet spawn."
+    sourceHash: "sha256:28e47ce506fe10c11fdf4d33b8f3ba2e3b45b942432c95074a4aff980cf895a0"
+    translation: ""
+    translationHash: ""
+  chargeEffect:
+    source: "Effect created when charging starts; only usable in single-shot weapons with a firstShotDelay / shotDelay."
+    sourceHash: "sha256:5fe2dfe0ff03d311c61e221567ec14155eab3f5db81547ead23a0892f9aceab5"
+    translation: ""
+    translationHash: ""
+  circleShooter:
+    source: "If true, the bullet will attempt to circle around its shooting entity."
+    sourceHash: "sha256:b85f48d8e2b532feb11193b09de7473c31304221ea85e710f8c175aed5e6a033"
+    translation: ""
+    translationHash: ""
+  circleShooterRadius:
+    source: "Radius that the bullet attempts to circle at."
+    sourceHash: "sha256:d069317550886284e7ab6d084e54755b6df4bc86436abbadbf25e73b405c5e3a"
+    translation: ""
+    translationHash: ""
+  circleShooterRadiusSmooth:
+    source: "Smooth extra radius value for circling."
+    sourceHash: "sha256:3f24f87dcba8ae578393b856f515af921ff58abbbe04174ea22fdc37e65543e6"
+    translation: ""
+    translationHash: ""
+  circleShooterRotateSpeed:
+    source: "Multiplier of speed that is used to adjust velocity when circling."
+    sourceHash: "sha256:c03740767704e841375baf5f8c6104d060cbdac6f9e3f7fcf5bef3ae40f51361"
+    translation: ""
+    translationHash: ""
+  collideFloor:
+    source: "If true, this projectile collides with non-surface floors."
+    sourceHash: "sha256:148463efdf5d185f4e4f1224b2fac8c036cf252e49d9cb38b62b3fc0452c69f0"
+    translation: ""
+    translationHash: ""
+  collideTerrain:
+    source: "If true, this projectile collides with static walls"
+    sourceHash: "sha256:67e41b0ba2dfa6e416fdb418056861888bafa413e269b27017a671d20b71194c"
+    translation: ""
+    translationHash: ""
+  collides:
+    source: "Whether this bullet types collides with anything at all."
+    sourceHash: "sha256:1d604e19ffa0dca6e13a9bf33b02bec1e9bf43f4cec709d9fca107e0143f91b5"
+    translation: ""
+    translationHash: ""
+  collidesAir:
+    source: "Whether this bullet type collides with air/ground units."
+    sourceHash: "sha256:766d47fc99dfe4e602e1d63acdd7924818aa1c1f09a99e07f2064ccddc3c08de"
+    translation: ""
+    translationHash: ""
+  collidesGround:
+    source: "Whether this bullet type collides with air/ground units."
+    sourceHash: "sha256:766d47fc99dfe4e602e1d63acdd7924818aa1c1f09a99e07f2064ccddc3c08de"
+    translation: ""
+    translationHash: ""
+  collidesTeam:
+    source: "Whether this bullet type collides with tiles that are of the same team."
+    sourceHash: "sha256:c2ae755b9fb6c74ea7860939a4ae4f92a54fb7c44a5f4d3616a13f389534e1a5"
+    translation: ""
+    translationHash: ""
+  collidesTiles:
+    source: "Whether this bullet type collides with tiles."
+    sourceHash: "sha256:787b2ba24d5fda473e4e77c30bc6796723b17257b7ac04a1f3c0be68a2177b52"
+    translation: ""
+    translationHash: ""
+  createChance:
+    source: "Chance for this bullet to be created."
+    sourceHash: "sha256:0caaaf80c06078c69e397dee90fde8c6916ecd7624f336d105d5299c356e908a"
+    translation: ""
+    translationHash: ""
+  damage:
+    source: "Direct damage dealt on hit."
+    sourceHash: "sha256:ebc54117e9f09423e7b6d3b6c4b8f5db4612aecefd320f00f4309a3ab9f774a3"
+    translation: ""
+    translationHash: ""
+  delayFrags:
+    source: "If true, frag bullets are delayed to the next frame. Fixes obscure bugs with piercing bullet types spawning frags immediately and screwing up the Damage temporary variables."
+    sourceHash: "sha256:426386a3f7fa11b974def8e27202f3640c89c4ced378c7fc00d0b049312ea9d5"
+    translation: ""
+    translationHash: ""
+  despawnEffect:
+    source: "Effect shown when bullet despawns."
+    sourceHash: "sha256:2c6f4daaa8f76b213fee3b27a17e83ce97fbed44db29dc77cc5880f5b8da80a6"
+    translation: ""
+    translationHash: ""
+  despawnHit:
+    source: "Whether to create hit effects on despawn. Forced to true if this bullet has any special effects like splash damage. Disable setDefaults to avoid override"
+    sourceHash: "sha256:81c975cd9ebc87c9449047f609e9ac4bbe1c610771441d20935905c45628c7be"
+    translation: ""
+    translationHash: ""
+  despawnShake:
+    source: "Amount of shaking produced when this bullet hits something or despawns."
+    sourceHash: "sha256:44bb55645c81000546cd39496f6e59d5f2a051bb1a9fd6a24087435dc5875a59"
+    translation: ""
+    translationHash: ""
+  despawnSound:
+    source: "Sound made when hitting something or getting removed."
+    sourceHash: "sha256:f38517bb90a0da01bc953f9492df2643e18079a323075e2e5409b828c4f15198"
+    translation: ""
+    translationHash: ""
+  despawnUnit:
+    source: "Unit spawned when this bullet hits something or despawns due to it hitting the end of its lifetime."
+    sourceHash: "sha256:932efb88a346f18bc69804833e3853512f2e368e0dc1967ec1b99930000907f2"
+    translation: ""
+    translationHash: ""
+  despawnUnitChance:
+    source: "The chance for despawn units to spawn."
+    sourceHash: "sha256:9e6473db334f4b0e34bb1d2c0b440b860c0996112c8f596b7c170ad7f8cd7e34"
+    translation: ""
+    translationHash: ""
+  despawnUnitCount:
+    source: "Amount of units spawned when this bullet despawns."
+    sourceHash: "sha256:cdd005991555b3a5ea369ce0142d7f8f1292d73aebd384d27f491c48701b2a4d"
+    translation: ""
+    translationHash: ""
+  despawnUnitRadius:
+    source: "Random offset distance from the original bullet despawn/hit coordinate."
+    sourceHash: "sha256:80948e316425bce7d68c5e894dd2dafe9dfc816d2ec119757ca3768a44e77ede"
+    translation: ""
+    translationHash: ""
+  displayAmmoMultiplier:
+    source: "Whether to display the ammo multiplayer for this bullet type in its stats."
+    sourceHash: "sha256:a3d04cb0906d4dfb8f9d4f83e3a3e530a91ddc4f2b14cbcab5257de9858a6686"
+    translation: ""
+    translationHash: ""
+  drag:
+    source: "Drag as fraction of velocity."
+    sourceHash: "sha256:57bc55fba845a6867d3fae05c74802f01ba7a9ba85882611275b52688776ec42"
+    translation: ""
+    translationHash: ""
+  drawSize:
+    source: "Clipping hitbox."
+    sourceHash: "sha256:e07230b682e0637ebcea88aa0f3221cf7d190ecb0a959d4152d408032c4e7672"
+    translation: ""
+    translationHash: ""
+  extraRangeMargin:
+    source: "When used in turrets with limitRange() applied, this adds extra range to the bullets that extends past targeting range. Only particularly relevant in vanilla."
+    sourceHash: "sha256:85023d5e2147f50c3bee41fb2bd9a8d9a5dcea80d1ecf651729c4c84e4b7018b"
+    translation: ""
+    translationHash: ""
+  faceOutwards:
+    source: "If true, units spawned when this bullet despawns face away from the bullet instead of the same direction as the bullet."
+    sourceHash: "sha256:72922137f318f260d084f29bcc38d2a2a1b98ea0de05ab50ebc628d755effc56"
+    translation: ""
+    translationHash: ""
+  followAimSpeed:
+    source: "Speed at which bullet rotates to follow cursor. <= 0 to disable."
+    sourceHash: "sha256:1f4f23753a312c66b2e51ff33ba18155b01e04ece2f0dfa6346aeacc300c3761"
+    translation: ""
+    translationHash: ""
+  fragAngle:
+    source: "Angle offset of fragmentation bullets."
+    sourceHash: "sha256:e4ef14e25aeb05d4ee7f530a1f9094d9a99479a18b70ab3b71b6ad8c3b299611"
+    translation: ""
+    translationHash: ""
+  fragBullet:
+    source: "Bullet type that is created when this bullet expires."
+    sourceHash: "sha256:b0b7e0a4e645753742fead66b2107bc3c55d8e023f77197ac828577835ca7615"
+    translation: ""
+    translationHash: ""
+  fragBullets:
+    source: "Number of fragmentation bullets created."
+    sourceHash: "sha256:794ad437aeea33117f50638481103e635a0230f9c5969056ce1d122545910cb1"
+    translation: ""
+    translationHash: ""
+  fragLifeMax:
+    source: "Random range of frag lifetime as a multiplier."
+    sourceHash: "sha256:3b31826a484705e4348daa42ca558369e9fdf9e9b8c4ad6a6d905ced0f37ff73"
+    translation: ""
+    translationHash: ""
+  fragLifeMin:
+    source: "Random range of frag lifetime as a multiplier."
+    sourceHash: "sha256:3b31826a484705e4348daa42ca558369e9fdf9e9b8c4ad6a6d905ced0f37ff73"
+    translation: ""
+    translationHash: ""
+  fragOffsetMax:
+    source: "Random offset of frag bullets from the parent bullet."
+    sourceHash: "sha256:4a609cdfd13f14c27400a5497812e5b37a08b19f67b91a0ffebc6a0092557fbf"
+    translation: ""
+    translationHash: ""
+  fragOffsetMin:
+    source: "Random offset of frag bullets from the parent bullet."
+    sourceHash: "sha256:4a609cdfd13f14c27400a5497812e5b37a08b19f67b91a0ffebc6a0092557fbf"
+    translation: ""
+    translationHash: ""
+  fragOnAbsorb:
+    source: "If false, this bullet will not create frags when absorbed by a shield."
+    sourceHash: "sha256:69d4952b8d64478bb0fad92735befc1978ad7a98f80c2843c61bb858c4ee70f6"
+    translation: ""
+    translationHash: ""
+  fragOnDespawn:
+    source: "If true, this bullet will create bullets when it despawns"
+    sourceHash: "sha256:f697d91eecb2d4b6723faba297986a7e6caa4fd1eb0d5f3ce2eaadd227d5b2ec"
+    translation: ""
+    translationHash: ""
+  fragOnHit:
+    source: "If true, this bullet will create bullets when it hits anything"
+    sourceHash: "sha256:e765167e4ac69d50217f391220c602599e2b167a48ea7b6bf93dfb85d427654c"
+    translation: ""
+    translationHash: ""
+  fragRandomSpread:
+    source: "Degree spread range of fragmentation bullets."
+    sourceHash: "sha256:b0fd7b35c36b36ffb5da967664895553a27c62ee64bf4e61b5fcdcdc5d0e852e"
+    translation: ""
+    translationHash: ""
+  fragSpread:
+    source: "Uniform spread between each frag bullet in degrees."
+    sourceHash: "sha256:d0e09c190790a85e20b8942210229920e0ef6444bee80ae987cf3540140d930d"
+    translation: ""
+    translationHash: ""
+  fragVelocityMax:
+    source: "Random range of frag velocity as a multiplier."
+    sourceHash: "sha256:9930c0439bebe933d7b7ad967b0a6dad4656ee4e46d7d5a9e59b5bbd261ce86f"
+    translation: ""
+    translationHash: ""
+  fragVelocityMin:
+    source: "Random range of frag velocity as a multiplier."
+    sourceHash: "sha256:9930c0439bebe933d7b7ad967b0a6dad4656ee4e46d7d5a9e59b5bbd261ce86f"
+    translation: ""
+    translationHash: ""
+  healAmount:
+    source: "flat amount of block health healed"
+    sourceHash: "sha256:1a92a34eb6b6dc140087f7a1b6e70fb8fa0accce2f5cb0835406c527c6aec7aa"
+    translation: ""
+    translationHash: ""
+  healColor:
+    source: "Color used for block heal effects."
+    sourceHash: "sha256:dcb3db1797d042f636d968cbf58be3225cf78f84607ff288fd69fd2fef167906"
+    translation: ""
+    translationHash: ""
+  healEffect:
+    source: "Effect emitted upon blocks that are healed."
+    sourceHash: "sha256:0117fb0f2c5bc09fa5e6669e2231fa9327aead44e871afb274b099bc2eacdcb5"
+    translation: ""
+    translationHash: ""
+  healPercent:
+    source: "% of block health healed *"
+    sourceHash: "sha256:eff7676c7a82bf41743de7049f1fd5525c9bc6587817008d430409c01002b572"
+    translation: ""
+    translationHash: ""
+  healSound:
+    source: "sound played when a block is healed"
+    sourceHash: "sha256:c374eedbc6c2e235fa7413fc0f088647ba9c48ddc5da25840876ba6e57316594"
+    translation: ""
+    translationHash: ""
+  healSoundVolume:
+    source: "volume of heal sound"
+    sourceHash: "sha256:990029f2c2265927a451f28c7c07860b8415b83b4346e16f4c10b742b360a9de"
+    translation: ""
+    translationHash: ""
+  hitColor:
+    source: "Color used for hit/despawn effects."
+    sourceHash: "sha256:d18256825e42c5947bee4c3a296cbed05e601a0b7347dd5057b320c807f7e27d"
+    translation: ""
+    translationHash: ""
+  hitEffect:
+    source: "Effect shown on direct hit."
+    sourceHash: "sha256:34ab790dab3a6151ae14a49afe8298ed953ad383c996d66e1bd33c5f176a4577"
+    translation: ""
+    translationHash: ""
+  hitShake:
+    source: "Amount of shaking produced when this bullet hits something or despawns."
+    sourceHash: "sha256:44bb55645c81000546cd39496f6e59d5f2a051bb1a9fd6a24087435dc5875a59"
+    translation: ""
+    translationHash: ""
+  hitSize:
+    source: "Hitbox size."
+    sourceHash: "sha256:ceab237fb71fdb1d9b6f06eca5b74e85ae8c436af1068715d5acf730764e3a8a"
+    translation: ""
+    translationHash: ""
+  hitSound:
+    source: "Sound made when hitting something or getting removed."
+    sourceHash: "sha256:f38517bb90a0da01bc953f9492df2643e18079a323075e2e5409b828c4f15198"
+    translation: ""
+    translationHash: ""
+  hitSoundPitch:
+    source: "Pitch of the sound made when hitting something"
+    sourceHash: "sha256:331135abea2b21fc036eeedec9121fd278f8cdfb257e044bb1e821227661f392"
+    translation: ""
+    translationHash: ""
+  hitSoundPitchRange:
+    source: "Pitch of the sound made when hitting something"
+    sourceHash: "sha256:331135abea2b21fc036eeedec9121fd278f8cdfb257e044bb1e821227661f392"
+    translation: ""
+    translationHash: ""
+  hitSoundVolume:
+    source: "Volume of the sound made when hitting something"
+    sourceHash: "sha256:29add76b7c119885f8ccb61c32f8dd20109e8f9a80d796c63f944b2a40e325f1"
+    translation: ""
+    translationHash: ""
+  hitUnder:
+    source: "Whether this bullet will always hit blocks under it."
+    sourceHash: "sha256:e86af7fb202ac5925d8e1e2a07fca66a26439cf2835904271ad84f2a93164feb"
+    translation: ""
+    translationHash: ""
+  hittable:
+    source: "Whether this bullet can be hit by point defense."
+    sourceHash: "sha256:10f7e764056163388b9bdd4ec13eeacb3727abcfa88c82e26355de5fdaad4f3a"
+    translation: ""
+    translationHash: ""
+  homingDelay:
+    source: "Use a negative value to disable homing delay."
+    sourceHash: "sha256:0d254f2afd7b8dad2713081e221c3b48ef1568dbc41e8cea16e696d5446543d4"
+    translation: ""
+    translationHash: ""
+  homingPower:
+    source: "Power of bullet ability. Usually a number between 0 and 1; try 0.1 as a starting point."
+    sourceHash: "sha256:8a6f9f7625a0d33481989e301b367fafe702400693efa62c12ffca75b58f6d4d"
+    translation: ""
+    translationHash: ""
+  homingRange:
+    source: "Range of homing effect around bullet."
+    sourceHash: "sha256:e28ba6aaf7b33140abb7ed5253d9c962dc7c9457ccf6d1f72df3ebf26f3d4363"
+    translation: ""
+    translationHash: ""
+  ignoreSpawnAngle:
+    source: "If true, the angle param in create is ignored."
+    sourceHash: "sha256:0a7cb6f8604b0c1b8c016caf7397debb9da01ca2c9c64ebcdd7195d6f34dc54b"
+    translation: ""
+    translationHash: ""
+  impact:
+    source: "Should knockback follow the bullet's direction"
+    sourceHash: "sha256:50c3d25fdc6472ea1c64313e7afc11080536074227d762c61d98c07ff33cc6c0"
+    translation: ""
+    translationHash: ""
+  inaccuracy:
+    source: "Extra inaccuracy when firing."
+    sourceHash: "sha256:6ed8a638420a75ba65d6362dec839308d657948b8838dcfeb051e53608a365bf"
+    translation: ""
+    translationHash: ""
+  incendAmount:
+    source: "Amount of fires attempted around bullet."
+    sourceHash: "sha256:5951551063738c5280d12c58c667fb21c947c0d3ae14b2d868b74ed3e660d430"
+    translation: ""
+    translationHash: ""
+  incendChance:
+    source: "Chance of fire being created."
+    sourceHash: "sha256:0f8be78d32a7c0581fca116bf5120ac5180a2773e934db9fa3725be9906bcc34"
+    translation: ""
+    translationHash: ""
+  incendSpread:
+    source: "Spread of fires around bullet."
+    sourceHash: "sha256:5c8c2d93a70e484b9377085555afbb4b9400b433297ded5d9b4205331415a0ca"
+    translation: ""
+    translationHash: ""
+  instantDisappear:
+    source: "Whether to instantly make the bullet disappear."
+    sourceHash: "sha256:ae8d1f390c895bfd419bd6c92130d62fbcf2db91687bc61934fa2964e287363c"
+    translation: ""
+    translationHash: ""
+  intervalAngle:
+    source: "Angle offset for interval bullets."
+    sourceHash: "sha256:8ff741974671af54feaea56bc979be9a1de0a26aac02c0249f8702fc0422df11"
+    translation: ""
+    translationHash: ""
+  intervalBullet:
+    source: "Bullet that is created at a fixed interval."
+    sourceHash: "sha256:30a4cb39d199744a786f95866593abf963da976442f570c2f5e78644f990b6ca"
+    translation: ""
+    translationHash: ""
+  intervalBullets:
+    source: "Number of bullet spawned per interval."
+    sourceHash: "sha256:e178147ffd230262748796a813d9876e7d7521a4b2c6b0667763fc94b18bf3c5"
+    translation: ""
+    translationHash: ""
+  intervalDelay:
+    source: "Use a negative value to disable interval bullet delay."
+    sourceHash: "sha256:0d051086079ab667ada139ed6544a04062891efe28d828a4443dfde798f15e2b"
+    translation: ""
+    translationHash: ""
+  intervalRandomSpread:
+    source: "Random angle added to interval bullets."
+    sourceHash: "sha256:944c7c7bc575fd902774f74a06b860294f2035b44065e151c7daba724880ea7f"
+    translation: ""
+    translationHash: ""
+  intervalSpread:
+    source: "Angle spread between individual interval bullets."
+    sourceHash: "sha256:457d18b16ea3f0894fdecf51423a3d775a7ffd488aad63b300fcf381d67b2e4f"
+    translation: ""
+    translationHash: ""
+  keepVelocity:
+    source: "Whether velocity is inherited from the shooter."
+    sourceHash: "sha256:26d1e8576b4013d80241c04eea859ff7628681aebc456af5fd06780d59846aa3"
+    translation: ""
+    translationHash: ""
+  killShooter:
+    source: "Whether to kill the shooter when this is shot. For suicide bombers."
+    sourceHash: "sha256:3e32904952bbbb391f96cb7495529e1847b3a43664a87430a3fbd7d9bba33667"
+    translation: ""
+    translationHash: ""
+  knockback:
+    source: "Knockback in velocity."
+    sourceHash: "sha256:6bf48fedbfb27d235418e788df766ac32f625c53dbff2b5b697e09d85f206f02"
+    translation: ""
+    translationHash: ""
+  laserAbsorb:
+    source: "For piercing lasers, setting this to true makes it get absorbed by plastanium walls."
+    sourceHash: "sha256:b5b1ad55003ffd140787debe01d523fd9de7df33d9c5dc4038c8138ea65592f7"
+    translation: ""
+    translationHash: ""
+  laserBullet:
+    source: "Whether this bullet is considered a laser bullet and thus absorbed by plastanium walls."
+    sourceHash: "sha256:ce541a4c65d6d88528c7895dd19ace4c499e7d29f4628a9b395e9017c052920d"
+    translation: ""
+    translationHash: ""
+  layer:
+    source: "Z layer to drawn on."
+    sourceHash: "sha256:e1a8dcd215f95b70d4b833fc3d9a9f636a153cba24f384a8604e498579ead078"
+    translation: ""
+    translationHash: ""
+  lifeScaleRandMax:
+    source: "Min/max multipliers for lifetime applied to this bullet when spawned."
+    sourceHash: "sha256:4c6cf1437d04bf01fb537cfa586a837ad8d5bc0713b2be8d7e51e0c5f6877570"
+    translation: ""
+    translationHash: ""
+  lifeScaleRandMin:
+    source: "Min/max multipliers for lifetime applied to this bullet when spawned."
+    sourceHash: "sha256:4c6cf1437d04bf01fb537cfa586a837ad8d5bc0713b2be8d7e51e0c5f6877570"
+    translation: ""
+    translationHash: ""
+  lifesteal:
+    source: "Fraction of bullet damage that heals that shooter."
+    sourceHash: "sha256:16106074708b2f7e2c65ad8a5712c939f705d960ad07a7cf26204ef9ab5dcd35"
+    translation: ""
+    translationHash: ""
+  lifetime:
+    source: "Lifetime in ticks."
+    sourceHash: "sha256:c08cc31a11e7abfcbbc8207f1dfd796bf490f25f24a07b6e0a8b79728c839e34"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "Color of light emitted by this bullet."
+    sourceHash: "sha256:807cd0325d392ce7a0a772978429b035d68896df7f3772aa9e6e8286facdc22e"
+    translation: ""
+    translationHash: ""
+  lightOpacity:
+    source: "Opacity of light color."
+    sourceHash: "sha256:4b31740190da58dc6ffa6d37abfef3620c32cc79a0f6c2c9b97e52e5d22bca81"
+    translation: ""
+    translationHash: ""
+  lightRadius:
+    source: "Radius of light emitted by this bullet; <0 to use defaults."
+    sourceHash: "sha256:9f535a71dbe201725191268b80249cd9aec6c6772577b4a9c252e9c05650177b"
+    translation: ""
+    translationHash: ""
+  lightning:
+    source: "Number of separate lightning \"roots\"."
+    sourceHash: "sha256:afbc705df38440ccb63ccb4ef681109c9f40b4660bc731814194e607be3e0c4d"
+    translation: ""
+    translationHash: ""
+  lightningAngle:
+    source: "Offset of lightning relative to bullet rotation."
+    sourceHash: "sha256:5e68aad59f5807190779d78fd960c75e77fdf1f2109d6764e373ede0f4ea37f9"
+    translation: ""
+    translationHash: ""
+  lightningColor:
+    source: "Color of lightning created by bullet."
+    sourceHash: "sha256:29c56e8669383cb85e9310722155160e66c2dcebd6cd82f9c6e3c715169e7c15"
+    translation: ""
+    translationHash: ""
+  lightningCone:
+    source: "Spread of lightning, relative to bullet rotation."
+    sourceHash: "sha256:2e5d86a4139fa15e9dbf1ba9ff2b9d40555e678203a6e0af031b7a4fe8eda955"
+    translation: ""
+    translationHash: ""
+  lightningDamage:
+    source: "Use a negative value to use default bullet damage."
+    sourceHash: "sha256:979265432c0f20cc3d2aaff9267fc52758afd7ed0b8216cb2ad9ae677b4aa935"
+    translation: ""
+    translationHash: ""
+  lightningLength:
+    source: "Length of each lightning strand."
+    sourceHash: "sha256:6c14284720297ba83782d179a63db18663b2990d86688783c71c7729b1492cd4"
+    translation: ""
+    translationHash: ""
+  lightningLengthRand:
+    source: "Extra random length added onto base length of lightning."
+    sourceHash: "sha256:8399aa05abf2b62babe874700e27b80a074018ce1d1fce0bbafb2336947f6620"
+    translation: ""
+    translationHash: ""
+  lightningType:
+    source: "The bullet created at lightning points."
+    sourceHash: "sha256:8074b4fa20d3d93407dc2bce34c5bfb0e30f959479e35e83778d48d64324eda8"
+    translation: ""
+    translationHash: ""
+  makeFire:
+    source: "Whether to make fire on impact"
+    sourceHash: "sha256:8e9d42338da59a2e2647f493da90c2719429a1aea461c8204fd5a9d1847825c8"
+    translation: ""
+    translationHash: ""
+  maxDamageFraction:
+    source: "If positive, limits non-splash damage dealt to a fraction of the target's maximum health."
+    sourceHash: "sha256:89e55846fd274d09a7c04165e5b353aff43379aa3878fb08d1f75b3cb10d1ab1"
+    translation: ""
+    translationHash: ""
+  maxRange:
+    source: "Bullet range positive override."
+    sourceHash: "sha256:a2ec023ed5deeb38b4fe7a0784febfd1d6796b1671f1f79bd09a6bbeb5a6c5d5"
+    translation: ""
+    translationHash: ""
+  minRangeChange:
+    source: "When used in a turret with multiple ammo types, this can be set to a non-zero value to influence minRange"
+    sourceHash: "sha256:5f200d60431825608acde61d86b66fa496d2fe4b3b53025cb96bf74ae55cff6e"
+    translation: ""
+    translationHash: ""
+  optimalLifeFract:
+    source: "Life fraction at which this bullet has the best range/damage/etc. Used for lasers and continuous turrets."
+    sourceHash: "sha256:89eeda8b2da64984f3052c89308e53e78c1302af84928c54a3c2cba798b6234d"
+    translation: ""
+    translationHash: ""
+  parts:
+    source: "Extra visual parts for this bullet."
+    sourceHash: "sha256:73c5f00174cf953260027d2e3da999793c16c5ba1e4bcc931f22c8c6ae92c0f4"
+    translation: ""
+    translationHash: ""
+  pierce:
+    source: "Whether to pierce units."
+    sourceHash: "sha256:a0b458c9d2c95373bce6f109c4b31bc636cf7b024ceba86473a194df32c80173"
+    translation: ""
+    translationHash: ""
+  pierceArmor:
+    source: "If true, unit armor is ignored in damage calculations."
+    sourceHash: "sha256:e6492f6c9c7ca981d9459c8731ba7120aa7d77a51f904e4eb59acd10fab08a0a"
+    translation: ""
+    translationHash: ""
+  pierceBuilding:
+    source: "Whether to pierce buildings."
+    sourceHash: "sha256:a259362305bc0bd686339801b3f49f22d879ac43eff50ec8b3bc2761a93e33fb"
+    translation: ""
+    translationHash: ""
+  pierceCap:
+    source: "Maximum # of pierced objects."
+    sourceHash: "sha256:c7572b30d41a7e5fbd3ba86460a8f922271c9ffbf23dbf63a3f4337be6a1717b"
+    translation: ""
+    translationHash: ""
+  pierceDamageFactor:
+    source: "Multiplier of damage decreased per health pierced."
+    sourceHash: "sha256:e5c7bb3bfb1d4137fbc45d4d5a0dca5d8891ce872779abc8443e414f73b07dbf"
+    translation: ""
+    translationHash: ""
+  pierceFragCap:
+    source: "How many times this bullet can release frag bullets, if pierce = true."
+    sourceHash: "sha256:cb9855e1d82bd469d2d104741943b70f42141185cfa051a17958a33304f282b5"
+    translation: ""
+    translationHash: ""
+  puddleAmount:
+    source: "Liquid count of each puddle created."
+    sourceHash: "sha256:70740ee9c3ba28014cffee659aff87e455ea6fdf3d8bf6099ef2e32f2f08debe"
+    translation: ""
+    translationHash: ""
+  puddleLiquid:
+    source: "Liquid that puddles created are made of."
+    sourceHash: "sha256:d67cd9c00fdd965ef9aab7f0d05e1b09df1d66b74f558ca244adccf90d0e71ef"
+    translation: ""
+    translationHash: ""
+  puddleRange:
+    source: "Range of puddles around bullet position."
+    sourceHash: "sha256:49f9b164a5e9d69ada410318e17cff7dd4416f94b0fc0886ae94bef21a36e9d1"
+    translation: ""
+    translationHash: ""
+  puddles:
+    source: "Number of individual puddles created."
+    sourceHash: "sha256:e27dae34dbdd3c05662e8074c8162b2d24ea73407fc1416749455565a7133cea"
+    translation: ""
+    translationHash: ""
+  randomAngleOffset:
+    source: "Angle offset applied to bullet when spawned each time."
+    sourceHash: "sha256:c9d063cc717479076d6a0a8b4297b233a4462ab5c331bd990c7c930f03ef94f2"
+    translation: ""
+    translationHash: ""
+  range:
+    source: "Range initialized in init()."
+    sourceHash: "sha256:004e180b05fd7afca6d3aef89fa8794fdfa226e4c6127b897c713ea4807e471f"
+    translation: ""
+    translationHash: ""
+  rangeChange:
+    source: "When used in a turret with multiple ammo types, this can be set to a non-zero value to influence range."
+    sourceHash: "sha256:115b3ee8d453e741b99ae8f14228c129b4a2ef88667dabfed10f6bc6f149491a"
+    translation: ""
+    translationHash: ""
+  rangeOverride:
+    source: "When > 0, overrides range even if smaller than base range."
+    sourceHash: "sha256:cddebf23f5c75b6bde51e311cfa9749ff81d8c675381bbed9fe1c0c17c2753f8"
+    translation: ""
+    translationHash: ""
+  recoil:
+    source: "Recoil from shooter entities."
+    sourceHash: "sha256:4fd20700f55dd467bf445d03c0b76a2937f0f581184e1968ff50c98451e5063b"
+    translation: ""
+    translationHash: ""
+  reflectable:
+    source: "Whether this bullet can be reflected."
+    sourceHash: "sha256:84b7489ce4e8c8bdf22e92b7ab3477fa8a3c2ccd86c8e83adc1e4a21b248b72f"
+    translation: ""
+    translationHash: ""
+  reloadMultiplier:
+    source: "Multiplied by turret reload speed to get final shoot speed."
+    sourceHash: "sha256:b05cc0854e9476ec4d975f4769264a1146d7e50d04a0ddcc012dbeb87aa9f8cd"
+    translation: ""
+    translationHash: ""
+  removeAfterPierce:
+    source: "If false, this bullet isn't removed after pierceCap is exceeded. Expert usage only."
+    sourceHash: "sha256:8586ed06d8619aa72631fe28a03ac2655d870d17d80dac7ba2e46a5d9efdf19e"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: "Rotation speed of the bullet velocity as it travels."
+    sourceHash: "sha256:81229d91f2ccc3e70aa7fc473ef85d5403c5bbeff84644a98f9e5a80e2d1046f"
+    translation: ""
+    translationHash: ""
+  scaleKeepVelocity:
+    source: "If keepVelocity = true, whether to reduce lifetime proportionally to the added speed, making range consistent."
+    sourceHash: "sha256:53f2c597e0d6c5dac684f6b1b67bf17c737952baca3559c09165479612da33a2"
+    translation: ""
+    translationHash: ""
+  scaleLife:
+    source: "Whether to scale lifetime (not actually velocity!) to disappear at the target position. Used for artillery."
+    sourceHash: "sha256:041dfe216a12f1a419fc1cbec2c9e71bfb5a3a11f1afcde8e4fff634327d3015"
+    translation: ""
+    translationHash: ""
+  scaledSplashDamage:
+    source: "If true, splash damage is \"correctly\" affected by unit hitbox size. Used for projectiles that do not collide / have splash as their main source of damage."
+    sourceHash: "sha256:8c634167e2fa7f199a71fe75a51a3afeae4613ea78d1e93bcefcf13186cfbf2f"
+    translation: ""
+    translationHash: ""
+  setDefaults:
+    source: "Whether status and despawnHit should automatically be set."
+    sourceHash: "sha256:a4133ecb7b826f1a8f9f0480ca88ac6099946eb63303ebba649e074b4c6269f4"
+    translation: ""
+    translationHash: ""
+  shieldDamageMultiplier:
+    source: "Multiplier of how much base damage is done to force shields."
+    sourceHash: "sha256:3f35d2e57205174701972e8b12baf81e1fb8965de4db9cb9beac6c87b7ea4201"
+    translation: ""
+    translationHash: ""
+  shootEffect:
+    source: "Effect created when shooting."
+    sourceHash: "sha256:c7eb019601b8b2a95d8af71c99fb618b98e5fa4f81de633f38862c0beeb59353"
+    translation: ""
+    translationHash: ""
+  shootPattern:
+    source: "Pattern used to shoot this bullet. If null, uses turret's default pattern."
+    sourceHash: "sha256:e0138b75a83d9326136c4eecb449133b1f9a53572895e5d2bd373df868e863b8"
+    translation: ""
+    translationHash: ""
+  shootSound:
+    source: "Overrides the shoot sound in turrets if set. Does nothing in units, as they can't have multiple ammo types."
+    sourceHash: "sha256:946ce30eaed7e8ef49d41707463fcc85c136471d1b3f97dfa3138b45f9bddd64"
+    translation: ""
+    translationHash: ""
+  showStats:
+    source: "Whether to display the stats of the spawned bullet."
+    sourceHash: "sha256:de06039c1ce7cb3442afad7a99647dd341511eb8aa4709618d20f1727071caab"
+    translation: ""
+    translationHash: ""
+  smokeEffect:
+    source: "Extra smoke effect created when shooting."
+    sourceHash: "sha256:b2a15334c57e5d28f8fdda826d46a0e6db71b7a13eddf6aea0cedf7998feda57"
+    translation: ""
+    translationHash: ""
+  spawnBulletRandomSpread:
+    source: "Random angle spread of spawn bullets."
+    sourceHash: "sha256:cbc0a8549c24421f1f29f8d3d1334e3bc6079634252a200b66c521b3b960e9c7"
+    translation: ""
+    translationHash: ""
+  spawnBullets:
+    source: "Bullets spawned when this bullet is created. Rarely necessary, used for visuals."
+    sourceHash: "sha256:c4c2de29d722aba9002e78a07d46680ead549fcab4d8763aab089e591eefddc7"
+    translation: ""
+    translationHash: ""
+  spawnUnit:
+    source: "Unit spawned _instead of_ this bullet. Useful for missiles."
+    sourceHash: "sha256:96e198106dd8da846eb0785c1804433e84df3a83b8478aab01d22a3cfbb1c4a2"
+    translation: ""
+    translationHash: ""
+  speed:
+    source: "Speed in units/tick."
+    sourceHash: "sha256:e3a5c79d513d99f23f720a44742c1b976a031f5810281e032161e43474aeb0cb"
+    translation: ""
+    translationHash: ""
+  splashDamage:
+    source: "Damage dealt in splash. 0 to disable."
+    sourceHash: "sha256:7ae9ea00eb0710ba5db28e56b200c857cb5e3186f7a041181e6ce44412aa809e"
+    translation: ""
+    translationHash: ""
+  splashDamagePierce:
+    source: "If true, splash damage pierces through tiles."
+    sourceHash: "sha256:3949322eb3c8b8c58fac7871c593e9c91a79f955558d40d22934cf0687d90983"
+    translation: ""
+    translationHash: ""
+  splashDamageRadius:
+    source: "Use a negative value to disable splash damage."
+    sourceHash: "sha256:2d732d457b737af205f6688258dda6c14b8ad2b7a05d51ac390b0b597fef6df6"
+    translation: ""
+    translationHash: ""
+  statLiquidConsumed:
+    source: "If >0, this is displayed divided by the ammo multiplier."
+    sourceHash: "sha256:0fe912229a97e7377b82e2ec32776033c609ba3e76c881aa70ccfb86b35e55ea"
+    translation: ""
+    translationHash: ""
+  statusChance:
+    source: "Chance for this bullet to apply a status effect"
+    sourceHash: "sha256:747b17d6a127627141aa3750fbc4c574a08590af93ebf0f9b76b588c5601e6ec"
+    translation: ""
+    translationHash: ""
+  statusDuration:
+    source: "Intensity of applied status effect in terms of duration."
+    sourceHash: "sha256:b9e29fc2fe3b7c4a388d0865086cddbb274153470abe31ec5746ca0b0a89cee8"
+    translation: ""
+    translationHash: ""
+  sticky:
+    source: "If true, the bullet will \"stick\" to enemies and get deactivated on collision."
+    sourceHash: "sha256:a72da8baf5b017bd540a5922c7bbb348cfa6fd5770b61575a1d760a3b1cf9eb5"
+    translation: ""
+    translationHash: ""
+  stickyExtraLifetime:
+    source: "Extra time added to bullet when it sticks to something."
+    sourceHash: "sha256:fe37b1840f1619d160ba837e28c3ae5ce4101b3c43693b2140f00c75635c4b21"
+    translation: ""
+    translationHash: ""
+  suppressColor:
+    source: "Color used for the regenSuppressSeek effect."
+    sourceHash: "sha256:66e06b1a372cba178ad6b698d679b7d232a32620aeeaeb43e36ef50c6490ecdd"
+    translation: ""
+    translationHash: ""
+  suppressionDuration:
+    source: "Duration of healing block suppression effect."
+    sourceHash: "sha256:b192c0f769ad3cd9de5cef845d66d676375f57e1ad853cb881965f4d74a13f6e"
+    translation: ""
+    translationHash: ""
+  suppressionEffectChance:
+    source: "Chance of suppression effect occurring on block, scaled down by number of blocks."
+    sourceHash: "sha256:2f1a657fa02458ce6088033111e5a0dfbec17947152b5af089f76e61eff86ab2"
+    translation: ""
+    translationHash: ""
+  suppressionRange:
+    source: "Range of healing block suppression effect."
+    sourceHash: "sha256:99218ad2687cb680bff808628f42d9135ecdb2935d2aa3c045f5745709c6bcf9"
+    translation: ""
+    translationHash: ""
+  targetBlocks:
+    source: "Turret only. If false, blocks will not be targeted."
+    sourceHash: "sha256:4b54b4aacc977191478eb5e1c2331ffd5fb5196498748410a97ec8ebc4d5525e"
+    translation: ""
+    translationHash: ""
+  targetMissiles:
+    source: "Turret only. If false, missiles will not be targeted."
+    sourceHash: "sha256:c58a687ac64147f19af09034b8bd17e3e740813245f819b8c9fd0ca38c40c211"
+    translation: ""
+    translationHash: ""
+  trailChance:
+    source: "Chance of trail effect spawning on bullet per tick."
+    sourceHash: "sha256:7544794229cc37efac3276ccad990ea3fb15db6750e5b01c98b80c238d7a653c"
+    translation: ""
+    translationHash: ""
+  trailColor:
+    source: "Color of trail behind bullet."
+    sourceHash: "sha256:a245f552acf8050b676409434f66dcc1f1b1c93e16512a0b6bc4c336dfdc9cfa"
+    translation: ""
+    translationHash: ""
+  trailEffect:
+    source: "Trail effect that is spawned."
+    sourceHash: "sha256:4d05fd2d768f515e09fd0a14a090af6db0219ede9032ec33fa348a854e7a5505"
+    translation: ""
+    translationHash: ""
+  trailInterp:
+    source: "Interpolation for trail width as function of bullet lifetime"
+    sourceHash: "sha256:65a255b14bcfe50d98ecff20eef370afed4baca138eb10dfcf870d928605bb60"
+    translation: ""
+    translationHash: ""
+  trailInterval:
+    source: "Uniform interval in which trail effect is spawned."
+    sourceHash: "sha256:fed23e90ac2bf348c40baefaa7583cdb2c0f01853f2dbd4e5900891d9d4f5144"
+    translation: ""
+    translationHash: ""
+  trailLength:
+    source: "Length of trail quads. Any value <= 0 disables the trail."
+    sourceHash: "sha256:efd410371cffb573df2254cf510d0c674b3e6d45779c2466c082c2e80d449524"
+    translation: ""
+    translationHash: ""
+  trailMinVelocity:
+    source: "Min velocity required for trail effect to spawn."
+    sourceHash: "sha256:cc29b6d8c138c73a763d9d154ef0a341c1f67cc7c2d12d6df13b04b85f8f98f1"
+    translation: ""
+    translationHash: ""
+  trailParam:
+    source: "Rotation/size parameter that is passed to trail. Usually, this controls size."
+    sourceHash: "sha256:d528a5377728422ebd1d80a3066998dc716afa8864f97aaa846f81a5d22e5837"
+    translation: ""
+    translationHash: ""
+  trailRotation:
+    source: "Whether the parameter passed to the trail is the bullet rotation, instead of a flat value."
+    sourceHash: "sha256:3db452ae871211efe813e7784c8bbb051689b9c24caada93a410e46abe49703a"
+    translation: ""
+    translationHash: ""
+  trailSinMag:
+    source: "If trailSinMag > 0, these values are applied as a sine curve to trail width."
+    sourceHash: "sha256:c290f176bab9c163b181653028f166e0d4716d52a5a8224b939266b792d7fbdb"
+    translation: ""
+    translationHash: ""
+  trailSinScl:
+    source: "If trailSinMag > 0, these values are applied as a sine curve to trail width."
+    sourceHash: "sha256:c290f176bab9c163b181653028f166e0d4716d52a5a8224b939266b792d7fbdb"
+    translation: ""
+    translationHash: ""
+  trailSpread:
+    source: "Random offset of trail effect."
+    sourceHash: "sha256:02fb39f050a73e77540a02475dd017d8178624da1343d9de7415ed6fbd7d5791"
+    translation: ""
+    translationHash: ""
+  trailWidth:
+    source: "Width of trail, if trailLength > 0"
+    sourceHash: "sha256:e6d1e5b13592c30c0d9e5b419af235e6d7b4fc5d56e34fa93e92156d034cec22"
+    translation: ""
+    translationHash: ""
+  underwater:
+    source: "If true, this bullet is rendered underwater. Highly experimental!"
+    sourceHash: "sha256:cebc02ccb44bd193b086ff4a465fdfd3e683d2a852adf8c194c9e8b883d8d04f"
+    translation: ""
+    translationHash: ""
+  unitSort:
+    source: "Turret only. Function for choosing which unit to target. Overrides turret sorting"
+    sourceHash: "sha256:ff75e6b71d96815b76508ad3e43541997631c6933fc8e9caf4b5d3206721b761"
+    translation: ""
+    translationHash: ""
+  velocityScaleRandMax:
+    source: "Min/max multipliers for velocity applied to this bullet when spawned."
+    sourceHash: "sha256:169ce7050cf4db56f11c56f25cb39c27ffab590e11fae2ea17624fa0d26082ec"
+    translation: ""
+    translationHash: ""
+  velocityScaleRandMin:
+    source: "Min/max multipliers for velocity applied to this bullet when spawned."
+    sourceHash: "sha256:169ce7050cf4db56f11c56f25cb39c27ffab590e11fae2ea17624fa0d26082ec"
+    translation: ""
+    translationHash: ""
+  weaveMag:
+    source: "Intensity of bullet weaving. Note that this may make bullets inaccurate."
+    sourceHash: "sha256:7790510a4187ea3abbe3538f1bb5a5c4d84e784e8485ab8554b7fe81214099b0"
+    translation: ""
+    translationHash: ""
+  weaveRandom:
+    source: "If true, the bullet weave will randomly switch directions on spawn."
+    sourceHash: "sha256:48e5b54d7e1b1b1d3e3aae3363796436807787964fafaa76b4041e327a4d1d80"
+    translation: ""
+    translationHash: ""
+  weaveScale:
+    source: "Scale of bullet weave pattern. Higher -> less vibration."
+    sourceHash: "sha256:f89fb325bb9ac749f4b391f068d783f5d0eb62743eb7fa624ca81c3493141e54"
+    translation: ""
+    translationHash: ""
+removed: {}

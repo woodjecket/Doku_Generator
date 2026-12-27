@@ -1,0 +1,25 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.weapons.PointDefenseWeapon"
+doc:
+  source: |-
+    Note that this requires several things:
+
+    - A bullet with positive maxRange
+    - A bullet with positive damage
+    - Rotation
+  sourceHash: "sha256:490050f9c3badce06d09b174b340dc6b421455b8a6acd2bfc31290228c5557e4"
+  translation: ""
+  translationHash: ""
+fields:
+  beamEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  color:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

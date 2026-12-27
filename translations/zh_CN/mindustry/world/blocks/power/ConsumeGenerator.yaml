@@ -1,0 +1,55 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.power.ConsumeGenerator"
+doc:
+  source: "A generator that just takes in certain items or liquids."
+  sourceHash: "sha256:35729304c43e08137c8405ad382d71e3a99d2bafa404ce91df470c062fadc537"
+  translation: ""
+  translationHash: ""
+fields:
+  baseLightRadius:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  consumeEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  effectChance:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explodeOnFull:
+    source: "If true, this block explodes when outputLiquid exceeds capacity."
+    sourceHash: "sha256:998098a1e25a3cf222e7904647a60fe06da87a701b915c6f4ae01664e2ec49af"
+    translation: ""
+    translationHash: ""
+  generateEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  generateEffectRange:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  itemDuration:
+    source: "The time in number of ticks during which a single item will produce power."
+    sourceHash: "sha256:34462c0047ff0c5b40b1dfa047a76d03b6a0729562e2bb876bc56d156bf0ed8e"
+    translation: ""
+    translationHash: ""
+  outputLiquid:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  warmupSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

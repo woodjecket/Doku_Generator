@@ -1,0 +1,1085 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.UnitType"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  abilities:
+    source: "list of \"abilities\", which are various behaviors that update each frame"
+    sourceHash: "sha256:abe38c5f347b2ccd84b8cfa67b47b117eb965abfb707c340879e61600cf3f1f6"
+    translation: ""
+    translationHash: ""
+  accel:
+    source: "acceleration as fraction of speed"
+    sourceHash: "sha256:1079991a37cc68e1a3dbfc906da8fad40621640b6b1db6e0cb80eb847e09e8f0"
+    translation: ""
+    translationHash: ""
+  aimDst:
+    source: "Minimum distance from this unit that weapons can target. Prevents units from firing \"inside\" the unit."
+    sourceHash: "sha256:7bcd80431103aa1c636ccc4893ea26e9bdd0e19849aa11f2ae0b8ca2906ec832"
+    translation: ""
+    translationHash: ""
+  allowChangeCommands:
+    source: "A value of false is used to hide command changing UI in unit factories."
+    sourceHash: "sha256:fa5a6075f2b61e763111cf3f38e0e92fc39ed7b4cffed7022cff2e06546acfa8"
+    translation: ""
+    translationHash: ""
+  allowLegStep:
+    source: "if true and this is a legged unit, this unit can walk over blocks."
+    sourceHash: "sha256:6d579a50f7fcf59422820097d5644f5ed5ddb672fdc7e3a16416faa57d6f7cbc"
+    translation: ""
+    translationHash: ""
+  allowedInPayloads:
+    source: "if false, this unit cannot be moved into payloads"
+    sourceHash: "sha256:3afaef4e8a9a4bfe6ac824b65d844c11a23ed67d3bbcd6589e606671204014d5"
+    translation: ""
+    translationHash: ""
+  alwaysCreateOutline:
+    source: "if true, this modded unit always has a -outline region generated for its base. Normally, outlines are ignored if there are no top = false weapons."
+    sourceHash: "sha256:c3bb35aca37aede0916a2cd4b2a311634b8950a270273916ef1edb84e8bd889d"
+    translation: ""
+    translationHash: ""
+  alwaysShootWhenMoving:
+    source: "if true, this unit will always shoot while moving regardless of slowdown"
+    sourceHash: "sha256:8608683e8767622c28d2d8004d35a01acec4984076b5cdf957ffdc32b7efca46"
+    translation: ""
+    translationHash: ""
+  ammoCapacity:
+    source: "@deprecated only kept for compatibility with some turrets that query this field! Remove this from your code immediately!"
+    sourceHash: "sha256:cae0faa0f5e6a0e521f0ce44e920f1bf05a5187933cb6382167bd2a67d52a151"
+    translation: ""
+    translationHash: ""
+  armor:
+    source: "incoming damage is reduced by this amount"
+    sourceHash: "sha256:f30675ca2796bb940ca14c695ff20f2915a7988d05950905060dbaf59daa621d"
+    translation: ""
+    translationHash: ""
+  autoDropBombs:
+    source: "AI flag: if true, this unit will drop bombs under itself even when it is not next to its 'real' target. used for carpet bombers"
+    sourceHash: "sha256:12e407ccbc94589da73b205dbc3c05c7d59c373209cbe171b50474209c866150"
+    translation: ""
+    translationHash: ""
+  autoFindTarget:
+    source: "if false, RTS AI controlled units do not automatically attack things while moving."
+    sourceHash: "sha256:937b2c1283362b4411016d4c9299b8e9c3f6a2fb5cbdccd1101e06a874c1a177"
+    translation: ""
+    translationHash: ""
+  baseLegStraightness:
+    source: "how straight the leg base/origin is (0 = circular, 1 = line)"
+    sourceHash: "sha256:3ad7fe2e74c16db565ba6bb98c198db54d3df5d534632453fa2efac98fada05f"
+    translation: ""
+    translationHash: ""
+  baseRotateSpeed:
+    source: "mech base rotation speed in degrees/t"
+    sourceHash: "sha256:b244645b7321a854b37e588f8062259bacbe5f085d003f7ea9dbcb8fe59c3c66"
+    translation: ""
+    translationHash: ""
+  boostMultiplier:
+    source: "multiplier for speed when boosting"
+    sourceHash: "sha256:aee93c9d59ecbd94cd44fea1a4cdbdf9803a3c63f72dad7fdf68a63089e2e60f"
+    translation: ""
+    translationHash: ""
+  boostWhenBuilding:
+    source: "if true, this unit will always boost when using builder AI"
+    sourceHash: "sha256:8bf4a54ee857284f580b195ecedf869df02ecb8bca53f17eeb99de10b26f28ce"
+    translation: ""
+    translationHash: ""
+  boostWhenMining:
+    source: "if true, this unit will always boost when using miner AI"
+    sourceHash: "sha256:7c156891459dbc2173f33a5d8107e5d51c286caefdbecc2542b25e9026af4d90"
+    translation: ""
+    translationHash: ""
+  bounded:
+    source: "If false, this unit is not pushed away from map edges."
+    sourceHash: "sha256:828aeb236e9ca8d63f4c687ee869ba54e1e466005ac44e4140bd93ff88fca40a"
+    translation: ""
+    translationHash: ""
+  buildBeamOffset:
+    source: "Visual offset of the build beam from the front."
+    sourceHash: "sha256:7dc85a656195f71e5781e8fd9a0f6c92684a307b5ad547a796e044046e4d4280"
+    translation: ""
+    translationHash: ""
+  buildRange:
+    source: "range at which this unit can build"
+    sourceHash: "sha256:71a5b5a04a26a5b2e18c2a063ade91f4fc6e395a3b1c7118c33975d2b0924cee"
+    translation: ""
+    translationHash: ""
+  buildSpeed:
+    source: "building speed multiplier; <0 to disable."
+    sourceHash: "sha256:de87b7074dbd09e8be23d20900c2c34edac9f7127d9e455c78e6549ade6fc9e1"
+    translation: ""
+    translationHash: ""
+  canAttack:
+    source: "if false, this unit has no weapons that can attack."
+    sourceHash: "sha256:ccf704cfd6fdb76a46920f420d5bf1e10755a65e57905f128524560847d9df08"
+    translation: ""
+    translationHash: ""
+  canBoost:
+    source: "if true, this unit can boost into the air if a player/processors controls it"
+    sourceHash: "sha256:9e03b032b729481c7f19357f7101c20c53b23330a7a1d4eb19ba4c352afbc5ea"
+    translation: ""
+    translationHash: ""
+  canDrown:
+    source: "if true, this ground unit will drown in deep liquids."
+    sourceHash: "sha256:aea638434f6f137de49e9bc08c217b2bd431c1f2f8cba2053fb4b771b7f927a1"
+    translation: ""
+    translationHash: ""
+  canHeal:
+    source: "whether the unit can heal blocks. Initialized in init()"
+    sourceHash: "sha256:b53ddad0025217efb574e421f9e20f7474dfe91d429bfd363ad29d6d6de5285f"
+    translation: ""
+    translationHash: ""
+  circleTarget:
+    source: "AI flag: if true, this flying unit circles around its target like a bomber"
+    sourceHash: "sha256:38e5b3f16f6b3b538cc1b351ca31cf61133740bf5eca0c091bf00353fb0289fd"
+    translation: ""
+    translationHash: ""
+  circleTargetRadius:
+    source: "radius for circleTarget, if true"
+    sourceHash: "sha256:2ad6cbceec3341be0ffbe268b5b165446d5774d2a453e97da5dca21b5223e169"
+    translation: ""
+    translationHash: ""
+  clipSize:
+    source: "graphics clipping size; <0 to calculate automatically"
+    sourceHash: "sha256:e2aac9f5495bddf159a4ab0255a453285daa8de5b0972d4867ca9cf178499557"
+    translation: ""
+    translationHash: ""
+  commands:
+    source: "Commands available to this unit through RTS controls. An empty array means commands will be assigned based on unit capabilities in init()."
+    sourceHash: "sha256:4528593b37331e047547a2983c6ca4a57f4c035fe86f735ac93ab9a697448526"
+    translation: ""
+    translationHash: ""
+  controlSelectGlobal:
+    source: "If true, the unit can be selected with the global selection hotkey (shift+g)."
+    sourceHash: "sha256:91ce494d7dbb702e24de8198c9b41ff0239910fbe0c97da1d07280f3fd1b8e7c"
+    translation: ""
+    translationHash: ""
+  coreUnitDock:
+    source: "if true, this core unit will \"dock\" to other units, making it re-appear when \"undocking\"."
+    sourceHash: "sha256:170448ad268a5421b0968171e13e91dcba9fbf78df87b5b487d9375e17408e8c"
+    translation: ""
+    translationHash: ""
+  crashDamageMultiplier:
+    source: "multiplier for damage this (flying) unit deals when crashing on enemy things"
+    sourceHash: "sha256:f01d51f00f0a48beff1e5841788d8d1679f0b75879321253509c99ff96a2ed96"
+    translation: ""
+    translationHash: ""
+  crawlSlowdown:
+    source: "speed multiplier this unit will have when crawlSlowdownFrac is met."
+    sourceHash: "sha256:96e01fc9229686f1e06335d1d64fca5e68e0439fbdfdaf6a5c9fd44b797080ca"
+    translation: ""
+    translationHash: ""
+  crawlSlowdownFrac:
+    source: "the fraction of solids under this block necessary for it to reach crawlSlowdown."
+    sourceHash: "sha256:26125a204f0f3bce5fed40728820c480c6436dce24819e9faf5da705772bb3c9"
+    translation: ""
+    translationHash: ""
+  createScorch:
+    source: "if false, no scorch marks are created when this unit dies"
+    sourceHash: "sha256:7ac90e0bdb12be05df38807b327d2e19aeebc5313db08a1ae16ab25912563a78"
+    translation: ""
+    translationHash: ""
+  createWreck:
+    source: "if false, no falling \"corpse\" is created when this unit dies."
+    sourceHash: "sha256:a581404707ebf6ae04083b53cd9948e21bed3e72822a40e2ffe49595dd93e39a"
+    translation: ""
+    translationHash: ""
+  crushDamage:
+    source: "damage dealt to blocks under this tank/crawler every frame."
+    sourceHash: "sha256:efc18e9c33ec5f73d797929a86eb566c07f4681c305e85f6384e6aaa2e839100"
+    translation: ""
+    translationHash: ""
+  crushFragile:
+    source: "if true, 'fragile' blocks will instantly be crushed in a 1x1 area around the tank"
+    sourceHash: "sha256:6d9c15e1d4b7eff6d4f177804fc7c3367af77fb49d4d7c3344be5097316bdb49"
+    translation: ""
+    translationHash: ""
+  deathExplosionEffect:
+    source: "effect created when this unit dies"
+    sourceHash: "sha256:50d3477e5c3a1fffa4ca3a91e94b0590968e9337129c271511de376339498294"
+    translation: ""
+    translationHash: ""
+  deathShake:
+    source: "shake on unit death"
+    sourceHash: "sha256:f046e9c5e64151a08f71c011ffb7fe90ada22fcf01a1221eeabc5c1e116a9f92"
+    translation: ""
+    translationHash: ""
+  deathSound:
+    source: "sound played when this unit explodes (*not* when it is shot down)"
+    sourceHash: "sha256:ce1b2c827c27fd124e0339461a0b2d75020cdbcaf09f703e500d3f34227b381c"
+    translation: ""
+    translationHash: ""
+  deathSoundVolume:
+    source: "volume of death sound"
+    sourceHash: "sha256:2d4974677d191e5e1ef52f7458d7f701feb9abd9e476501efb849609f61eeee4"
+    translation: ""
+    translationHash: ""
+  defaultCommand:
+    source: "Command to assign to this unit upon creation. Null indicates the first command in the array."
+    sourceHash: "sha256:559d60944795e7ba44a977ffb8cce2234f7ddb6018681d6f065b9027842196a7"
+    translation: ""
+    translationHash: ""
+  descentSpeed:
+    source: "boosting descent speed as fraction"
+    sourceHash: "sha256:782f62b10e7a1a8d56fe1a48e00744aabd7cedbf64cf3cf4a39f1acca73908fe"
+    translation: ""
+    translationHash: ""
+  dpsEstimate:
+    source: "a VERY ROUGH estimate of unit DPS; initialized in init()"
+    sourceHash: "sha256:10b3d6cd35c82706df84207b6997a14a7f3510ab976d4cada2f8b6011a44fa64"
+    translation: ""
+    translationHash: ""
+  drag:
+    source: "movement drag as fraction"
+    sourceHash: "sha256:bb239a83be4ee3f91311eec301270666b77d1eb2a0362e3d130b6b23bd561698"
+    translation: ""
+    translationHash: ""
+  drawBody:
+    source: "if false, the unit body is not drawn."
+    sourceHash: "sha256:fed53c9052a384924124fc483c2cb78d98b55ee3557e3c0bdf9136aef698c30c"
+    translation: ""
+    translationHash: ""
+  drawBuildBeam:
+    source: "if true, this unit will draw its building beam towards blocks."
+    sourceHash: "sha256:f105e4748d79d6ae36482a567de9c7d839930a2e72aed543096b77daab481e24"
+    translation: ""
+    translationHash: ""
+  drawCell:
+    source: "if false, the team indicator/cell is not drawn."
+    sourceHash: "sha256:61747fbf8129aa7d60adfddee3efcd1349044098ae36b2fb21a689408d432549"
+    translation: ""
+    translationHash: ""
+  drawItems:
+    source: "if false, carried items are not drawn."
+    sourceHash: "sha256:4082d57354adc9e1dcd1759c3fa52d14d6304641ffde51e3bb7a1a569062190f"
+    translation: ""
+    translationHash: ""
+  drawMineBeam:
+    source: "if true, this unit will draw its mining beam towards blocks"
+    sourceHash: "sha256:b60afa8e9ffce1fd0621981cb2e55b576e1212decdc1276d11caf3a60fe4aeda"
+    translation: ""
+    translationHash: ""
+  drawMinimap:
+    source: "if false, the unit is not drawn on the minimap."
+    sourceHash: "sha256:d62a3dd8a5985ffc39fb120845c61cd9b65491226e70514b4d0c0e77e60c3b79"
+    translation: ""
+    translationHash: ""
+  drawShields:
+    source: "if false, the unit shield (usually seen in waves) is not drawn."
+    sourceHash: "sha256:07ca94b51f1c56e66c14422bacb5c17cb0923c85943a882b9ae2a250e15c5953"
+    translation: ""
+    translationHash: ""
+  drawSoftShadow:
+    source: "if false, the soft shadow is not drawn."
+    sourceHash: "sha256:5196b7ce0cc50d6af9d85807b53c968d3577e97208ae9de0190a29eef30966ec"
+    translation: ""
+    translationHash: ""
+  drownTimeMultiplier:
+    source: "multiplier for how slowly this unit drowns - higher numbers, slower drowning."
+    sourceHash: "sha256:a93622a011809e36b1a3774e17e9535ebac32f8d115b1d8dc8bde6089bec6bc7"
+    translation: ""
+    translationHash: ""
+  emitWalkEffect:
+    source: "Whether to emit a splashing effect in water (fasle implies emitWalkSound false)."
+    sourceHash: "sha256:bfac37ed51b61ebc78511df2639c47fbfdccfc414a27c06fc2d208219dc5725b"
+    translation: ""
+    translationHash: ""
+  emitWalkSound:
+    source: "Whether to emit a splashing noise in water."
+    sourceHash: "sha256:3fd0a575ced8a6846105eddf0de8a6353e850937b9a37022ada589053d909db7"
+    translation: ""
+    translationHash: ""
+  engineColor:
+    source: "override for all engine colors"
+    sourceHash: "sha256:cc3702c6a7818959577ac19ad71197b6e79f847c107eb6314b501aabbe8e7b10"
+    translation: ""
+    translationHash: ""
+  engineColorInner:
+    source: "color for inner portions of engines"
+    sourceHash: "sha256:91f881d6ab31d5c0b3e1d550397a827d08d5c7e0f40b5b24dd645c84dffe1259"
+    translation: ""
+    translationHash: ""
+  engineLayer:
+    source: "layer of all engines (<0 for default)"
+    sourceHash: "sha256:efd65c765a96cce40a737fb5dcd8f788bb337e943bbc733ed01fdbcf453889d2"
+    translation: ""
+    translationHash: ""
+  engineOffset:
+    source: "backwards engine offset from center of unit"
+    sourceHash: "sha256:fa939ee82148874b98d7bd7b9c1bc9d3b1c797b02cc6e24c2b2befa5853d0a2e"
+    translation: ""
+    translationHash: ""
+  engineSize:
+    source: "main engine radius"
+    sourceHash: "sha256:5c6d614d1172fad0bbc8f4d7c8a14510c15b31898e360c91572246f239533002"
+    translation: ""
+    translationHash: ""
+  envDisabled:
+    source: "The environment flags that this unit *cannot* function in. If the env matches any of these, it will explode or be disabled."
+    sourceHash: "sha256:b2112b2ba3421f0e3b617f1cddaf943becde92300680f7a7740a508cb1e07da6"
+    translation: ""
+    translationHash: ""
+  envEnabled:
+    source: "The environment flags that this unit can function in. If the env matches any of these, it will be enabled."
+    sourceHash: "sha256:860acfcceefef304fbcdfbcdd2429124b5937e2dce4c1ad0c341e208b089fc60"
+    translation: ""
+    translationHash: ""
+  envRequired:
+    source: "Environmental flags that are *all* required for this unit to function. 0 = any environment"
+    sourceHash: "sha256:952acf7136ad2fdb801ac1ad28d6c15b247be57dc369a5d42d57f47279c571c7"
+    translation: ""
+    translationHash: ""
+  faceTarget:
+    source: "if true, this unit will attempt to face its target when shooting/aiming at it"
+    sourceHash: "sha256:87094a37f54ec096ce0a1644d7066c9a47ccd19a6d1ff10c7995c2c96de03c50"
+    translation: ""
+    translationHash: ""
+  fallEffect:
+    source: "effect that this unit emits when falling"
+    sourceHash: "sha256:fba94ed13a991c7cee110c72b59b4d46434acbeb9736f4181eef029f61d9b2aa"
+    translation: ""
+    translationHash: ""
+  fallEngineEffect:
+    source: "effect created at engine when unit falls."
+    sourceHash: "sha256:e488d80bb7a3a64a8f77cdea406ebec4c7438051a783c2bb1672ed262833d28d"
+    translation: ""
+    translationHash: ""
+  fallSpeed:
+    source: "how fast this unit falls upon death"
+    sourceHash: "sha256:ed2089a21b70abfaf5779b7c4436ddc90500e5ea0c45a37ba3fecd95bd789616"
+    translation: ""
+    translationHash: ""
+  flipBackLegs:
+    source: "TODO neither of these appear to do much"
+    sourceHash: "sha256:18a5b743c683f16ee45c006a9c9d180436fd939bce8d5cec80e5a5e03ba15162"
+    translation: ""
+    translationHash: ""
+  flipLegSide:
+    source: "TODO neither of these appear to do much"
+    sourceHash: "sha256:18a5b743c683f16ee45c006a9c9d180436fd939bce8d5cec80e5a5e03ba15162"
+    translation: ""
+    translationHash: ""
+  floorMultiplier:
+    source: "how affected this unit is by terrain"
+    sourceHash: "sha256:286a6f09c6cf4f73967db7f3fb59fec0b24d0aa45770c1f6eb8d322d669b6239"
+    translation: ""
+    translationHash: ""
+  flowfieldPathType:
+    source: "Cost type ID for flow field/enemy AI pathfinding."
+    sourceHash: "sha256:076e184bd9b3755cabfed13e62661fb59799317b60e633c72481a531f632d37c"
+    translation: ""
+    translationHash: ""
+  flying:
+    source: "if true, the unit is always at elevation 1"
+    sourceHash: "sha256:e5c6cdeabd909b0110812984c7660ab223669d555aa84ab2dacb9147c30f9f3b"
+    translation: ""
+    translationHash: ""
+  flyingLayer:
+    source: "For units that fly, the layer upon which this unit is drawn. If no value is set, defaults to Layer.flyingUnitLow or Layer.flyingUnit depending on lowAltitude"
+    sourceHash: "sha256:cf112bc88200ae02b9d2c83f9048b16cbe429b357e49e65b319a945dc9684497"
+    translation: ""
+    translationHash: ""
+  fogRadius:
+    source: "fog view radius in tiles. <0 for automatic radius."
+    sourceHash: "sha256:bd6f7dd911f9de1c51a4b8256a26933423ecb9fa7a9730d0ca0312814fd76115"
+    translation: ""
+    translationHash: ""
+  forceMultiTarget:
+    source: "if true, this unit will be able to have multiple targets, even if it only has one mirrored weapon."
+    sourceHash: "sha256:7b55cb6b4ff414a6779033945e8b1065e86fb982f3bc6bddb8c3f46de0bb15c4"
+    translation: ""
+    translationHash: ""
+  generateFullIcon:
+    source: "for vanilla content only - if false, skips the full icon generation step."
+    sourceHash: "sha256:dc02756bfbf023ec221ff90764d2e81e470616cdde24273d8802ddb7bf68e001"
+    translation: ""
+    translationHash: ""
+  groundLayer:
+    source: "for ground units, the layer upon which this unit is drawn"
+    sourceHash: "sha256:d4f31929c0500e1e7be3d70b4eda10bec93097106f86c64a07619c14c6822ec1"
+    translation: ""
+    translationHash: ""
+  healColor:
+    source: "color that this unit flashes when getting healed (if healFlash is true)"
+    sourceHash: "sha256:9f1af4ac6bf480068f91ebe9a3e5a372d0d988093ced59dc551bb73d392c1ff7"
+    translation: ""
+    translationHash: ""
+  healFlash:
+    source: "if true, this unit flashes when being healed"
+    sourceHash: "sha256:26d4ec128d69ab72c9c3cf1981e633bba119d0d83edd5a4d35c5061e240e9c87"
+    translation: ""
+    translationHash: ""
+  health:
+    source: "raw health amount"
+    sourceHash: "sha256:0740f4752de65f4140f157e9c73e0a002a79da0837900eaae63554b04758a118"
+    translation: ""
+    translationHash: ""
+  hidden:
+    source: "if true, this unit won't show up in the database or various other UIs."
+    sourceHash: "sha256:2b2171932845cd5c1dfbf78801bd5190e368077b9e9d6ab6f5b9667623627425"
+    translation: ""
+    translationHash: ""
+  hitSize:
+    source: "size of one side of the hitbox square"
+    sourceHash: "sha256:9a8564118843f1e40681b8e9f4585839f24d0e608d1749ed3f2d908ff1744a69"
+    translation: ""
+    translationHash: ""
+  hittable:
+    source: "if false, this unit cannot be hit by bullets or explosions"
+    sourceHash: "sha256:9cea3d49ab528a029f71532c1eb6b427ff14f9538ff9f809d8870c19c1a52918"
+    translation: ""
+    translationHash: ""
+  homingDelay:
+    source: "ticks that must pass before this missile starts homing."
+    sourceHash: "sha256:70e317af562f98286fc87d389a001f6b957aaceb091ab621c6abe732d87111e4"
+    translation: ""
+    translationHash: ""
+  hoverable:
+    source: "whether this unit has a hover tooltip"
+    sourceHash: "sha256:5cd953b46a1897830d4f2b7574283873b071d8b6ae949c8235e1f0310d66b9e6"
+    translation: ""
+    translationHash: ""
+  hovering:
+    source: "if true, this unit will not be affected by the floor under it."
+    sourceHash: "sha256:16ee46f24e50e3c97ed7c0119f18b3c09174653d63f17988eabe4c3aa8c53fdb"
+    translation: ""
+    translationHash: ""
+  internal:
+    source: "if true, this unit is for internal use only and does not have a sprite generated."
+    sourceHash: "sha256:b678f5ad24c9d3a7a1b419ae71bc0b66b710410794c6e248eee5b230d35634aa"
+    translation: ""
+    translationHash: ""
+  internalGenerateSprites:
+    source: "For certain units, generating sprites is still necessary, despite being internal."
+    sourceHash: "sha256:75700a27a2ef3289b8ee7de345297e84a4d8bcb86386f20731624cc2f72aa27a"
+    translation: ""
+    translationHash: ""
+  isEnemy:
+    source: "if true, this unit counts as an enemy in the wave counter (usually false for support-only units)"
+    sourceHash: "sha256:5adda767cc38b136aff27d8cb03d4d26e6beb05a7463cd953862565752711411"
+    translation: ""
+    translationHash: ""
+  itemCapacity:
+    source: "amount of items this unit can carry; <0 to determine based on hitSize."
+    sourceHash: "sha256:c501c9156897aec8b12e9ca2ccfc7f0bd136d7cc180614de8920d6c1f612e1ed"
+    translation: ""
+    translationHash: ""
+  itemOffsetY:
+    source: "visual backwards offset of items on unit"
+    sourceHash: "sha256:3e1f5047caf5802a81faeb3ee2d64c957f34d3cf1f43069f3c248725b7e47b3e"
+    translation: ""
+    translationHash: ""
+  killable:
+    source: "if false, this unit does not take damage and cannot be kill() / destroy()-ed."
+    sourceHash: "sha256:f42653e88fc45745fd4762a80d019195b4af803f45848004afc683757edfd6f3"
+    translation: ""
+    translationHash: ""
+  knockbackMultiplier:
+    source: "multiplier for knockback this unit receives"
+    sourceHash: "sha256:a7509e3145d81005d7541847fbd0f064cdd2ccd4374a71620df9b97a5dc9a029"
+    translation: ""
+    translationHash: ""
+  legBaseOffset:
+    source: "leg offset from the center of the unit"
+    sourceHash: "sha256:8611f0b85609b37441401895a46385a5381639b7a0622f7b4534b7b8f7d60f3e"
+    translation: ""
+    translationHash: ""
+  legBaseUnder:
+    source: "If true, the base (further away) leg region is drawn under instead of over."
+    sourceHash: "sha256:ff943dd28691384f46cb9917576df0f720b1e68db4a45beb904912176db20fbc"
+    translation: ""
+    translationHash: ""
+  legContinuousMove:
+    source: "If true, legs always try to move around even when the unit is not moving (leads to more natural behavior)"
+    sourceHash: "sha256:9d57af66cbfb07714d6501b693acfcfbc50ec4b81184f5f142634c631e12709e"
+    translation: ""
+    translationHash: ""
+  legCount:
+    source: "number of legs this unit has (must have the correct type to function!)"
+    sourceHash: "sha256:4b415cc94403d7bb7ffe894395e4287c79292eb76a11bff8b7bc9fc354d04300"
+    translation: ""
+    translationHash: ""
+  legExtension:
+    source: "for legs without \"joints\", this is how much the second leg sprite is moved \"back\" by, so it covers the joint region (it's hard to explain without an image)"
+    sourceHash: "sha256:a163cc002a98fb9c1ddd54d6b37c9f953d82e96b2535890acdd0453617ccb097"
+    translation: ""
+    translationHash: ""
+  legForwardScl:
+    source: "scale for how far in front (relative to unit velocity) legs try to place themselves; if legs lag behind a unit, increase this number"
+    sourceHash: "sha256:104a12c105b6283a40671c6b7e9c9acb39623e828a6a9744828f56447e1650cc"
+    translation: ""
+    translationHash: ""
+  legGroupSize:
+    source: "size of groups in which legs move. for example, insects (6 legs) usually move legs in groups of 3."
+    sourceHash: "sha256:fe1dc0eb35bc32cdfd20655ac7090866b57bc6d683f218b558219bf7e448438c"
+    translation: ""
+    translationHash: ""
+  legLength:
+    source: "total length of a leg (both segments)"
+    sourceHash: "sha256:2bc274ac22fafc56e65cfbed1d175cb9f31963f3fa11d03fa2e3504c6b5a7633"
+    translation: ""
+    translationHash: ""
+  legLengthScl:
+    source: "scaling for how far away legs *try* to be from the body (not their actual length); e.g. if set to 0.5, legs will appear somewhat folded"
+    sourceHash: "sha256:a43efa5cf827d24508443639a887ef672ff217040266200e30d81d440ab1a3bf"
+    translation: ""
+    translationHash: ""
+  legMaxLength:
+    source: "maximum length of an individual leg as fraction of real length"
+    sourceHash: "sha256:b29abfb3bfe1fe6722ae633ed1fef6271478713b18645b81d71e3a1d71008f66"
+    translation: ""
+    translationHash: ""
+  legMinLength:
+    source: "minimum length of an individual leg as fraction of real length"
+    sourceHash: "sha256:9100c1fe6a1faf6836b1218bd3c75681a28c155118e3971e3e8f384d62696aac"
+    translation: ""
+    translationHash: ""
+  legMoveSpace:
+    source: "scaling for space between leg movements"
+    sourceHash: "sha256:921ff0aaee9af00e7fff8e111b60e805c6ca6cb8484e5f8a776b80f80c4652c2"
+    translation: ""
+    translationHash: ""
+  legPairOffset:
+    source: "Higher values of this field make groups of legs move less in-sync with each other."
+    sourceHash: "sha256:13c4be26054e21247408e6c019226b0034433c3df45ccf6730346a74238ef722"
+    translation: ""
+    translationHash: ""
+  legPhysicsLayer:
+    source: "for legged units, setting this to false forces it to be on the ground physics layer."
+    sourceHash: "sha256:a949f8156d04226d0288f4c5640ffc43bce176bd9fc485b6b4ec5e0da5a9a8be"
+    translation: ""
+    translationHash: ""
+  legSpeed:
+    source: "how fast individual legs move towards their destination (non-linear)"
+    sourceHash: "sha256:3b852f574e626527e0acd94c1362f4f43a832cab042c42cdf339c7a6b4e707fd"
+    translation: ""
+    translationHash: ""
+  legSplashDamage:
+    source: "splash damage dealt when a leg touches the ground"
+    sourceHash: "sha256:29bf5bdec8226561b930390e19c3c2ea22446193419294931610320aced55056"
+    translation: ""
+    translationHash: ""
+  legSplashRange:
+    source: "splash damage radius of legs"
+    sourceHash: "sha256:5b5a809c77195cc40429679a9a8a04e7074b7dc14084fdfca28387bdc11232b3"
+    translation: ""
+    translationHash: ""
+  legStraightLength:
+    source: "if legStraightness > 0, this is the scale for how far away legs are from the body horizontally"
+    sourceHash: "sha256:507bf82c3e29c204fa496e4941b494d08220f9c293b10070a8b49513ba062a1f"
+    translation: ""
+    translationHash: ""
+  legStraightness:
+    source: "how straight the leg outward angles are (0 = circular, 1 = horizontal line)"
+    sourceHash: "sha256:baf7dde7057ae49b4110a74502c9ad1c8bbf11eaf5b9328beb1bf0cfa7d0ce8b"
+    translation: ""
+    translationHash: ""
+  lifetime:
+    source: "lifetime of this missile."
+    sourceHash: "sha256:4a9ec105c4bce8d1f5ff371a6ec6f254aff2b2dd08aaba55420acc887201727d"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "Color of light that this unit produces when lighting is enabled in the map."
+    sourceHash: "sha256:db6045ec168946a39e67c257147aa8cb671d8ba82975ea60f83d114c4e22fc82"
+    translation: ""
+    translationHash: ""
+  lightOpacity:
+    source: "light color opacity"
+    sourceHash: "sha256:3b80da471a3594289d4d3dc0a5c6ef97adff42c3bd7b135d00df1167f8c2efc8"
+    translation: ""
+    translationHash: ""
+  lightRadius:
+    source: "radius of light emitted, <0 for default"
+    sourceHash: "sha256:b8059ace19bbd60b644f375c4c61580631ce79c154794f11395eeddb557ea3a1"
+    translation: ""
+    translationHash: ""
+  lockLegBase:
+    source: "If true, legs are locked to the base of the unit instead of being on an implicit rotating \"mount\"."
+    sourceHash: "sha256:bb9b14e3db5bb88a0c70f76bab0e59de4bddbb517f23213a16e09811c6ffc2aa"
+    translation: ""
+    translationHash: ""
+  logicControllable:
+    source: "if false, logic processors cannot control this unit"
+    sourceHash: "sha256:4357dc7ab86ec06f3ee2c56e7f02a56b9ebeb6e9e782281f44fc401717c859c3"
+    translation: ""
+    translationHash: ""
+  loopSound:
+    source: "sound played on loop when this unit is around."
+    sourceHash: "sha256:366cabe1aca80652d19ad14f8f2430dc674217271538b805cabf2c46b9e3169a"
+    translation: ""
+    translationHash: ""
+  loopSoundVolume:
+    source: "volume of loop sound"
+    sourceHash: "sha256:149e1de5fb4b442a03a67ed9ce2f5258c35c1edb2aa61585dffb9157f865ef65"
+    translation: ""
+    translationHash: ""
+  lowAltitude:
+    source: "if true, this unit will be drawn under effects/bullets; this is a visual change only."
+    sourceHash: "sha256:91444da1705c97f1e441adcfdd34094e0f6ced09a05bd32fd3b2213118c91287"
+    translation: ""
+    translationHash: ""
+  maxRange:
+    source: "maximum range of any weapon"
+    sourceHash: "sha256:a06b94918badc2b9742dcd698ec0e64b5b49a82be20476724b087f7a9d1f5e1a"
+    translation: ""
+    translationHash: ""
+  mechFrontSway:
+    source: "parameters for mech swaying animation"
+    sourceHash: "sha256:37a6d3091ad65bf9a9d9e33072b3310f4f787d2c67485ca6c9eabc03c6cfa92c"
+    translation: ""
+    translationHash: ""
+  mechLandShake:
+    source: "screen shake amount for when this mech lands after boosting"
+    sourceHash: "sha256:6996e8927cc9e1402c41287d99a4434d105e506f762729fe0f84626255241ab4"
+    translation: ""
+    translationHash: ""
+  mechLegColor:
+    source: "color that legs change to when moving, to simulate depth"
+    sourceHash: "sha256:de5f85fd563698500407b89f49dc86e11d623c97374c41f57a4e048397f5ee6e"
+    translation: ""
+    translationHash: ""
+  mechSideSway:
+    source: "parameters for mech swaying animation"
+    sourceHash: "sha256:37a6d3091ad65bf9a9d9e33072b3310f4f787d2c67485ca6c9eabc03c6cfa92c"
+    translation: ""
+    translationHash: ""
+  mechStepParticles:
+    source: "whether particles are created when this mech takes a step"
+    sourceHash: "sha256:bbd5708df1c4c4f74ad9c399119b7fd8be57f9c61870289304d258549e1590d5"
+    translation: ""
+    translationHash: ""
+  mechStride:
+    source: "parameters for mech swaying animation"
+    sourceHash: "sha256:37a6d3091ad65bf9a9d9e33072b3310f4f787d2c67485ca6c9eabc03c6cfa92c"
+    translation: ""
+    translationHash: ""
+  mineBeamOffset:
+    source: "Visual offset of the mining beam from the front. Defaults to half the hitsize."
+    sourceHash: "sha256:94a1088fc5ec3dddc7ef2313a25c2a568f2545bc67fc71888de396dd639bbd5f"
+    translation: ""
+    translationHash: ""
+  mineFloor:
+    source: "whether this unit can mine ores from floors/walls, respectively"
+    sourceHash: "sha256:97432f1f197babcd7bd45ea25c87811db6a0d6a565b58686f68518dddd4f5bda"
+    translation: ""
+    translationHash: ""
+  mineHardnessScaling:
+    source: "if true, harder materials will take longer to mine"
+    sourceHash: "sha256:ff98488a0cef5185d834ab3eef2719048a0cd3be5b22e3eddea3455ab0199780"
+    translation: ""
+    translationHash: ""
+  mineItems:
+    source: "Target items to mine. Used in MinerAI"
+    sourceHash: "sha256:96425d09f0c197760b53e41fa96981a2efda21ac97a583ad9c8753da84da6a1b"
+    translation: ""
+    translationHash: ""
+  mineRange:
+    source: "range at which this unit can mine ores"
+    sourceHash: "sha256:def27026a75b75a8be8fc9427ee654c387c12caefac5c1dbd9874fc90a2c601b"
+    translation: ""
+    translationHash: ""
+  mineSound:
+    source: "continuous sound emitted when mining."
+    sourceHash: "sha256:efb87a577fc264d219a5b31842129ff7192ad96c64e7d58457594f1e3c377413"
+    translation: ""
+    translationHash: ""
+  mineSoundVolume:
+    source: "volume of mining sound."
+    sourceHash: "sha256:045195741af122a030147faf38d2a49ecbca603dfbf7192a09f15684134bc31e"
+    translation: ""
+    translationHash: ""
+  mineSpeed:
+    source: "mining speed in weird arbitrary units"
+    sourceHash: "sha256:5b05b4b16307f6343d61c053d6f8ac511e81108c9c457998a8f317583fdb3676"
+    translation: ""
+    translationHash: ""
+  mineTier:
+    source: "max hardness of ore that this unit can mine (<0 to disable)"
+    sourceHash: "sha256:c1dcd1ff7f0352c3f5f53d8e50dda16a30899d0855e40b3c164ac6dc0d6d0874"
+    translation: ""
+    translationHash: ""
+  mineWalls:
+    source: "whether this unit can mine ores from floors/walls, respectively"
+    sourceHash: "sha256:97432f1f197babcd7bd45ea25c87811db6a0d6a565b58686f68518dddd4f5bda"
+    translation: ""
+    translationHash: ""
+  missileAccelTime:
+    source: "how many ticks it takes this missile to accelerate to full speed"
+    sourceHash: "sha256:9233383665d7a4b61ccbf009fd74b1aae20b498bdf44a126765b91f429e8da60"
+    translation: ""
+    translationHash: ""
+  moveSound:
+    source: "sound looped when the unit moves; volume depends on velocity"
+    sourceHash: "sha256:8b2d744252fb218b66043ef3ad985aee3d4a859d8da98121796936495d80fc42"
+    translation: ""
+    translationHash: ""
+  moveSoundPitchMax:
+    source: "pitch of movement sound based on velocity"
+    sourceHash: "sha256:a7af35fd2293d28a75e1d62d890c51055b8f9e263e72a068f9f0a769bd8130c5"
+    translation: ""
+    translationHash: ""
+  moveSoundPitchMin:
+    source: "pitch of movement sound based on velocity"
+    sourceHash: "sha256:a7af35fd2293d28a75e1d62d890c51055b8f9e263e72a068f9f0a769bd8130c5"
+    translation: ""
+    translationHash: ""
+  moveSoundVolume:
+    source: "volume of movement sound"
+    sourceHash: "sha256:05470788ba5679d862eaa63332309aed89d9133445ba512abca6d5b2154939c4"
+    translation: ""
+    translationHash: ""
+  naval:
+    source: "if true, this unit is detected as naval - do NOT assign this manually! Initialized in init()"
+    sourceHash: "sha256:cbb47fd23c74a40dfdfa4f1c43b5dd9967a5de91c4796075ac130ae1e04e2aba"
+    translation: ""
+    translationHash: ""
+  omniMovement:
+    source: "if true, this unit can move in any direction regardless of rotation. if false, this unit can only move in the direction it is facing."
+    sourceHash: "sha256:3b14a87f2c127afc92984b15345e35d0e6985ab6090aa70a5c5ff4732cc73199"
+    translation: ""
+    translationHash: ""
+  outlineColor:
+    source: "color for outline generated around sprites"
+    sourceHash: "sha256:e1b6ac5da37395f7a589314bd9fa254f51c44171ca102e8d074f7fddac9a1208"
+    translation: ""
+    translationHash: ""
+  outlineRadius:
+    source: "thickness for sprite outline"
+    sourceHash: "sha256:00d149ea1871b43002defab91e007a46784f545a322969453a88c5c07ab7528b"
+    translation: ""
+    translationHash: ""
+  outlines:
+    source: "if false, no sprite outlines are generated"
+    sourceHash: "sha256:c09019e0edc2877d3e1094e10c0ace2d20bf6d8879c803e2526fe7d4d95620be"
+    translation: ""
+    translationHash: ""
+  parts:
+    source: "extra (usually animated) visual parts"
+    sourceHash: "sha256:6bf2e96e33e14567c22ddceb035d8a1b6a17a9a221799d31c741b0c43c8d06ba"
+    translation: ""
+    translationHash: ""
+  pathCostId:
+    source: "ID for path cost, to be used in the control path finder. This is the value that actually matters; do not assign manually. Set in init()."
+    sourceHash: "sha256:567e653b922a669a6c876f1265288d3c5d3fd42e790f43b975562f2cb98352d0"
+    translation: ""
+    translationHash: ""
+  payloadCapacity:
+    source: "Payload capacity of this unit in world units^2"
+    sourceHash: "sha256:6bb862160c02d822d0db7c71b5c6736633a4dcc7ba5fa5f56955d8fb174aeac6"
+    translation: ""
+    translationHash: ""
+  physics:
+    source: "if false, this unit does not physically collide with others."
+    sourceHash: "sha256:490863ed682db4bcac65f945a06741f9e3fccb91df741be7ab1314b05f3222cc"
+    translation: ""
+    translationHash: ""
+  pickupUnits:
+    source: "if true, this payload unit can pick up units"
+    sourceHash: "sha256:e74296b5294a6b06c219da1e8d90077c1b42f0bd15c21fea3201ef2c06891107"
+    translation: ""
+    translationHash: ""
+  playerControllable:
+    source: "if false, players cannot control this unit"
+    sourceHash: "sha256:dabf2397c7df9a570359cddbfcb1011237fc8e246f040f0c9e51bc51cdfddb54"
+    translation: ""
+    translationHash: ""
+  range:
+    source: "minimum range of any weapon; used for approaching targets. can be overridden by setting a value > 0."
+    sourceHash: "sha256:deea73cb62e0691a443937df34502333cf6c342c3ddec2114ff4a86b99042367"
+    translation: ""
+    translationHash: ""
+  researchCostMultiplier:
+    source: "multiplier for cost of research in tech tree"
+    sourceHash: "sha256:49b8b5ddd5566026b688a34a53899066d68d2d484fe262f30024a6dcf65102f1"
+    translation: ""
+    translationHash: ""
+  rippleScale:
+    source: "ripple / dust size for legged units"
+    sourceHash: "sha256:afa34f870c02c33d0980072a7b15b9e38e9414d8c999803dcd71d662090aac7d"
+    translation: ""
+    translationHash: ""
+  riseSpeed:
+    source: "boosting rise speed as fraction"
+    sourceHash: "sha256:fd74da29afe46b600fd361c438dee2a90474b70bc69c401923f51287e3b7494f"
+    translation: ""
+    translationHash: ""
+  rotateMoveFirst:
+    source: "if true, the unit faces its moving direction before actually moving."
+    sourceHash: "sha256:82a40c3b8f7608a18e5101d6fbc05cd98094f0d7dd78583b612ca713cbb82939"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: "body rotation speed in degrees/t"
+    sourceHash: "sha256:218c733cbc438eda90e647247409451062161400899aafe496a8346d56eb48d8"
+    translation: ""
+    translationHash: ""
+  rotateToBuilding:
+    source: "if true, this unit will look at whatever it is building"
+    sourceHash: "sha256:b23031d293906cddb0d4a2fb37dcfa76ce2366144a9ba4d481d6e7e36e34abb8"
+    translation: ""
+    translationHash: ""
+  sample:
+    source: "A sample of the unit that this type creates. Do not modify!"
+    sourceHash: "sha256:f9986c685106cb5344dc39f67992993d2b134d72548bc77ab5af3955a3b7e751"
+    translation: ""
+    translationHash: ""
+  segmentEndUnit:
+    source: "unit spawned at the end; if null, the segment unit is used"
+    sourceHash: "sha256:51ac5d1a0206cabbb87fa1c7cc99910cb318baed3e64b2314bea313e24230c3f"
+    translation: ""
+    translationHash: ""
+  segmentLayerOrder:
+    source: "true - parent segments are on higher layers; false - parent segments are on lower layers than head"
+    sourceHash: "sha256:d74c247e85ade8da00a407de1276ac78561fd941883075f4a802bc3668b163be"
+    translation: ""
+    translationHash: ""
+  segmentMag:
+    source: "magnitude of sine offset between segments"
+    sourceHash: "sha256:219c9f8bf4f25411b1fed832ab4250bffc306a1db44184c4dbc49796a3fe04b4"
+    translation: ""
+    translationHash: ""
+  segmentMaxRot:
+    source: "maximum difference between segment angles"
+    sourceHash: "sha256:887dc0d2917c0c89dd299b2d3e78403900a432bbb9c35b58d11e38cc54138a8b"
+    translation: ""
+    translationHash: ""
+  segmentPhase:
+    source: "index multiplier of sine offset between segments"
+    sourceHash: "sha256:38a0bf605444b9680fd5a599759889cc6e1097d294fc8e69aa9146d826e4b4f7"
+    translation: ""
+    translationHash: ""
+  segmentRotSpeed:
+    source: "how fast each segment moves towards the next one"
+    sourceHash: "sha256:b0bc31f0b4e97d9b9953a7115e95a233c3b98c2f223ec7055f5da17e2214f209"
+    translation: ""
+    translationHash: ""
+  segmentRotationRange:
+    source: "rotation between segments is clamped to this range"
+    sourceHash: "sha256:b6656f04cb60dd61e4b985e169efa585602c61d25d95afa70d201508163183df"
+    translation: ""
+    translationHash: ""
+  segmentScl:
+    source: "scale of sine offset between segments"
+    sourceHash: "sha256:53346e137076c88d0b0ef1b0a352cb24148fb8948b84e5fe1c7201f5847476c7"
+    translation: ""
+    translationHash: ""
+  segmentSpacing:
+    source: "spacing between separate unit segments (only used for multi-unit worms)"
+    sourceHash: "sha256:a35c9c04986fbec9d37bd8f9e245a6981c932433ecb5c75635022dd38fc9c702"
+    translation: ""
+    translationHash: ""
+  segmentUnit:
+    source: "unit spawned in segments; if null, the same unit is used"
+    sourceHash: "sha256:133e733c47e3ccee886529d869506c766b99a228c2f4616e97649e86ed962b94"
+    translation: ""
+    translationHash: ""
+  segmentUnits:
+    source: "TODO wave support - for multi-unit segmented units, this is the number of independent units that are spawned"
+    sourceHash: "sha256:5a9d9e90f8ef65cd42250683d5bd6359130f5bb1ed7a677cbcc892e0b67d08ac"
+    translation: ""
+    translationHash: ""
+  segments:
+    source: "number of independent segments"
+    sourceHash: "sha256:b48ed9b4625783067a40c81471ee24fba6dde7edbb43554dabdb34e18958b44b"
+    translation: ""
+    translationHash: ""
+  shadowElevation:
+    source: "Elevation of shadow drawn under this (ground) unit. Visual only."
+    sourceHash: "sha256:634f171aa67b91427f0620c177941b6a0900ac7dff34514ea3c4ffe3b110e99a"
+    translation: ""
+    translationHash: ""
+  shadowElevationScl:
+    source: "Scale for length of shadow drawn under this unit. Does nothing if this unit has no shadow."
+    sourceHash: "sha256:5fff2227157098eb8b18f22c4f5d2569d1b3d7f6c428f41b79a7b91e00fa4711"
+    translation: ""
+    translationHash: ""
+  shieldColor:
+    source: "override for unit shield colour."
+    sourceHash: "sha256:dfb6ced8625bf870dae56a31725a2f63dadbfb008cf22573b761fe902f51771b"
+    translation: ""
+    translationHash: ""
+  singleTarget:
+    source: "if true, all weapons will attack the same target."
+    sourceHash: "sha256:47bce9cf6c72faa96b7f87f7d3e52151b209e0126f6567835f724399ff091356"
+    translation: ""
+    translationHash: ""
+  softShadowScl:
+    source: "scale of soft shadow - its size is calculated based off of region size"
+    sourceHash: "sha256:335871910070ee754a17e65c0d8161fe25ffe8a65d70617a59045e116448db75"
+    translation: ""
+    translationHash: ""
+  speed:
+    source: "movement speed (world units/t)"
+    sourceHash: "sha256:95daec15807bbc95f93072a5c094a53e7925fa1d7310f8782a5a84cfec8be913"
+    translation: ""
+    translationHash: ""
+  squareShape:
+    source: "if true, this unit has a square shadow."
+    sourceHash: "sha256:87a0398966878d58f2378dd24a28fe6c454a3c54a60292092b5b3b99a4d95f1a"
+    translation: ""
+    translationHash: ""
+  stances:
+    source: "Stances this unit can have.  An empty array means stances will be assigned based on unit capabilities in init()."
+    sourceHash: "sha256:1191eb83d3dab4ceb2031769260b1aa69143571193fa069e38cb330da82802c2"
+    translation: ""
+    translationHash: ""
+  stepShake:
+    source: "shake on each step for leg/mech units"
+    sourceHash: "sha256:600529b275652772d50e5de7fd988bc95471b6bef2e5f3f660573c35f34872d4"
+    translation: ""
+    translationHash: ""
+  stepSound:
+    source: "sound played when this mech/insect unit does a step"
+    sourceHash: "sha256:842bd45abd3c9ebc07dd1c0cd61685574f22a6b8009bf422890de713cfa47cb4"
+    translation: ""
+    translationHash: ""
+  stepSoundPitch:
+    source: "base pitch of step sound"
+    sourceHash: "sha256:946bf67c1d5d6fea6cbe3781e8cbe61e161c784d02d3bc98b7ce18b2c418e195"
+    translation: ""
+    translationHash: ""
+  stepSoundPitchRange:
+    source: "base pitch of step sound"
+    sourceHash: "sha256:946bf67c1d5d6fea6cbe3781e8cbe61e161c784d02d3bc98b7ce18b2c418e195"
+    translation: ""
+    translationHash: ""
+  stepSoundVolume:
+    source: "volume of step sound"
+    sourceHash: "sha256:503aad86912ae54ecd440d2ccefe72e1271adb995d898a1a8ec39583aa509e03"
+    translation: ""
+    translationHash: ""
+  strafePenalty:
+    source: "fractional movement speed penalty for this unit when it is moving in the opposite direction that it is facing"
+    sourceHash: "sha256:443c80c47d7b9ebff3c750d914f74213aba84b83c9f87c75d8aa2167039aecac"
+    translation: ""
+    translationHash: ""
+  tankMoveSound:
+    source: "sound looped when tank moves"
+    sourceHash: "sha256:8ecb2b5312d0de8004fe9dd2f2c3bbc2c069abc8b8ef52f2dc3a670fbd886507"
+    translation: ""
+    translationHash: ""
+  tankMoveVolume:
+    source: "volume of tank move sfx"
+    sourceHash: "sha256:cb421c8604c88e66e8041740d6da9e88f70fb3733155e00c50d10e5ad091e97d"
+    translation: ""
+    translationHash: ""
+  targetAir:
+    source: "whether this unit tries to attack air units"
+    sourceHash: "sha256:45f6ec7b149b191da52dae2b48566db36a315f60169a502eaef00e09682d05cf"
+    translation: ""
+    translationHash: ""
+  targetBuildingsMobile:
+    source: "For the mobile version only: If false, this unit will not auto-target buildings to attach when a player controls it."
+    sourceHash: "sha256:82c93ac202a8f81b016b1575cbadab93e324ee40da54d6809f13b3b37f88e924"
+    translation: ""
+    translationHash: ""
+  targetFlags:
+    source: "Flags to target based on priority. Null indicates that the closest target should be found. The closest enemy core is used as a fallback."
+    sourceHash: "sha256:eab6b0cd43dbcff9d349ed4b5e41785caa4173183bb1897ebfcc070b8120f437"
+    translation: ""
+    translationHash: ""
+  targetGround:
+    source: "whether this unit tries to attack ground units"
+    sourceHash: "sha256:a74292dd684fb8c49e4351dbd432f947e1a3b29d13861193e8b5d47a17206e76"
+    translation: ""
+    translationHash: ""
+  targetPriority:
+    source: "WIP: Units of low priority will always be ignored in favor of those with higher priority, regardless of distance."
+    sourceHash: "sha256:12634d09d08c1c7d0706f08873e316f6daf11343c61791af145124674eaca125"
+    translation: ""
+    translationHash: ""
+  targetUnderBlocks:
+    source: "If false, 'under' blocks like conveyors are not targeted."
+    sourceHash: "sha256:86cebbd8515912d3cbcea7c4a27446e60753f9a27b394c8abd4f0856bab0b756"
+    translation: ""
+    translationHash: ""
+  targetable:
+    source: "if false, this unit is not targeted by anything."
+    sourceHash: "sha256:2bd4e75e8c8d5a19045b2e80f276b7def21b845fd6fc8bc9a63e34a9ef0947a8"
+    translation: ""
+    translationHash: ""
+  trailColor:
+    source: "override for engine trail color"
+    sourceHash: "sha256:87c9e8ed0d8c020d2977436a00ee9cff7fca8e899f97346397bccc327edf1195"
+    translation: ""
+    translationHash: ""
+  trailLength:
+    source: "length of engine trail (if flying) or wave trail (if naval)"
+    sourceHash: "sha256:59417d97ba967e77e32ad25c2a426fc9fd2e498326f81a0d8c667fbe1cd683d9"
+    translation: ""
+    translationHash: ""
+  trailScl:
+    source: "width of all trails (including naval ones)"
+    sourceHash: "sha256:ffbc6d4cc75343c5fb2483bf6845b8810904c0c9c7923008a212da25cfd965d9"
+    translation: ""
+    translationHash: ""
+  treadEffect:
+    source: "optional effect created when this tank moves"
+    sourceHash: "sha256:9332c11578e52e76add031f603c72cef2c859336cce25c6bccd4aef96239996c"
+    translation: ""
+    translationHash: ""
+  treadFrames:
+    source: "number of frames of movement in a tread"
+    sourceHash: "sha256:7cac6fcad2f2673318810f3c00dade65ad616c912b16ae1e4f542da41e101d0b"
+    translation: ""
+    translationHash: ""
+  treadPullOffset:
+    source: "how much of a top part of a tread sprite is \"cut off\" relative to the pattern; this is corrected for"
+    sourceHash: "sha256:8c789e5cfe3c27928f60667c9ba04b5ee29935a3f542a525bb3c6acdec17de1f"
+    translation: ""
+    translationHash: ""
+  useEngineElevation:
+    source: "if false, the thruster is always displayed at its normal size regardless of elevation"
+    sourceHash: "sha256:3cf3726b8f22710b0a82810d72d53b140b4c41a1e1c98aa546bb7fab432b039d"
+    translation: ""
+    translationHash: ""
+  useUnitCap:
+    source: "if false, this unit ignores the unit cap and can be spawned infinitely"
+    sourceHash: "sha256:ab2fe2308aa091466d355525ab17e88884cfff3f7e3c253cde12e9ce9ff93f41"
+    translation: ""
+    translationHash: ""
+  vulnerableWithPayloads:
+    source: "if true, this unit can be hit/targeted when it has payloads (assuming hittable/targetable is false)"
+    sourceHash: "sha256:b1d18e5a1eb30632decd3c4cff1feaaf460ed5a794176795658eab2361590393"
+    translation: ""
+    translationHash: ""
+  waveTrailX:
+    source: "horizontal offset of wave trail in naval units"
+    sourceHash: "sha256:93ad3733574495a1bf0285b83d186ee2e0bebccc4c28918e7b3eccbcc8570f23"
+    translation: ""
+    translationHash: ""
+  waveTrailY:
+    source: "vertical offset of wave trail in naval units"
+    sourceHash: "sha256:ec19c4b8fe2fa8d74daefbd6ef1f555e6be60e234c529ad8b1f70566ce402c1e"
+    translation: ""
+    translationHash: ""
+  weapons:
+    source: "All weapons that this unit will shoot with."
+    sourceHash: "sha256:822e214b326dd79e3baab94ac222a0c9d5e7f9a6742c5b6716ae1b6a6d9fd3b8"
+    translation: ""
+    translationHash: ""
+  wobble:
+    source: "whether this flying unit should wobble around"
+    sourceHash: "sha256:050f22beefd9cdb08831e83bdec61382302d4f90fb636f0e57c8dec7c02f0f60"
+    translation: ""
+    translationHash: ""
+  wreckHealthMultiplier:
+    source: "multiplier for health that this flying unit has for its wreck, based on its max health."
+    sourceHash: "sha256:65cf4aa53a24d15873285a09e0c6f1651642e455afe4119c0be609a01d38017a"
+    translation: ""
+    translationHash: ""
+  wreckSound:
+    source: "sound played when the unit wreck is shot down"
+    sourceHash: "sha256:c330496d7111a40ba199f0061795798f7541c436548f4a569910ab2931278a4b"
+    translation: ""
+    translationHash: ""
+  wreckSoundVolume:
+    source: "volume of wreck falling sound"
+    sourceHash: "sha256:9d21fcfc804179690e617bdc2e003ee1719a4e427661412ca1a94e80ad961fd7"
+    translation: ""
+    translationHash: ""
+removed: {}

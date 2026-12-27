@@ -1,0 +1,895 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.Block"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  absorbLasers:
+    source: "whether this block absorbs laser attacks."
+    sourceHash: "sha256:9dba82e823eb8f26855144f212f17ba57fbafe7d3d3fa136da3df88c5f2725bd"
+    translation: ""
+    translationHash: ""
+  acceptsItems:
+    source: "Visual flag use for blending of certain transportation blocks."
+    sourceHash: "sha256:41f0e1a4e9944d6d5d8a8398cedc7fc45d8b724a9578739d94ffebed7bc4a38c"
+    translation: ""
+    translationHash: ""
+  acceptsPayload:
+    source: "If true, payloads will attempt to move into this block."
+    sourceHash: "sha256:f533954c933fec6130edd8dc4a7272d3af98fa55a5ce776110008ccfd44e3b43"
+    translation: ""
+    translationHash: ""
+  acceptsUnitPayloads:
+    source: "If true, this block can input payloads. Affects unit payload enter and pathfinding behaviors."
+    sourceHash: "sha256:79306355a9d3a2ba10d9e6347490f38eb00ab4dec9c554951600f48506b75851"
+    translation: ""
+    translationHash: ""
+  albedo:
+    source: "How reflective this block is."
+    sourceHash: "sha256:400ffd931cc608edb17ad8e135144b8ce5d96f8c90067f8c7c2aa03f1da515b0"
+    translation: ""
+    translationHash: ""
+  allowConfigInventory:
+    source: "If true, the building inventory can be shown with the config."
+    sourceHash: "sha256:3a2e7d3e0449ad5961c6e79efeb08f2bd774f83e10bf23e3a0b2541656954d60"
+    translation: ""
+    translationHash: ""
+  allowDerelictRepair:
+    source: "If true, this derelict block can be repair by clicking it."
+    sourceHash: "sha256:354c07d5e7844ae44fbcebefdd6c90f46231ee0bf1c748ab12c2b4513e7d36b6"
+    translation: ""
+    translationHash: ""
+  allowDiagonal:
+    source: "If false, diagonal placement (ctrl) for this block is not allowed."
+    sourceHash: "sha256:935ba62a33536e05e13a9533996d8ec8535a1b97487a12ddd3fdfd531dd8a10c"
+    translation: ""
+    translationHash: ""
+  allowRectanglePlacement:
+    source: "Whether to allow rectangular placement, as opposed to a line."
+    sourceHash: "sha256:e77706a74f71627c9542bbb3f18420370b9b16f1be0e95cb5e8df429bea2b52e"
+    translation: ""
+    translationHash: ""
+  allowResupply:
+    source: "whether units can resupply by taking items from this block"
+    sourceHash: "sha256:587a69366d676083d31a702a51c4df9ed69d1277c35f015711dad01801bab4a2"
+    translation: ""
+    translationHash: ""
+  allowedInPayloads:
+    source: "If false, this block cannot be placed in payloads."
+    sourceHash: "sha256:47f760dd7e83ef01d4db2c771e0de0c5f018333aef523ee2fdaaced118c53d37"
+    translation: ""
+    translationHash: ""
+  alwaysAllowDeposit:
+    source: "If true, this block won't be affected by the onlyDepositCore rule."
+    sourceHash: "sha256:6f20a4c550d553b04307dc0e90ffe275de30b6b0a1ce610a91f4efb4b6607f72"
+    translation: ""
+    translationHash: ""
+  alwaysReplace:
+    source: "whether this block can be replaced in all cases"
+    sourceHash: "sha256:f662f8ddaec1c7a804dfe5facd477bddff03eda1820513bb879250af07787531"
+    translation: ""
+    translationHash: ""
+  alwaysUpdateInUnits:
+    source: "if true, this block updates in payloads in units regardless of the experimental game rule"
+    sourceHash: "sha256:1f27c21b3d7695c582b768089215b4326cbcea5c2ecc53f39851f12f756b3cee"
+    translation: ""
+    translationHash: ""
+  ambientSound:
+    source: "The sound that this block makes while idle. Uses one sound loop for all blocks."
+    sourceHash: "sha256:8002a43305512446ffb41cfd8084883173ffe03a824c898b1ce1b223d6606ca3"
+    translation: ""
+    translationHash: ""
+  ambientSoundVolume:
+    source: "Idle sound base volume."
+    sourceHash: "sha256:20549ca2bee3bb56ba46aa7592b575af518fc2d39e58b7037d272eba7bc839b5"
+    translation: ""
+    translationHash: ""
+  armor:
+    source: "damage absorption, similar to unit armor"
+    sourceHash: "sha256:629b2618208a8a54e6b40b3f13552bb752ac92c5692955c1e51344cfb304b8a5"
+    translation: ""
+    translationHash: ""
+  attacks:
+    source: "If true, this block attacks and is considered a turret in the indexer. Building must implement Ranged."
+    sourceHash: "sha256:13d431abbae0f00a5c45b26999ec78e73801cc73222d5c25e6a6827b46139209"
+    translation: ""
+    translationHash: ""
+  attributes:
+    source: "Affinities for floors."
+    sourceHash: "sha256:0c873c7a14c22886fbcca98c57315400d10b5ff91a2fa5f0dac1944555aa6fd4"
+    translation: ""
+    translationHash: ""
+  autoResetEnabled:
+    source: "whether to automatically reset enabled status after a logic block has not interacted for a while."
+    sourceHash: "sha256:5f1e911390424809116779f996ab4ef902d3eb60c7986a7da0d84ed98bd5502d"
+    translation: ""
+    translationHash: ""
+  baseExplosiveness:
+    source: "base block explosiveness"
+    sourceHash: "sha256:af44a2b4b84fa019c8e6cbd1aebc5760232f043f47d3b5f0029e64b07d2d1fb7"
+    translation: ""
+    translationHash: ""
+  baseShake:
+    source: "base value for screen shake upon destruction"
+    sourceHash: "sha256:9b878b2e5240d82052f36a2f46aa4a60987b3f89457d01255b7bcd4d0aa80ff8"
+    translation: ""
+    translationHash: ""
+  breakEffect:
+    source: "Effect for breaking the block. Passes size as rotation."
+    sourceHash: "sha256:6ad469a21874636226065b98f90dd9026260c3ff759f182cf31e81a5610261c4"
+    translation: ""
+    translationHash: ""
+  breakPitchChange:
+    source: "Should the sound made when this block is deconstructed change in pitch."
+    sourceHash: "sha256:db983d4d10301a3cf7f44e1641d384e2f2bf9461d95514f8158225d6930903ad"
+    translation: ""
+    translationHash: ""
+  breakSound:
+    source: "Sound made when this block is deconstructed."
+    sourceHash: "sha256:64a02a6ab9e9cbf0e1a705cf9634f4980ee230eb41fffd8ebd463a60e3cb99f9"
+    translation: ""
+    translationHash: ""
+  breakable:
+    source: "whether you can break this with rightclick"
+    sourceHash: "sha256:6f12eca76ee03fc2dbd8a8b211db17cd405084ee44c82f4da1f53a065b53b1ed"
+    translation: ""
+    translationHash: ""
+  buildCostMultiplier:
+    source: "Multiplier for speed of building this block."
+    sourceHash: "sha256:f2b63668fdcc6e31034801bb69d8dd01b5f859a67780999ee93aaf8638691ba9"
+    translation: ""
+    translationHash: ""
+  buildTime:
+    source: "Time to build this block in ticks. If this value is <0, it is calculated dynamically."
+    sourceHash: "sha256:077ddf8f86bbaa729c58ae0db896320265d595bcebab5a86c27472ed902aeab2"
+    translation: ""
+    translationHash: ""
+  cacheLayer:
+    source: "Cache layer. Only used for 'cached' rendering of blocks (not buildings)."
+    sourceHash: "sha256:0bab0f9bad3f6a4297c133f46b5985bd73d5392c0368505e81c21e7b675027d1"
+    translation: ""
+    translationHash: ""
+  canOverdrive:
+    source: "Whether the overdrive core has any effect on this block."
+    sourceHash: "sha256:22ccba5fd3f7506400bec02e71c34eeebe821e3254390ff9cedbabee046fa4f0"
+    translation: ""
+    translationHash: ""
+  canPickup:
+    source: "@deprecated use allowedInPayloads instead"
+    sourceHash: "sha256:f8043e4327dd9be80f35e3ff7cdd8deb731b076b63820f332038b1fc1fb57420"
+    translation: ""
+    translationHash: ""
+  category:
+    source: "Category in place menu."
+    sourceHash: "sha256:4582798b1afbed6dedba8d9466b7e6ea65790e3f578a5eceeda5335d40d7b13a"
+    translation: ""
+    translationHash: ""
+  clearOnDoubleTap:
+    source: "if true, double-tapping this configurable block clears configuration."
+    sourceHash: "sha256:2db511d91e7900f74793bd13058b423c5f26ec0f50637b40b7ca073ebba37f09"
+    translation: ""
+    translationHash: ""
+  clipSize:
+    source: "Clipping size of this block. Should be as large as the block will draw."
+    sourceHash: "sha256:d7f7e7db4d9c893881afc38c74e648fb0e19b9eefb03571e675d4bb9c28d5206"
+    translation: ""
+    translationHash: ""
+  commandable:
+    source: "If true, this building can be selected like a unit when commanding."
+    sourceHash: "sha256:93c6fdb0aff9b310924dd29a5d8c7182ec8a08c835fcc160ff11c791348dfc58"
+    translation: ""
+    translationHash: ""
+  conductivePower:
+    source: "If true, this block can conduct power like a cable."
+    sourceHash: "sha256:8259ff15f23dcf10dd0d2c9db03c3fef322dc47f9a08538b143fc5066b30f6a1"
+    translation: ""
+    translationHash: ""
+  configurable:
+    source: "Whether the block can be tapped and selected to configure."
+    sourceHash: "sha256:e5a5d9f43c2756744e63c77ed0c806176a1b2cf3c3e6c021fb8fbe7516ca0f5d"
+    translation: ""
+    translationHash: ""
+  configureSound:
+    source: "Sound played when this block is configured."
+    sourceHash: "sha256:a0692f45d1c19f518154f76aac4560ec9121a99b395acc9501f2288f6a18e86c"
+    translation: ""
+    translationHash: ""
+  connectedPower:
+    source: "If false, power nodes cannot connect to this block."
+    sourceHash: "sha256:fdf27b787410f0dc065182b6d0a58a5bc20cbd2872bc5e247ceae443b097a034"
+    translation: ""
+    translationHash: ""
+  consumesPower:
+    source: "Used by certain power blocks (nodes) to flag as non-consuming of power. True by default, even if this block has no power."
+    sourceHash: "sha256:096f5b8ebc20b08e6c25f69a1e075ef6f7abd135373a72515141c80eb27f0899"
+    translation: ""
+    translationHash: ""
+  consumesTap:
+    source: "Whether this block consumes touchDown events when tapped."
+    sourceHash: "sha256:4b18bde74a2bd4be88a73513fff2a4513e78a2844debfe0fb538c8357f21afeb"
+    translation: ""
+    translationHash: ""
+  conveyorPlacement:
+    source: "Whether this block uses conveyor-type placement mode."
+    sourceHash: "sha256:4620fd1c49cd1c718d27069090f9c6da95ee3f759d9a0368c3816b12e9b312eb"
+    translation: ""
+    translationHash: ""
+  copyConfig:
+    source: "whether to allow copying the config through middle click"
+    sourceHash: "sha256:665d4c41ed5ad4901f6eaefe2aec7fbe6246edd3a6d4b842898c738d50fc6425"
+    translation: ""
+    translationHash: ""
+  createRubble:
+    source: "whether rubble is created when this block is destroyed"
+    sourceHash: "sha256:c49c8fc246f06a95ee5743e5afa8b30e92e77302c2eda868faab7c5a9b791ffa"
+    translation: ""
+    translationHash: ""
+  crushDamageMultiplier:
+    source: "Multiplier of damage dealt to this block by tanks. Does not apply to crawlers."
+    sourceHash: "sha256:7c94c3223296e28b82f1b2e82f7d8b8eb995b5d57835e25c2ccfbe40b68971ab"
+    translation: ""
+    translationHash: ""
+  crushFragile:
+    source: "If true, this block is instantly destroyed by tanks with crushFragile set to true."
+    sourceHash: "sha256:4a1d2df61c3860b22a47f528ee0681faed74203b4e7fa289f02101d68570b293"
+    translation: ""
+    translationHash: ""
+  customShadow:
+    source: "If true, a custom shadow (name-shadow) is drawn under this block."
+    sourceHash: "sha256:5d6bc1ea63d347578c13d7484e1c7f7eb0e6cf218ec9131efa0db05a88091d19"
+    translation: ""
+    translationHash: ""
+  deconstructDropAllLiquid:
+    source: "if false, only incinerable liquids are dropped when deconstructing; otherwise, all liquids are dropped."
+    sourceHash: "sha256:272a48d61456501afaf35b5a1fa4baf7c863f4e7d6d111ce12d4f457916f07a2"
+    translation: ""
+    translationHash: ""
+  deconstructThreshold:
+    source: "Build completion at which deconstruction finishes."
+    sourceHash: "sha256:a3be76ac1e5063f036bac113c48b13c3cf78217a9d47138e075a59539d0c7022"
+    translation: ""
+    translationHash: ""
+  delayLandingConfig:
+    source: "If true, configuration is delayed when playing the landing block buildup animation. This may be removed in the future!"
+    sourceHash: "sha256:16357ab9d978bb720d880fe4b431b1d4d7c3a29c9a7cf9a6b75d1612638a3a60"
+    translation: ""
+    translationHash: ""
+  depositCooldown:
+    source: "Cooldown, in seconds, applied to player item depositing when any item is deposited to this block. Overrides the itemDepositCooldown if non-negative."
+    sourceHash: "sha256:943e8cc640a21d94a939156324fdb2bb421e785a35700b1ecc6841e1ded432c9"
+    translation: ""
+    translationHash: ""
+  destroyBullet:
+    source: "bullet that this block spawns when destroyed"
+    sourceHash: "sha256:8ee76202a5f73696862c6ed55b75eaccbab73760d1324c450ec55c74a9bef13d"
+    translation: ""
+    translationHash: ""
+  destroyBulletSameTeam:
+    source: "if true, destroyBullet is spawned on the block's team instead of Derelict team"
+    sourceHash: "sha256:ea8ee6d2e0adcb8e74a32e2e6c768569805924ff5d621d535291306e2246f46b"
+    translation: ""
+    translationHash: ""
+  destroyEffect:
+    source: "Effect for destroying the block."
+    sourceHash: "sha256:8e9b4cadc2cef3b632ba16beb000a00f223250dbc173a932ddfb564cf444d6ed"
+    translation: ""
+    translationHash: ""
+  destroyPitchMax:
+    source: "Range of destroy sound."
+    sourceHash: "sha256:11fc6365e7d908979eccb03142ed6b1100df7ae7a677285cdee9330fd9c2d623"
+    translation: ""
+    translationHash: ""
+  destroyPitchMin:
+    source: "Range of destroy sound."
+    sourceHash: "sha256:11fc6365e7d908979eccb03142ed6b1100df7ae7a677285cdee9330fd9c2d623"
+    translation: ""
+    translationHash: ""
+  destroySound:
+    source: "Sounds made when this block is destroyed."
+    sourceHash: "sha256:67d9f83c1d0aef43894270cc6ad17cb1a4cce020c665b96170c8b74ddb81f934"
+    translation: ""
+    translationHash: ""
+  destroySoundVolume:
+    source: "Volume of destruction sound."
+    sourceHash: "sha256:f7534a64edba4c396af42cb265d8bac4afab147efb1b078f2c3490abbcc6806a"
+    translation: ""
+    translationHash: ""
+  destructible:
+    source: "whether this block has health and can be destroyed. note that setting this to false does nothing if update = true!"
+    sourceHash: "sha256:0462810169499f884743cab7b1c0cd5efbccf03c7ad423b9822be2d03a7be067"
+    translation: ""
+    translationHash: ""
+  diagonalConfigInventory:
+    source: "If true, the building inventory will be placed diagonally on the top right."
+    sourceHash: "sha256:5f68ae5ade094dbdba02e5d9b6c6b1bb72196ff5361c1f1abe977a107655e927"
+    translation: ""
+    translationHash: ""
+  displayFlow:
+    source: "whether to display flow rate"
+    sourceHash: "sha256:016d20c9885a3d4298313d105da0dd296b136e8695696316123fa2fa9c93ad01"
+    translation: ""
+    translationHash: ""
+  drawArrow:
+    source: "whether to draw a rotation arrow - this does not apply to lines of blocks"
+    sourceHash: "sha256:5379a3d4f5c41de023e0604a1e19cf765c3839374505d2c9f423db713e4b74ff"
+    translation: ""
+    translationHash: ""
+  drawCached:
+    source: "If enabled, drawCached() will be called on the building."
+    sourceHash: "sha256:989bc27e28c99644447734f0e9e117d8817974c872c585d22004b6193075ef5c"
+    translation: ""
+    translationHash: ""
+  drawCracks:
+    source: "whether cracks are drawn when this block is damaged"
+    sourceHash: "sha256:3f20cf3358089ff234d6bad46757449fc2b589656d702121b9ea80f60f01cae6"
+    translation: ""
+    translationHash: ""
+  drawDisabled:
+    source: "whether to draw disabled status"
+    sourceHash: "sha256:0fe2e2c49b5381c2b44dda85879d433cf15b4bce615faae5fc08069a2da438e3"
+    translation: ""
+    translationHash: ""
+  drawDynamic:
+    source: "If true, draw() will be called on the building."
+    sourceHash: "sha256:16aff454ea51a103551ef1f5f8920f36c1c0d9f7e548047ce95b463632c77a71"
+    translation: ""
+    translationHash: ""
+  drawLiquidLight:
+    source: "Whether to draw the glow of the liquid for this block, if it has one."
+    sourceHash: "sha256:df7e11fb640949cd0cd755696f2bb1bd7e4b61c29d4c9b20914b515a7313de8a"
+    translation: ""
+    translationHash: ""
+  drawTeamOverlay:
+    source: "whether to draw the team corner by default"
+    sourceHash: "sha256:42710bc01cf7c76534a3046e54d5566ebb94827dd2bc1c5a568a67df3a079d0e"
+    translation: ""
+    translationHash: ""
+  dumpTime:
+    source: "How often to try dumping items in ticks, e.g. 5 = 12 times/sec"
+    sourceHash: "sha256:069c53860d808f547aacb5b8584e3e5f0040812a8bf6062c260769a73c61a31e"
+    translation: ""
+    translationHash: ""
+  editorConfigurable:
+    source: "if true, buildEditorConfig(Table) will be called for configuring this block in the editor."
+    sourceHash: "sha256:969a4d3817cdc3b7ca44434be1a499b22f38aca6fb8671408d33e1eb18b2730e"
+    translation: ""
+    translationHash: ""
+  emitLight:
+    source: "If true, drawLight() will be called for this block."
+    sourceHash: "sha256:ed547c7a3d4089d8c4111c546ef712aa6de75461a707938eab5cf2f25194425a"
+    translation: ""
+    translationHash: ""
+  enableDrawStatus:
+    source: "if false, the status is never drawn"
+    sourceHash: "sha256:c60670e3f7b4abe1d27c1a3d6a43abef4e57ee32bd941d5f805a7ccbdb721601"
+    translation: ""
+    translationHash: ""
+  envDisabled:
+    source: "The environment flags that this block *cannot* function in. If the env matches any of these, it will be *disabled*."
+    sourceHash: "sha256:be404d2a4748982b77beaf86c44d05ce83ff611ea71e80b6df620aa91dd02ab4"
+    translation: ""
+    translationHash: ""
+  envEnabled:
+    source: "The environment flags that this block can function in. If the env matches any of these, it will be enabled."
+    sourceHash: "sha256:89041c092fdf44f76370c41f7b5790324b1afd24f1277beff2b237eff8c5ff62"
+    translation: ""
+    translationHash: ""
+  envRequired:
+    source: "Environmental flags that are *all* required for this block to function. 0 = any environment"
+    sourceHash: "sha256:815a84b1e3a1263fcf5b351e1102317c3952da4a69e8b7bb25f9dc6b7873ff29"
+    translation: ""
+    translationHash: ""
+  explosivenessScale:
+    source: "scaling of explosiveness based on items/liquids"
+    sourceHash: "sha256:b863b9e4261fc69c22aedaca1f4191b0a81ff23cb922976a28c1f0e578ccb313"
+    translation: ""
+    translationHash: ""
+  fillsTile:
+    source: "Special flag; if false, floor will be drawn under this block even if it is cached."
+    sourceHash: "sha256:41229bd925529bca998173e533f6261d4e04d162743f673a39fd02b6c9d4ba3e"
+    translation: ""
+    translationHash: ""
+  flags:
+    source: "List of block flags. Used for AI indexing."
+    sourceHash: "sha256:5aca5b4e56f4491714f0f777ae70c3ecc7818ff2d7f31f143a386af5296f5e12"
+    translation: ""
+    translationHash: ""
+  flammabilityScale:
+    source: "scaling of explosion flammability based on items/liquids"
+    sourceHash: "sha256:017424fbdb8013d6f1f0148bf5e28c150c0e04e0fd6e8ce9b72f0324029d338f"
+    translation: ""
+    translationHash: ""
+  floating:
+    source: "whether this block can be placed on edges of liquids."
+    sourceHash: "sha256:a15554c52ecb6277866d890f9df04a78dd76d35287ef23832dbc33f0559a7e8f"
+    translation: ""
+    translationHash: ""
+  fogRadius:
+    source: "How much fog this block uncovers, in tiles. Cannot be dynamic. <= 0 to disable."
+    sourceHash: "sha256:244bba18541bcded1884dcea8951ec23b99b508ae66057a6b2be68604d69841e"
+    translation: ""
+    translationHash: ""
+  forceDark:
+    source: "If true, this block can be covered by darkness / fog even if synthetic."
+    sourceHash: "sha256:664aca387c4a7a0c55dcd2997e86488331667b52b2ce3e4ae98f891cf5dfea08"
+    translation: ""
+    translationHash: ""
+  forceTeam:
+    source: "If set, all blocks will be forced to be this team."
+    sourceHash: "sha256:fb9ff910bfd7365a7fa7eb44da749c71f8e7c2170d049e956a13ebcb063a21f7"
+    translation: ""
+    translationHash: ""
+  group:
+    source: "The block group. Unless canReplace is overridden, blocks in the same group can replace each other."
+    sourceHash: "sha256:4359f8faaf69edd5dca2ff4dbbae345e49df0b5893ba14b094692a02b57e9766"
+    translation: ""
+    translationHash: ""
+  hasColor:
+    source: "Whether this block has a minimap color."
+    sourceHash: "sha256:8e183db27843ff49ca3ff4ee503b084b4915491f4075998a6225231414672437"
+    translation: ""
+    translationHash: ""
+  hasConsumers:
+    source: "Set to true if this block has any consumers in its array."
+    sourceHash: "sha256:aab631dbdfff457809f8311ac14963438b1867c1de9908c8e8dc506b77dd2f87"
+    translation: ""
+    translationHash: ""
+  hasItems:
+    source: "If true, buildings have an ItemModule."
+    sourceHash: "sha256:88df20e80b4df1af71bea10e3a4f10d8f860dcdc9fb2624de638543eb20d37ef"
+    translation: ""
+    translationHash: ""
+  hasLiquids:
+    source: "If true, buildings have a LiquidModule."
+    sourceHash: "sha256:373ffd3f1e0b4a9db8883d11ff008cabee5eaad94c93524eb7902667a9c25d4a"
+    translation: ""
+    translationHash: ""
+  hasPower:
+    source: "If true, buildings have a PowerModule."
+    sourceHash: "sha256:f135eec3095d1266262a673f5e6683760b96e9870d92ca92bebac268ce00e462"
+    translation: ""
+    translationHash: ""
+  hasShadow:
+    source: "Whether this block has a shadow under it."
+    sourceHash: "sha256:2c6fa36d69bc00cb6ca8c908c070cb4c58cf473edb33a2858c8c881617e7ce80"
+    translation: ""
+    translationHash: ""
+  health:
+    source: "building health; -1 to use scaledHealth"
+    sourceHash: "sha256:08ddf27decbe6e9fc3ed551a10a08501c7b0d65af5119b89cccabaed8afb1e46"
+    translation: ""
+    translationHash: ""
+  ignoreBuildDarkness:
+    source: "If true, this block can be placed even in \"dark\" areas. Only used for editor static walls."
+    sourceHash: "sha256:ae3792a766570ae5b754b19bdb9a3f1f0cb9b8b01e61e785188872386d6f8bc8"
+    translation: ""
+    translationHash: ""
+  ignoreLineRotation:
+    source: "if true, this block won't face the line drag direction"
+    sourceHash: "sha256:cad089f1a998ebaa3728d56a7fc5d30573e15effc61aa883bcdd16a0aaed231e"
+    translation: ""
+    translationHash: ""
+  ignoreResizeConfig:
+    source: "If true, this block does not have pointConfig with a transform called on map resize."
+    sourceHash: "sha256:460a758ec95e302479f86e2e59afd9211d8539dbef7bb94ed2a2d069f1115c2c"
+    translation: ""
+    translationHash: ""
+  inEditor:
+    source: "whether this block is visible in the editor"
+    sourceHash: "sha256:a660c0d73ab3f2a4021b1691610c5cd77a6991198170566bca0275b66101e7f4"
+    translation: ""
+    translationHash: ""
+  instantBuild:
+    source: "If true, this block constructs immediately. This implies no resource requirement, and ignores configs - do not use, this is for performance only!"
+    sourceHash: "sha256:1e85bffba417014f86a35dbd424a09baee34efb90455608f850c0fd5d9940188"
+    translation: ""
+    translationHash: ""
+  instantDeconstruct:
+    source: "If true, this block deconstructs immediately. Instant deconstruction implies no resource refund."
+    sourceHash: "sha256:9b661280c3bee4ccde483a567b237ee9e92f301fd2930693aeeeefadf0a1875e"
+    translation: ""
+    translationHash: ""
+  instantTransfer:
+    source: "Whether this block has instant transfer."
+    sourceHash: "sha256:d447335b804993b2c1c046e26e6399695cbf91c74ee60b306c6b016caa16201e"
+    translation: ""
+    translationHash: ""
+  insulated:
+    source: "whether this block has insulating properties."
+    sourceHash: "sha256:6f26629892dc05cb7c1a9cc0e235cd6c662a44057c162cecab3ab77c5202beaf"
+    translation: ""
+    translationHash: ""
+  invertFlip:
+    source: "if true, schematic flips with this block are inverted."
+    sourceHash: "sha256:29f7e52287bd40390afa06788554ddd19a3aed7d34e8263d2e12185b715739ad"
+    translation: ""
+    translationHash: ""
+  isDuct:
+    source: "if true, this block acts a duct and will connect to armored ducts from the side."
+    sourceHash: "sha256:8edabc09f7cf2b975daaa627172638324568c05fc760cea4bc71090f4dde2b2a"
+    translation: ""
+    translationHash: ""
+  itemCapacity:
+    source: "maximum items this block can carry (usually, this is per-type of item)"
+    sourceHash: "sha256:325c062b19d855a6c29f036b543fb73308b0af083a4a6d5d907f932baee7dbad"
+    translation: ""
+    translationHash: ""
+  itemDrop:
+    source: "item that drops from this block, used for drills"
+    sourceHash: "sha256:f401348c6dbef26cb46fd3db863c6e8b1afc2e54f46e575f51a47e651fab6e59"
+    translation: ""
+    translationHash: ""
+  itemFilter:
+    source: "Consumption filters."
+    sourceHash: "sha256:f75dfbf4e93717bed502be641f678a5152577009e556811d87b352b20aa2eba4"
+    translation: ""
+    translationHash: ""
+  lightClipSize:
+    source: "Clipping size for lights only."
+    sourceHash: "sha256:933b9d08517216d1875b6d5bdd6a5e5c13327c2451512688a18ea74b18d68d5a"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "Environmental passive light color."
+    sourceHash: "sha256:75d310da5a9adfd7fb6ecf2f3c052fe4a040e63e6cbde27863c06adf5449a6f5"
+    translation: ""
+    translationHash: ""
+  lightLiquid:
+    source: "liquid used for lighting"
+    sourceHash: "sha256:2ab5d7d6b49a0c0b66d7aff04042f76ef831b9e4b002946523b5f59305bb9133"
+    translation: ""
+    translationHash: ""
+  lightRadius:
+    source: "Radius of the light emitted by this block."
+    sourceHash: "sha256:5a99a2220430d75cfbddee773404da028047444d84330644f8fb0280281e7866"
+    translation: ""
+    translationHash: ""
+  liquidCapacity:
+    source: "maximum total liquids this block can carry if hasLiquids = true. Default value is 10, scales with max liquid consumption in ConsumeLiquid"
+    sourceHash: "sha256:f10cea7894b4efb2a5126f73c6190f4e547ba9ebb7174788b964b7b6cecf54c0"
+    translation: ""
+    translationHash: ""
+  liquidFilter:
+    source: "Consumption filters."
+    sourceHash: "sha256:f75dfbf4e93717bed502be641f678a5152577009e556811d87b352b20aa2eba4"
+    translation: ""
+    translationHash: ""
+  liquidPressure:
+    source: "higher numbers increase liquid output speed; TODO remove and replace with better liquids system"
+    sourceHash: "sha256:641a31009f0cfeedc3f210e65d8520bb48f82bf87d0a79cb48b3f149c6160de8"
+    translation: ""
+    translationHash: ""
+  lockRotation:
+    source: "if rotate = false and this is true, rotation will be locked at 0 when placing (default); advanced use only"
+    sourceHash: "sha256:d2b728ecbdfba7c7b4c9fe05d2ae667b97016da7ea1c7ce16c805efa19a17b98"
+    translation: ""
+    translationHash: ""
+  logicConfigurable:
+    source: "If true, this block can be configured by logic."
+    sourceHash: "sha256:390496256b3d66e6728a364d7a581acb8bff9e6aed01bfbd666aec7fea3ff518"
+    translation: ""
+    translationHash: ""
+  mapColor:
+    source: "The color of this block when displayed on the minimap or map preview. Do not set manually! This is overridden when loading for most blocks."
+    sourceHash: "sha256:9b9c3ea69708bb2f7dc728ef58bedeedd22ca6b5a846bbb6d44101acc85f05c9"
+    translation: ""
+    translationHash: ""
+  maxConsecutive:
+    source: "Maximum number of instantTransfer consecutive blocks."
+    sourceHash: "sha256:5a5df6c264c08f6437e440ea62641b08e555de613a0de6ed3dc0e79c6cdd5b8b"
+    translation: ""
+    translationHash: ""
+  noSideBlend:
+    source: "if true, this block does not accept input from the sides (used for armored conveyors)"
+    sourceHash: "sha256:397fa1c93299937fbe73f35fba2ae642ce1b1c018195b5427f8fd4a88d8adccf"
+    translation: ""
+    translationHash: ""
+  noUpdateDisabled:
+    source: "if true, the block stops updating when disabled"
+    sourceHash: "sha256:b4e950c50f09919cd0dd3e1bdd827143a769c1504684d7726d2903ecf151343b"
+    translation: ""
+    translationHash: ""
+  obstructsLight:
+    source: "If true, this block obstructs light emitted by other blocks."
+    sourceHash: "sha256:b2af7ab20403f85f662c2962c070ee7a4709ec46ca44b8c84680ce97970ed34b"
+    translation: ""
+    translationHash: ""
+  offset:
+    source: "multiblock offset"
+    sourceHash: "sha256:e5b1a36727e9a8194be56b4daf1aad2c8056d02e695c1a35bc03d9d01ef9b1ad"
+    translation: ""
+    translationHash: ""
+  outlineColor:
+    source: "Outlined icon color."
+    sourceHash: "sha256:632e5f7c646e759981e99e1539e545b37d8db7a22539a3ca440d45ba1d6f5dfd"
+    translation: ""
+    translationHash: ""
+  outlineIcon:
+    source: "Whether any icon region has an outline added."
+    sourceHash: "sha256:3a24057d003e33d955fbf9e0e0e93a396d8549b6e61c580c2a94a16692934553"
+    translation: ""
+    translationHash: ""
+  outlineRadius:
+    source: "Outline icon radius."
+    sourceHash: "sha256:ca16066acd1ba4617e8c44f53668e1d9d10400eb5d4939309a7a0787d9f0eeb7"
+    translation: ""
+    translationHash: ""
+  outlinedIcon:
+    source: "Which of the icon regions gets the outline added. Uses last icon if <= 0."
+    sourceHash: "sha256:9c4a075451597b3248ca4e0b9a0e16462db2b63a6595036bc1e6d2006c4f138e"
+    translation: ""
+    translationHash: ""
+  outputFacing:
+    source: "If true, this block outputs to its facing direction, when applicable. Used for blending calculations."
+    sourceHash: "sha256:cfa01b63b1ea6ee20f4241d114eddfd6a21cd8a41801b7cecf52b91ffaa25450"
+    translation: ""
+    translationHash: ""
+  outputsLiquid:
+    source: "Flag for determining whether this block outputs liquid somewhere; used for connections."
+    sourceHash: "sha256:c60fada9e03ffa0273aebca01adc7be2efb0ac295512c0214f8c37de4bc5b980"
+    translation: ""
+    translationHash: ""
+  outputsPayload:
+    source: "If true, this block can output payloads; affects blending."
+    sourceHash: "sha256:05e20d563a6e7e5a8e5300aaf41b390d9cf94cc56634eb95b56468b47c95dbdf"
+    translation: ""
+    translationHash: ""
+  outputsPower:
+    source: "If true, this block is a generator that can produce power."
+    sourceHash: "sha256:06f6cb2a01b80e7956f574e40e3142939f182fa1dfb6345c34c252977f3f6870"
+    translation: ""
+    translationHash: ""
+  placeEffect:
+    source: "Effect for placing the block. Passes size as rotation."
+    sourceHash: "sha256:8d746811c4e299efd8e147a6c96dc424d8747c642c15ba20b20acf2fea514678"
+    translation: ""
+    translationHash: ""
+  placeOverlapRange:
+    source: "When placeRangeCheck is enabled, this is the range checked for enemy blocks."
+    sourceHash: "sha256:a30dd711cc5a54bd5dee96791b2ea7be4f1e5fa8397ef9cdd497fadfc92e2ac9"
+    translation: ""
+    translationHash: ""
+  placePitchChange:
+    source: "Should the sound made when this block is built change in pitch."
+    sourceHash: "sha256:e54cf22172231f0a51bb5856d07c29535df9c8ca0325a11f9ad2930157ade8d0"
+    translation: ""
+    translationHash: ""
+  placeSound:
+    source: "Sound made when this block is built."
+    sourceHash: "sha256:21f0ce35c3c8754c7b7763dcb7a5badef5c14ad9fffa5b78a2693027dcd6e3d4"
+    translation: ""
+    translationHash: ""
+  placeableLiquid:
+    source: "whether this block can be placed on any liquids, anywhere"
+    sourceHash: "sha256:25ff60d7045554735dc98c247d4c5b526bd2153392687213096d4412c747c2c3"
+    translation: ""
+    translationHash: ""
+  placeableOn:
+    source: "whether this floor can be placed on."
+    sourceHash: "sha256:e907f406d79b49f8b8ce1bf91a65c2db75990da03ede00dec80890b2b05a5b48"
+    translation: ""
+    translationHash: ""
+  placeablePlayer:
+    source: "whether this block can be placed directly by the player via PlacementFragment"
+    sourceHash: "sha256:09039f9884aeb8ccf9beb903b489b3eff1c572b0eee0097c15326dd7b9c3aa69"
+    translation: ""
+    translationHash: ""
+  playerUnmineable:
+    source: "if true, this block cannot be mined by players. useful for annoying things like sand."
+    sourceHash: "sha256:134cc8851f8cc8ef1a17b05f1bc790f05fb4a88f69f4e8b3031e83972c54ff88"
+    translation: ""
+    translationHash: ""
+  priority:
+    source: "Targeting priority of this block, as seen by enemies."
+    sourceHash: "sha256:1e2e09b354bc19af49d02739236adb0462b39d0c3488f30b6bc0a6e4cfbce4f5"
+    translation: ""
+    translationHash: ""
+  privileged:
+    source: "if true, this logic-related block can only be used with privileged processors (or is one itself)"
+    sourceHash: "sha256:949ca658b24f437aec9b6a57ccdb1f0a74e587a14cd98be5098d3d05839f6662"
+    translation: ""
+    translationHash: ""
+  quickRotate:
+    source: "Whether you can rotate this block after it is placed."
+    sourceHash: "sha256:ba9a9edc138fddd50a9dd6a5ff52e8182d9565b5950e0f25abe58281854266a2"
+    translation: ""
+    translationHash: ""
+  rebuildable:
+    source: "whether to add this block to brokenblocks"
+    sourceHash: "sha256:2487052cac217b8a76180ff4415eb0c6e9836f99b806f3eeea8bb0e49b82e590"
+    translation: ""
+    translationHash: ""
+  regionRotated1:
+    source: "Regions indexes from icons() that are rotated. If either of these is not -1, other regions won't be rotated in ConstructBlocks."
+    sourceHash: "sha256:13d8e4106f552a98fcebcfb1e72bba678c7d95d6a5ae980dc5ff77e2b199cd97"
+    translation: ""
+    translationHash: ""
+  regionRotated2:
+    source: "Regions indexes from icons() that are rotated. If either of these is not -1, other regions won't be rotated in ConstructBlocks."
+    sourceHash: "sha256:13d8e4106f552a98fcebcfb1e72bba678c7d95d6a5ae980dc5ff77e2b199cd97"
+    translation: ""
+    translationHash: ""
+  replaceable:
+    source: "if false, this block can never be replaced."
+    sourceHash: "sha256:155d0c1cb73babef7903e71dec396e4f3c13509b10853675fcff1ee73921cee9"
+    translation: ""
+    translationHash: ""
+  requirements:
+    source: "Cost of constructing this block."
+    sourceHash: "sha256:53c6d043fdde9e8d2d68f77b845a1287138df5a0dbe3d00d7eec5f7cbb07c690"
+    translation: ""
+    translationHash: ""
+  requiresWater:
+    source: "whether this block can only be placed on water"
+    sourceHash: "sha256:611de4ef9a35540ca28516ead15c4bacdeed5b322e8385a17a4a8aabb2009025"
+    translation: ""
+    translationHash: ""
+  researchCost:
+    source: "Override for research cost. Uses multipliers above and building requirements if not set."
+    sourceHash: "sha256:86ce4e98cd187d712ea3540de45ac2d3a4b909990b39b4cba38cc5bf4b691670"
+    translation: ""
+    translationHash: ""
+  researchCostMultiplier:
+    source: "Multiplier for cost of research in tech tree."
+    sourceHash: "sha256:bdac97106d46b2daad2fddf944e3e5e3953b4a9760545363be8ed833a43812cd"
+    translation: ""
+    translationHash: ""
+  rotate:
+    source: "whether this is rotatable"
+    sourceHash: "sha256:dd13af8628fe4c470707a5aec1eb9f3d7f0a7ba3eb2761e81694451f53149edb"
+    translation: ""
+    translationHash: ""
+  rotateDraw:
+    source: "if rotate is true and this is false, the region won't rotate when drawing"
+    sourceHash: "sha256:59da69731665123eccbecf5119496d24f255eebd54bc0c6bdd6028c2b59ef569"
+    translation: ""
+    translationHash: ""
+  rotateDrawEditor:
+    source: "if rotate is true and this is false, the region won't rotate when drawing in the editor"
+    sourceHash: "sha256:616939e9601ea31b000e688828d115a6b8284a8c1a4c476370037b81e8e9bccd"
+    translation: ""
+    translationHash: ""
+  saveConfig:
+    source: "whether to save the last config and apply it to newly placed blocks"
+    sourceHash: "sha256:846c770054337a9f8ff75385a2e95cdc5e03d558a325f01f992e856dd21f65bd"
+    translation: ""
+    translationHash: ""
+  saveData:
+    source: "for static blocks only: if true, tile data() is saved in world data."
+    sourceHash: "sha256:66c4cc6baebaf58814c6da0cb4adcc017e4fb9ed563e8d2e562886d1b6a76cf8"
+    translation: ""
+    translationHash: ""
+  scaledHealth:
+    source: "Health per square tile that this block occupies; essentially, this is multiplied by size * size. Overridden if health is > 0. If <0, the default is 40."
+    sourceHash: "sha256:c56fec491d1491b1bb3c7ab1f3f2a30948f72a9b917f5afba1da3a2ade18a5b3"
+    translation: ""
+    translationHash: ""
+  schematicPriority:
+    source: "Build queue priority in schematics."
+    sourceHash: "sha256:e9ccb41841a34f818948f6ca3061921a6ff7a999c3e9e2ce95e06e37b57ea7a6"
+    translation: ""
+    translationHash: ""
+  selectScroll:
+    source: "Scroll position for certain blocks."
+    sourceHash: "sha256:9d371cc2e70831080439175d397a108632f8f0187e35edf7e6f3b558df349b6a"
+    translation: ""
+    translationHash: ""
+  selectionColumns:
+    source: "Defines how large selection menus, such as that of sorters, should be."
+    sourceHash: "sha256:df6c5560ad5970c7391202f42d8961ca42b405a2a8d5d8114155b6559c8ebd2b"
+    translation: ""
+    translationHash: ""
+  selectionRows:
+    source: "Defines how large selection menus, such as that of sorters, should be."
+    sourceHash: "sha256:df6c5560ad5970c7391202f42d8961ca42b405a2a8d5d8114155b6559c8ebd2b"
+    translation: ""
+    translationHash: ""
+  separateItemCapacity:
+    source: "If true, all item capacities of this block are separate instead of pooled as one number."
+    sourceHash: "sha256:c18772e435281efd27ba186f927c621d2e525571f95ad30393ec0fdd6334a0ef"
+    translation: ""
+    translationHash: ""
+  size:
+    source: "multiblock size"
+    sourceHash: "sha256:aa1f3f8173a5ac5e91dad898c53d3051060b20b46ecd46936e3518292798a144"
+    translation: ""
+    translationHash: ""
+  sizeOffset:
+    source: "offset for iteration (internal use only)"
+    sourceHash: "sha256:4c403cd375b0b7b88d9d36526c403b4573a1e3537c4e3ecdbf2af2509bb721e8"
+    translation: ""
+    translationHash: ""
+  solid:
+    source: "whether this is solid"
+    sourceHash: "sha256:cc676ba8a1f58a334a0fd2c4ce33739eb53f3903586c60bedd2c0863a13a2021"
+    translation: ""
+    translationHash: ""
+  solidifes:
+    source: "whether this block CAN be solid."
+    sourceHash: "sha256:ea4ffa7b0846759d7024371778812bd8a5b8432df584d77f3e0671cc37d43336"
+    translation: ""
+    translationHash: ""
+  squareSprite:
+    source: "whether the sprite is a full square."
+    sourceHash: "sha256:e9236cd6bc811b970126a6537599112a840f3c68b1557dad2236a16b5ab03847"
+    translation: ""
+    translationHash: ""
+  suppressable:
+    source: "If true, this block is mending-related and can be suppressed with special units/missiles."
+    sourceHash: "sha256:5fddcbd89d465be9d799260d474834868f91b8361380b92ae0db394d381c4f2c"
+    translation: ""
+    translationHash: ""
+  swapDiagonalPlacement:
+    source: "Whether to swap the diagonal placement modes."
+    sourceHash: "sha256:1e4ad4a6ae1ff33ca31f897694c39c94438135ef77a6d4a56014102687ca5ca4"
+    translation: ""
+    translationHash: ""
+  sync:
+    source: "Whether to periodically sync this block across the network."
+    sourceHash: "sha256:9922126eb7e2c124bea843c9c5bb84154d5e42b6106e38d645b5d1665325e70d"
+    translation: ""
+    translationHash: ""
+  targetable:
+    source: "Whether units target this block."
+    sourceHash: "sha256:2ece3f883fb7d5270172aedfa54073ea0451ce0f3955e220a7701c86ebe00ea4"
+    translation: ""
+    translationHash: ""
+  teamPassable:
+    source: "if true, this counts as a non-solid block to this team."
+    sourceHash: "sha256:ffa05c3392831a9fb0fc43d76437f307fef9670417d81bc2f5fdcd8bd4ae4db7"
+    translation: ""
+    translationHash: ""
+  timers:
+    source: "Max of timers used."
+    sourceHash: "sha256:83e4fa4d307a1664087a76bc46924de62d0ee7600f751a93412fb68a993415b8"
+    translation: ""
+    translationHash: ""
+  underBullets:
+    source: "if true, this block cannot be hit by bullets unless explicitly targeted."
+    sourceHash: "sha256:c3bdb0006cbc15073aea9d9dfe548648a1d3b400829f69dcb9d655922414a0ac"
+    translation: ""
+    translationHash: ""
+  unitCapModifier:
+    source: "How much this block affects the unit cap by. The block flags must contain unitModifier in order for this to work."
+    sourceHash: "sha256:db806ddef70c6f233a8eb65e009e52d68c5fb5846f4984e65ebc7320c4402512"
+    translation: ""
+    translationHash: ""
+  unitMoveBreakable:
+    source: "if true, this block will be broken by certain units stepping/moving over it"
+    sourceHash: "sha256:2c8d54858600fa71a9239514cc34286abbf0292fd0586bd72b067bcd076d667e"
+    translation: ""
+    translationHash: ""
+  unloadable:
+    source: "whether unloaders work on this block"
+    sourceHash: "sha256:65bb6f78aaacda647079bc6833acee17c8808533e0c57520b31ba208e9a26156"
+    translation: ""
+    translationHash: ""
+  update:
+    source: "whether this block has a tile entity that updates"
+    sourceHash: "sha256:ace45999559e025c1e03b57a56ef4e7563c1d469d0d1479ce920bce762a432ef"
+    translation: ""
+    translationHash: ""
+  updateInUnits:
+    source: "if true, this block updates when it's a payload in a unit."
+    sourceHash: "sha256:23961bb45d574e5268a978499e83946544320b10ee8992c3a1eb1e8dc44df180"
+    translation: ""
+    translationHash: ""
+  useColor:
+    source: "Whether to use this block's color in the minimap. Only used for overlays."
+    sourceHash: "sha256:626c077cfb512a998ef7461053107cee095eccdae54f08b4639adea2d610c3dc"
+    translation: ""
+    translationHash: ""
+  variants:
+    source: "number of different variant regions to use"
+    sourceHash: "sha256:01858d13d440110345c0e36caa1ee493fa6fa310fad05fd41f9a1fa29410a516"
+    translation: ""
+    translationHash: ""
+  visualRotationOffset:
+    source: "visual rotation offset used in broken plan rendering"
+    sourceHash: "sha256:7afadd95b4c28b902f90d19f88ecb33d1f0dc63ae5b853999398b7c8f9033a07"
+    translation: ""
+    translationHash: ""
+removed: {}

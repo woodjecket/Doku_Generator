@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.weapons.BuildWeapon"
+doc:
+  source: "Purely visual turret. Does not shoot anything."
+  sourceHash: "sha256:fdfed8552dfb66aaee674cd4b9e5e7a41030693a5379e160193a16be30e2fdfb"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

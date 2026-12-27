@@ -1,0 +1,55 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.AttributeCrafter"
+doc:
+  source: "A crafter that gains efficiency from attribute tiles."
+  sourceHash: "sha256:c7eef90cc27a7083a5a5010ac2a100c1ba31d4d5ff189e822c13ea5e5a6aa3ac"
+  translation: ""
+  translationHash: ""
+fields:
+  attribute:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  baseEfficiency:
+    source: "Base efficiency of the crafter."
+    sourceHash: "sha256:ed50aeac42424f17a2db88843a212b20c628c0ccd272fc3284a8d4cf7de10871"
+    translation: ""
+    translationHash: ""
+  boostScale:
+    source: "Scaled efficiency (speed) multiplier, scales with attribute. <=0 to disable."
+    sourceHash: "sha256:1f0f2a581cf1d75686b5c9a8427966fa96e1bd354c04c67e3cc5276f59fd92d4"
+    translation: ""
+    translationHash: ""
+  displayEfficiency:
+    source: "Whether to show this bar in the UI."
+    sourceHash: "sha256:4caabd1475223334742b42e3f0b08b90a56592a935153884cd477cc682f62b8b"
+    translation: ""
+    translationHash: ""
+  displayScaledOutput:
+    source: "Whether to show this bar in the UI."
+    sourceHash: "sha256:4caabd1475223334742b42e3f0b08b90a56592a935153884cd477cc682f62b8b"
+    translation: ""
+    translationHash: ""
+  maxBoost:
+    source: "Maximum efficiency/output boost from attributes."
+    sourceHash: "sha256:819b7a67d316b538b150b56d6ce7cdaa6fabd52576d33a3a6a6f5446fa45f784"
+    translation: ""
+    translationHash: ""
+  minEfficiency:
+    source: "Minimum efficiency required to place this block."
+    sourceHash: "sha256:a244fae4ea163debdb29f27d0206cb2f7e13b5e6967650d7847f883b2b16d52d"
+    translation: ""
+    translationHash: ""
+  outputScale:
+    source: "Scaled output (yield) multiplier, scales with attribute. <=0 to disable."
+    sourceHash: "sha256:f094697713261bc85f870baedc8fd991fbbc8eb1fdabd95155b74ab1a0637408"
+    translation: ""
+    translationHash: ""
+  scaleLiquidConsumption:
+    source: "Whether liquid consumption scales with efficiency."
+    sourceHash: "sha256:1e00966a2b803fe60f18a07410f6d16ef01109be697ecbf9b1b77909f1aa87b3"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,40 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawTurret"
+doc:
+  source: "Extend to implement custom drawing behavior for a turret."
+  sourceHash: "sha256:6e449251bcd69dfd99de174421027a95c4310b0b373f5c96540fe4f6d37212b7"
+  translation: ""
+  translationHash: ""
+fields:
+  basePrefix:
+    source: "Prefix to use when loading base region."
+    sourceHash: "sha256:67754b0d2cc58b29c7dac410f4dce326331e07d1ff349f0eab16f43755565b7e"
+    translation: ""
+    translationHash: ""
+  heatLayer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  liquidDraw:
+    source: "Overrides the liquid to draw in the liquid region."
+    sourceHash: "sha256:6b4679d9ba967db068d4185cff10871f1649cf4976f36e291058ca0032d5488f"
+    translation: ""
+    translationHash: ""
+  parts:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shadowLayer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  turretLayer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

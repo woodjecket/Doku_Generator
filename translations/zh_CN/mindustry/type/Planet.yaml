@@ -1,0 +1,355 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.Planet"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  accessible:
+    source: "Whether this planet is listed in the planet access UI. *"
+    sourceHash: "sha256:40cf7a84d57657595f6051ee261ff7bfd5c04c8c9a394451976f9c4f72e5d228"
+    translation: ""
+    translationHash: ""
+  allowCampaignRules:
+    source: "If true, the player is allowed to change the difficulty/rules in the planet UI."
+    sourceHash: "sha256:60c696d2791e78a4c8c5a1b8bffc5c9ac3e187a086635888155b331a8f2ca3e4"
+    translation: ""
+    translationHash: ""
+  allowLaunchLoadout:
+    source: "Whether to allow users to specify the resources they take to this map."
+    sourceHash: "sha256:de631d7ab564db22e59df57a5ae40036ca36362fb0cbd7950ae6bd6341e4fb7d"
+    translation: ""
+    translationHash: ""
+  allowLaunchSchematics:
+    source: "Whether to allow users to specify a custom launch schematic for this map."
+    sourceHash: "sha256:474dd3b8b6e61a983d1328be228ea1b1208edf0d26c11d76bcf67f4e6f9b0d84"
+    translation: ""
+    translationHash: ""
+  allowLaunchToNumbered:
+    source: "If false, players are unable to land on this planet's numbered sectors."
+    sourceHash: "sha256:a376e2e454030960a50ccb04fdd903ed82bbb490cc563c1a1216352c89e9f0d4"
+    translation: ""
+    translationHash: ""
+  allowLegacyLaunchPads:
+    source: "If true, legacy launch pads can be enabled."
+    sourceHash: "sha256:5bd52fd101936da7330ebe6b3545eaae81a0fa2c63d22560b4fadc8a23007d7f"
+    translation: ""
+    translationHash: ""
+  allowSectorInvasion:
+    source: "Whether to simulate sector invasions from enemy bases."
+    sourceHash: "sha256:91e345ef817b85da69bcc546213b5de68174aab5303871d4b310cadba41a92bc"
+    translation: ""
+    translationHash: ""
+  allowSelfSectorLaunch:
+    source: "Whether interplanetary accelerators can launch to 'any' procedural sector on this planet's surface."
+    sourceHash: "sha256:1578a2b1db88bea4b3914bac136726e019368e2f54a4bdf3d59ce5462dbe9fbf"
+    translation: ""
+    translationHash: ""
+  allowWaves:
+    source: "If true, waves are created on sector loss. TODO remove."
+    sourceHash: "sha256:f85c49790cd02bfa9ee90f5a747b334e9c815af0da3ea9caf4557c2df8ca76d6"
+    translation: ""
+    translationHash: ""
+  alwaysPlayMusic:
+    source: "If true, this overrides the game setting to always play ambient music."
+    sourceHash: "sha256:e5130ce60e93eec57fe468e34f09c48c1b68f283b1ee6e588e5b4fd3a37495ff"
+    translation: ""
+    translationHash: ""
+  ambientMusic:
+    source: "Overrides random ambient music to be played."
+    sourceHash: "sha256:2552d8f061587d9aa1fa49e0bb7319795b72499569046d879af22d041c6a2acd"
+    translation: ""
+    translationHash: ""
+  atmosphereColor:
+    source: "Atmosphere tint for landable planets."
+    sourceHash: "sha256:2975981f062408e240f77dad9cb88307cd14f3bbf1acfdffc94c1b2bf64bc210"
+    translation: ""
+    translationHash: ""
+  atmosphereRadIn:
+    source: "Atmosphere radius adjustment parameters."
+    sourceHash: "sha256:6ea072737ddef7b1a5613ba45c2cc0f3de03b557565ed3de8d110f6b1ecd46c9"
+    translation: ""
+    translationHash: ""
+  atmosphereRadOut:
+    source: "Atmosphere radius adjustment parameters."
+    sourceHash: "sha256:6ea072737ddef7b1a5613ba45c2cc0f3de03b557565ed3de8d110f6b1ecd46c9"
+    translation: ""
+    translationHash: ""
+  autoAssignPlanet:
+    source: "If true, all content in this planet's tech tree will be assigned this planet in their shownPlanets."
+    sourceHash: "sha256:ff7aafc90eae7354558524736059399f47853098b2c5c4ccd028cb26195477cd"
+    translation: ""
+    translationHash: ""
+  bloom:
+    source: "Whether the bloom render effect is enabled."
+    sourceHash: "sha256:cd161bf1b112eb9edf4aa532d39723caaf85d128b897c78eae3c1d21285c78e5"
+    translation: ""
+    translationHash: ""
+  camRadius:
+    source: "Camera radius offset."
+    sourceHash: "sha256:9f8a2649bc1b301f0cf4a89d8e808fc5dafeed06987a126dc11702aa4c194889"
+    translation: ""
+    translationHash: ""
+  campaignRuleDefaults:
+    source: "Defaults applied to the rules."
+    sourceHash: "sha256:f3b1eb772ec9663d09c6a8d3e1680fa8a8d1d7ff742441184c1c79116218008e"
+    translation: ""
+    translationHash: ""
+  campaignRules:
+    source: "Global difficulty/modifier settings for this planet's campaign."
+    sourceHash: "sha256:8b05f6337399bcfa74a6e527b9e43e424f0f87efcd2723103b7c40b7b170929d"
+    translation: ""
+    translationHash: ""
+  children:
+    source: "All planets orbiting this one, in ascending order of radius."
+    sourceHash: "sha256:007f99b1466b205e170378c2a0ab9ef11af6c80d0ac1bd39e1f780cd96c76e37"
+    translation: ""
+    translationHash: ""
+  clearSectorOnLose:
+    source: "If true, sectors saves are cleared when lost."
+    sourceHash: "sha256:6758ad4a228e7f8461764906af6591f041b5908fb3e4496462f9bfbccd044386"
+    translation: ""
+    translationHash: ""
+  clipRadius:
+    source: "Frustum sphere clip radius."
+    sourceHash: "sha256:89199e1c909e6124772f9722f978bd544d9ba89b99c674469c271d442b0c3518"
+    translation: ""
+    translationHash: ""
+  darkMusic:
+    source: "Overrides music that is played in certain situations, like during boss waves or low core health."
+    sourceHash: "sha256:156afa0a3fe3489ee144c7c26a968ce78be2ebfe4c19a0f711b8074793f3bb73"
+    translation: ""
+    translationHash: ""
+  data:
+    source: "Data indicating attack sector positions and sector mappings."
+    sourceHash: "sha256:3e258ae885bf8f97308e1a7eb64b20044f3ec7f50854e7db3987752e5684813a"
+    translation: ""
+    translationHash: ""
+  defaultAttributes:
+    source: "Environment attributes."
+    sourceHash: "sha256:3d853553193ce4bb6b34bc5c586259ee77b7fdeb3293ecddfbd0960122d390cc"
+    translation: ""
+    translationHash: ""
+  defaultCore:
+    source: "Default core block for launching."
+    sourceHash: "sha256:11e5204862af2a0a7d65fcfe4ef7ba112d093146f104f8f8a8872a242f042329"
+    translation: ""
+    translationHash: ""
+  defaultEnv:
+    source: "Environment flags for sectors on this planet."
+    sourceHash: "sha256:698982035d64ec4a4ed3edd389b9d3ab40aa8fe8e2e7c7aea51a3168e36b7d81"
+    translation: ""
+    translationHash: ""
+  drawOrbit:
+    source: "Whether to draw the orbital circle."
+    sourceHash: "sha256:2d95720927e7543e6270287f11da6a521b83f00910462896599a08e69b4b0e66"
+    translation: ""
+    translationHash: ""
+  enemyBuildSpeedMultiplier:
+    source: "Multiplier for enemy rebuild speeds; only applied in campaign (not standard rules)"
+    sourceHash: "sha256:8c5ac57916d220191eab53221f6fa6620a5ce4a12f6b88df3e017e0f3d3447a1"
+    translation: ""
+    translationHash: ""
+  enemyCoreSpawnReplace:
+    source: "If true, enemy cores are replaced with spawnpoints on this planet (for invasions)"
+    sourceHash: "sha256:fd7efc53da5ae17d3e28f405ef1f279d5c171cefa649a50d3eff683866fbd336"
+    translation: ""
+    translationHash: ""
+  enemyFactoryActivationDelay:
+    source: "Default activation delay for enemy factories, if not set in the campaign."
+    sourceHash: "sha256:2a37813e95f56225db086e535761534e89fd6992ecd236549d3761de4f0fa610"
+    translation: ""
+    translationHash: ""
+  enemyInfiniteItems:
+    source: "If true, the enemy team always has infinite items."
+    sourceHash: "sha256:be52ff703ae3d8fc123692e959179b3870cc36a8a41eb1062177e7a23502dfa9"
+    translation: ""
+    translationHash: ""
+  generator:
+    source: "Generator that will make the planet. Can be null for planets that don't need to be landed on."
+    sourceHash: "sha256:1066db479288e1dfc65847a8f421f27c165a2d8a826c6d95835cac6242a805fe"
+    translation: ""
+    translationHash: ""
+  hasAtmosphere:
+    source: "Whether this planet has an atmosphere."
+    sourceHash: "sha256:2f34c1b34007dea26f6f49268740b1d167fc58d2e2672b474ac4a440f7b12861"
+    translation: ""
+    translationHash: ""
+  icon:
+    source: "Icon as displayed in the planet selection dialog. This is a string, as drawables are null at load time."
+    sourceHash: "sha256:5bc3506ffd46ec7d4ae6b90bebcf6265a4773cf9e4711618d99137122f497f7f"
+    translation: ""
+    translationHash: ""
+  iconColor:
+    source: "Icon for appearance in planet list."
+    sourceHash: "sha256:90b3f55300c34c00c3489f937ea2d8ec1c97aa44ad02a45d0b6e5004eedc2d87"
+    translation: ""
+    translationHash: ""
+  landCloudColor:
+    source: "Tint of clouds displayed when landing."
+    sourceHash: "sha256:13a3d36f44f74f016db6ed47dac1f6737d70a10f1f801fe0a2e6495c6f8e8452"
+    translation: ""
+    translationHash: ""
+  launchCandidates:
+    source: "Planets that can be launched to from this one."
+    sourceHash: "sha256:02ecf687502bb68d769ee41f6674788dbcbb6e555874b1300ee1c4c58e32f981"
+    translation: ""
+    translationHash: ""
+  launchCapacityMultiplier:
+    source: "multiplier for core item capacity when launching"
+    sourceHash: "sha256:e2d5d01e4eb45a70294af2067f119241b947b04862ad4a869a73b8a02f0cb79b"
+    translation: ""
+    translationHash: ""
+  launchMusic:
+    source: "Plays in the planet dialog when this planet is selected."
+    sourceHash: "sha256:46c1879b7561f85bcb1ce45a8c4f7293ecb6ef308119a101556985c547263094"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "For suns, this is the color that shines on other planets. Does nothing for children."
+    sourceHash: "sha256:94552e1e314fd73e655bfc48c729cf35a72549b9507b40fcb84488a226fec1c7"
+    translation: ""
+    translationHash: ""
+  lightDstFrom:
+    source: "Day/night cycle parameters."
+    sourceHash: "sha256:c4573b5a371e69565be20ea414d9177392a0d257b9da4dc823e1e028613a3e1b"
+    translation: ""
+    translationHash: ""
+  lightDstTo:
+    source: "Day/night cycle parameters."
+    sourceHash: "sha256:c4573b5a371e69565be20ea414d9177392a0d257b9da4dc823e1e028613a3e1b"
+    translation: ""
+    translationHash: ""
+  lightSrcFrom:
+    source: "Day/night cycle parameters."
+    sourceHash: "sha256:c4573b5a371e69565be20ea414d9177392a0d257b9da4dc823e1e028613a3e1b"
+    translation: ""
+    translationHash: ""
+  lightSrcTo:
+    source: "Day/night cycle parameters."
+    sourceHash: "sha256:c4573b5a371e69565be20ea414d9177392a0d257b9da4dc823e1e028613a3e1b"
+    translation: ""
+    translationHash: ""
+  loadPlanetData:
+    source: "If true, planet data is loaded as 'planets/{name}.json'. This is only tested/functional in vanilla!"
+    sourceHash: "sha256:cdc7fd7d4ae13d21068413d83704a119d79599c959e0ccdbeace05425225ca8d"
+    translation: ""
+    translationHash: ""
+  maxZoom:
+    source: "Maximum camera zoom value."
+    sourceHash: "sha256:07cad362a9c65c086f5a3deea22b6abd242e3baae89d563ee93c79e91d1aaf03"
+    translation: ""
+    translationHash: ""
+  minZoom:
+    source: "Minimum camera zoom value."
+    sourceHash: "sha256:3702ed18fcf0f7a39cc6dfad5bec175214a15b8e63e81c8dd5824a320a8a5b78"
+    translation: ""
+    translationHash: ""
+  orbitOffset:
+    source: "Random orbit angle offset to prevent planets from starting out in a line."
+    sourceHash: "sha256:ca73a3cb8e19d83f55e2e906eae3b281a076cb530164707649ac3498444517d0"
+    translation: ""
+    translationHash: ""
+  orbitRadius:
+    source: "Orbital radius around the sun. Do not change unless you know exactly what you are doing."
+    sourceHash: "sha256:a047172d10400904ef44bf98c75f5050129ae9f137cb97a964d663e901407d4d"
+    translation: ""
+    translationHash: ""
+  orbitSpacing:
+    source: "Default spacing between planet orbits in world units. This is defined per-parent!"
+    sourceHash: "sha256:aaa190537c888047433d33fb9e80e2183b633355db00a29c7a99c7d921fb0f65"
+    translation: ""
+    translationHash: ""
+  orbitTime:
+    source: "Time for the planet to orbit around the sun once, in seconds. One year."
+    sourceHash: "sha256:241f317ee91d547ce2acd4ba7341c2dce12b257065f41bd119e32ba6a0dc7324"
+    translation: ""
+    translationHash: ""
+  parent:
+    source: "Parent body that this planet orbits around. If null, this planet is considered to be in the middle of the solar system."
+    sourceHash: "sha256:8ed7f58fd17b609b996001aef534184505b6384937206d44ae93199a9bf9e563"
+    translation: ""
+    translationHash: ""
+  position:
+    source: "Position in global coordinates. Will be 0,0,0 until the Universe updates it."
+    sourceHash: "sha256:dc0516c62eb3d6a795d7edf37248b701208de66f161567c1b9007953e9692e4e"
+    translation: ""
+    translationHash: ""
+  prebuildBase:
+    source: "If true, blocks in the radius of the core will be removed and \"built up\" in a shockwave upon landing."
+    sourceHash: "sha256:e5734caf9d6340247c61db909fc6f2345a993f04ad93bbc7252658a155c5eafc"
+    translation: ""
+    translationHash: ""
+  radius:
+    source: "Radius of this planet's sphere. Does not take into account satellites."
+    sourceHash: "sha256:fd5caa6e9f0b580e7a0a13818911a31bc2c92772ebb65d8d03e9411d655e18c9"
+    translation: ""
+    translationHash: ""
+  rotateTime:
+    source: "Time for the planet to perform a full revolution, in seconds. One day."
+    sourceHash: "sha256:b5ea198e22e98e6513af7cac0a56fa883d691070bed4abfffd8276febeddc490"
+    translation: ""
+    translationHash: ""
+  sectorApproxRadius:
+    source: "Approx. radius of one sector."
+    sourceHash: "sha256:b47f31e3e226e12741e7b82fe894292a24be23469a5d5588b253ad67c823d6b8"
+    translation: ""
+    translationHash: ""
+  sectorSeed:
+    source: "Seed for sector base generation on this planet. -1 to use a random one based on ID."
+    sourceHash: "sha256:8d8aa710a66bbe49b6362554081996d1d035136bcb45b30d79f071df3914a661"
+    translation: ""
+    translationHash: ""
+  sectors:
+    source: "Array of sectors; directly maps to tiles in the grid."
+    sourceHash: "sha256:bf3806854301a72a69f411ed5377b0a2a2722024b7bf1d196546c4a844d1b758"
+    translation: ""
+    translationHash: ""
+  showRtsAIRule:
+    source: "If true, RTS AI can be customized."
+    sourceHash: "sha256:28be8a272a4e66e9ef19008f4093b6dcda05bce1078a94f8a6e4f0fca870eeff"
+    translation: ""
+    translationHash: ""
+  solarSystem:
+    source: "The root parent of the whole solar system this planet is in."
+    sourceHash: "sha256:43b0823ab9d682b2af39af3ede4d610c642efc8981fb5e8ca53a6205ee65053a"
+    translation: ""
+    translationHash: ""
+  startSector:
+    source: "The default starting sector displayed to the map dialog."
+    sourceHash: "sha256:50f479152d9eb73aca9049be85b7e20cf3b27df427affc095bb5d3f79f084827"
+    translation: ""
+    translationHash: ""
+  statParent:
+    source: "If set, this planet will have the same stats as its parent. Use for shared campaigns."
+    sourceHash: "sha256:1dae35443d0d80df02e625f6357c0659ac3fc0ca94db06000e8b3a6dc81b8d3b"
+    translation: ""
+    translationHash: ""
+  tidalLock:
+    source: "Whether this planet is tidally locked relative to its parent - see https://en.wikipedia.org/wiki/Tidal_locking"
+    sourceHash: "sha256:52a951119e67ab02791df3b9b6662c6dc4ddb21846b66eb973405cc81d9e9543"
+    translation: ""
+    translationHash: ""
+  totalRadius:
+    source: "Total radius of this planet and all its children."
+    sourceHash: "sha256:6f36f18a3ef410aae8147a88d739298c312b5eaeb6690377b66f0eaa041d592e"
+    translation: ""
+    translationHash: ""
+  updateGroup:
+    source: "Planets that are allowed to update at the same time as this one for background calculations."
+    sourceHash: "sha256:4af99e413e404297b1bef56963e035d7e83d0f8247235011c07bf50a4abb343a"
+    translation: ""
+    translationHash: ""
+  updateLighting:
+    source: "If true, a day/night cycle is simulated."
+    sourceHash: "sha256:e4f243208c51d857352593b67cf7b93000b1de7bd47c238075c7353f285e8ad3"
+    translation: ""
+    translationHash: ""
+  visible:
+    source: "Whether this planet is displayed."
+    sourceHash: "sha256:9c0794bf36da8a08bdeab529ca597c74b061fac02532e7208ce6007a90dbb7d8"
+    translation: ""
+    translationHash: ""
+removed: {}

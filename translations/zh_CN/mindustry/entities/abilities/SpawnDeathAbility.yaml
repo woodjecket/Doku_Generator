@@ -1,0 +1,35 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.SpawnDeathAbility"
+doc:
+  source: "Spawns a certain amount of units upon death."
+  sourceHash: "sha256:fa28f749b0eb57a859025543220091fc5b7d37e7da99cd7aff73b1d07ac5de3c"
+  translation: ""
+  translationHash: ""
+fields:
+  amount:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  faceOutwards:
+    source: "If true, units spawned face outwards from the middle."
+    sourceHash: "sha256:35d34aed507c3bc356a85225ffaa6d63eb263cee6e6b0574759a56b88840b81c"
+    translation: ""
+    translationHash: ""
+  randAmount:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  spread:
+    source: "Random spread of units away from the spawned."
+    sourceHash: "sha256:78010e7b04c65a0de1a2dce67fc75e4cb654cd34f5f747162bd09c0e58fe49e8"
+    translation: ""
+    translationHash: ""
+  unit:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

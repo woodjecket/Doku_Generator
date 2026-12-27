@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawLiquidOutputs"
+doc:
+  source: "This must be used in conjunction with another DrawBlock; it only draws outputs."
+  sourceHash: "sha256:53e637927a4d793d5edc34262b0996357e12236db3a50c70753ebd331b410ea6"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

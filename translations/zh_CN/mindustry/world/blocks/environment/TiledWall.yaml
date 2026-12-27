@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.environment.TiledWall"
+doc:
+  source: "Renders walls in packed square tiles, sized to be as large as possible given the provided size constraints. Concept and some code taken from Twcash/Aquarion."
+  sourceHash: "sha256:c3255174051167a7c0dd39dd13f58c2af3c80ab0f117292c87f0ad3529f19f40"
+  translation: ""
+  translationHash: ""
+fields:
+  maxSize:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

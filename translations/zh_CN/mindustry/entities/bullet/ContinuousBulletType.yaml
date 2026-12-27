@@ -1,0 +1,40 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.bullet.ContinuousBulletType"
+doc:
+  source: "Basic continuous (line) bullet type that does not draw itself. Essentially abstract."
+  sourceHash: "sha256:2f42c84610b4d4a4cbb9447c841c8f432feaefe410877305cf0d835e339f82c2"
+  translation: ""
+  translationHash: ""
+fields:
+  continuous:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  damageInterval:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  largeHit:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  length:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shake:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  timescaleDamage:
+    source: "If a building fired this, whether to multiply damage by its timescale."
+    sourceHash: "sha256:6edefa3de05ea49a9333fdde16e36cc9a3f9cfbc463c746c243b6e3e21550925"
+    translation: ""
+    translationHash: ""
+removed: {}

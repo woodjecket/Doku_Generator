@@ -1,0 +1,195 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.effect.ParticleEffect"
+doc:
+  source: "The most essential effect class. Can create particles in various shapes."
+  sourceHash: "sha256:7d39474b01a718d43438014d96b62594f68936ed686f7b4e14aba2b59cc03eaf"
+  translation: ""
+  translationHash: ""
+fields:
+  baseLength:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  cap:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  casingFlip:
+    source: "Gives the effect flipping compatability like casing effects."
+    sourceHash: "sha256:05558f8bcc5c64b0391a7b4b51db8a2df9a1c7203318d79eec9f1ac9f83c428d"
+    translation: ""
+    translationHash: ""
+  colorFrom:
+    source: "Particle color."
+    sourceHash: "sha256:eb69b173a9b9d351e11cfd036d7f95bc4edecd440d65305e8702c02cbc73ad40"
+    translation: ""
+    translationHash: ""
+  colorInterp:
+    source: "Particle color interpolation. Null to use interp."
+    sourceHash: "sha256:9ab5ec00d3978113894f1187f1a4eb62d4a7cf63df40bbcdc8d94aab6d3d4a29"
+    translation: ""
+    translationHash: ""
+  colorTo:
+    source: "Particle color."
+    sourceHash: "sha256:eb69b173a9b9d351e11cfd036d7f95bc4edecd440d65305e8702c02cbc73ad40"
+    translation: ""
+    translationHash: ""
+  cone:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  heightChangeStart:
+    source: "Controls the amount of ticks the effect waits before changing height."
+    sourceHash: "sha256:1aa11d5bf354760e221f84cb917074cadb4aa04ede53738a9c9c3cbf77e33590"
+    translation: ""
+    translationHash: ""
+  heightFrom:
+    source: "Particle width and height properties as a ratio of its radius. Does nothing to line particles."
+    sourceHash: "sha256:488ec590b7c1d33c7f8ccb797ee26a24a335f4cb91e4183afe176a9a99c8082a"
+    translation: ""
+    translationHash: ""
+  heightInterp:
+    source: "Particle height interpolation. Null to use sizeInterp."
+    sourceHash: "sha256:71b0b6caeac7dc2572ef17980d35060862a7fee5b215572c9316cdec16f87664"
+    translation: ""
+    translationHash: ""
+  heightTo:
+    source: "Particle width and height properties as a ratio of its radius. Does nothing to line particles."
+    sourceHash: "sha256:488ec590b7c1d33c7f8ccb797ee26a24a335f4cb91e4183afe176a9a99c8082a"
+    translation: ""
+    translationHash: ""
+  interp:
+    source: "Particle size/length/radius interpolation."
+    sourceHash: "sha256:dec9f8d4c5c63c403d25e7438a76ee2eab00dd307900e81c405e63b68cb4be4c"
+    translation: ""
+    translationHash: ""
+  lenFrom:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lenTo:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  length:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightColor:
+    source: "Color of the light each particle emits."
+    sourceHash: "sha256:293806ff1d923d23ecaa450f5b8eff1b97a4783137cb7e3afb0e24bc250cc81b"
+    translation: ""
+    translationHash: ""
+  lightOpacity:
+    source: "Particle light properties."
+    sourceHash: "sha256:b489e6644efe634919002020004876d343b58ed51f4ef19519b279ab8ea621a3"
+    translation: ""
+    translationHash: ""
+  lightScl:
+    source: "Particle light properties."
+    sourceHash: "sha256:b489e6644efe634919002020004876d343b58ed51f4ef19519b279ab8ea621a3"
+    translation: ""
+    translationHash: ""
+  line:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  offset:
+    source: "Rotation offset."
+    sourceHash: "sha256:2b80ca0f5191e457e8c71fd2ad0b2a5aea26448ece7c1faa801a1ed5c63eb284"
+    translation: ""
+    translationHash: ""
+  offsetX:
+    source: "Offset position of the particle."
+    sourceHash: "sha256:4b377e8c9619c5955801c1e1009247e7fa7605b4e0dffa98dfe46e16bd284f6b"
+    translation: ""
+    translationHash: ""
+  offsetY:
+    source: "Offset position of the particle."
+    sourceHash: "sha256:4b377e8c9619c5955801c1e1009247e7fa7605b4e0dffa98dfe46e16bd284f6b"
+    translation: ""
+    translationHash: ""
+  particles:
+    source: "Number of particles created."
+    sourceHash: "sha256:cf9194257345725c71c45aceb7790731ca037aa3939af375e19c13f69aa68ffb"
+    translation: ""
+    translationHash: ""
+  randLength:
+    source: "If true, the particle's length is set in a random range from 0 to length."
+    sourceHash: "sha256:023dab704ed895d5ea17cd6b39e72546ea5c095f297e7d7cad9ec531cc1dea5c"
+    translation: ""
+    translationHash: ""
+  region:
+    source: "Sprite to draw."
+    sourceHash: "sha256:20efbe0f2be582b1023ddbd959ce1c656ea8a29e5413df9747e32b9d4db7a4f5"
+    translation: ""
+    translationHash: ""
+  sizeChangeStart:
+    source: "Controls the amount of ticks the effect waits before changing size."
+    sourceHash: "sha256:a8937c6c3d53c11f7be6733a5a7e20aac585f95eb960489a5bac6862456b58be"
+    translation: ""
+    translationHash: ""
+  sizeFrom:
+    source: "Controls the initial and final sprite sizes."
+    sourceHash: "sha256:f224e9fdebb11347680621c14c884d7be7ce60c716dc9e75c4a4bb6e992d61bc"
+    translation: ""
+    translationHash: ""
+  sizeInterp:
+    source: "Particle size interpolation. Null to use interp."
+    sourceHash: "sha256:63e31565703d60776cd63eca2eccbaf9f0097966c3d9348aa181049eee410a47"
+    translation: ""
+    translationHash: ""
+  sizeTo:
+    source: "Controls the initial and final sprite sizes."
+    sourceHash: "sha256:f224e9fdebb11347680621c14c884d7be7ce60c716dc9e75c4a4bb6e992d61bc"
+    translation: ""
+    translationHash: ""
+  spin:
+    source: "Spin in degrees per tick."
+    sourceHash: "sha256:ba8e597811765e52ebf3e2b7dcde1b816614f399985b63bac6f0a7ac4040c376"
+    translation: ""
+    translationHash: ""
+  strokeFrom:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  strokeTo:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  useRotation:
+    source: "Whether the rotation adds with the parent"
+    sourceHash: "sha256:428f735ab48a17155c25897d8fc0c64bf11c49d464d6b0eaf64d44319dfd382e"
+    translation: ""
+    translationHash: ""
+  widthChangeStart:
+    source: "Controls the amount of ticks the effect waits before changing width."
+    sourceHash: "sha256:66d295e4d8fe9740bb5ef61056074201a1eeb726374a2151caffc8fdb70f2a62"
+    translation: ""
+    translationHash: ""
+  widthFrom:
+    source: "Particle width and height properties as a ratio of its radius. Does nothing to line particles."
+    sourceHash: "sha256:488ec590b7c1d33c7f8ccb797ee26a24a335f4cb91e4183afe176a9a99c8082a"
+    translation: ""
+    translationHash: ""
+  widthInterp:
+    source: "Particle width interpolation. Null to use sizeInterp."
+    sourceHash: "sha256:422f033299bebd47313df4db10ed88ddae19d7e1bd6751e11f59a497ad84e3ac"
+    translation: ""
+    translationHash: ""
+  widthTo:
+    source: "Particle width and height properties as a ratio of its radius. Does nothing to line particles."
+    sourceHash: "sha256:488ec590b7c1d33c7f8ccb797ee26a24a335f4cb91e4183afe176a9a99c8082a"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.logic.MessageBlock"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  maxNewlines:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  maxTextLength:
+    source: "writeUTF maximum UTF-8 length per char is 3, so 3*400 = 1200 bytes, the max string byte size"
+    sourceHash: "sha256:c927ec889abfee770e39ca4adc8e0fc01bdea640653322ef84573503be205963"
+    translation: ""
+    translationHash: ""
+removed: {}

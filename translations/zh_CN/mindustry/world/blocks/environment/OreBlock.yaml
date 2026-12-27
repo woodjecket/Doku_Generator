@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.environment.OreBlock"
+doc:
+  source: "An overlay ore for a specific item type."
+  sourceHash: "sha256:e53a8a02ba863a86984f9c9e31ee82b65d986a5b4bebaa58076501c168c4b9e4"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.environment.TiledFloor"
+doc:
+  source: "Renders floors in packed square tiles, sized to be as large as possible given the provided size constraints. Concept and some code taken from Twcash/Aquarion."
+  sourceHash: "sha256:ee89e89b94e0a314a59b5a0f76594a849dc6c6fd869e6212016ef92adee7f398"
+  translation: ""
+  translationHash: ""
+fields:
+  maxSize:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

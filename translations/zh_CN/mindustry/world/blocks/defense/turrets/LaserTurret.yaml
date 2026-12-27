@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.defense.turrets.LaserTurret"
+doc:
+  source: "A turret that fires a continuous beam with a delay between shots. Liquid coolant is required. Yes, this class name is awful."
+  sourceHash: "sha256:a178b097d69ad5af014bb16dc3b2c0c357163f3c79f3ff042c8364faf38ba490"
+  translation: ""
+  translationHash: ""
+fields:
+  firingMoveFract:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  shootDuration:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

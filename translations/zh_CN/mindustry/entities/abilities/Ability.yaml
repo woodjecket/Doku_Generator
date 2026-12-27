@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.Ability"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  data:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  display:
+    source: "If false, this ability does not show in unit stats."
+    sourceHash: "sha256:e72f0c23ec5dd509ec69f87f0c7c99f36140f9ca725c4f7c46f260361038a1e3"
+    translation: ""
+    translationHash: ""
+removed: {}

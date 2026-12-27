@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.ctype.Content"
+doc:
+  source: "Base class for a content type that is loaded in ContentLoader."
+  sourceHash: "sha256:19981e16fe05a2dc16486f030f7fe4d19033fc011cd43b566a5f6a4c1bdc5c43"
+  translation: ""
+  translationHash: ""
+fields:
+  removed:
+    source: "If true, this content is invalid (added in a data patch and then removed)."
+    sourceHash: "sha256:63ffa6c3410b454e5c6ccd7bb8910cc0b8da1672859e9f141797db6773954c5b"
+    translation: ""
+    translationHash: ""
+removed: {}

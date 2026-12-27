@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.weapons.PointDefenseBulletWeapon"
+doc:
+  source: "Fires a bullet to intercept enemy bullets. The fired bullet MUST be of type InterceptorBulletType."
+  sourceHash: "sha256:1fc5acd93c24249f1852d6422dd8a09ec532d8afa8ff9dee094fd7d2d823c307"
+  translation: ""
+  translationHash: ""
+fields:
+  damageTargetWeight:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

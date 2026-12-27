@@ -1,0 +1,195 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.environment.Floor"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  allowCorePlacement:
+    source: "If true, cores can be placed on this floor."
+    sourceHash: "sha256:42b7cbb76e53178ef6539ad82342dfd601e3af906c91318735b4783a393ad5c0"
+    translation: ""
+    translationHash: ""
+  autotile:
+    source: "If true, this floor uses autotiling; variants are not supported. See https://github.com/GglLfr/tile-gen"
+    sourceHash: "sha256:01c55b0d936a36a80431474b7ac3fb9f97c18989f12b582f46598efc65095f58"
+    translation: ""
+    translationHash: ""
+  autotileMidVariants:
+    source: "If >1, the middle region of the autotile has random variants."
+    sourceHash: "sha256:bc717f8b669e7f6b04e4ef12750d906ad1f2f323c7a8aecaf9ff548b602616cd"
+    translation: ""
+    translationHash: ""
+  autotileVariants:
+    source: "Variants of the main autotile sprite."
+    sourceHash: "sha256:0a8bdc065fbc0476383c162fa090a96a4c70370213e13d38a7e803e01ecd14b5"
+    translation: ""
+    translationHash: ""
+  blendGroup:
+    source: "Group of blocks that this block does not draw edges on."
+    sourceHash: "sha256:fe75a655cc643c72d4023f2502f161e67adc4ed90c0efb44133d761eccea3ecd"
+    translation: ""
+    translationHash: ""
+  blendId:
+    source: "Actual ID used for blend groups. Internal."
+    sourceHash: "sha256:ddde43be28552767796855308536fe9845e397fb2701f9d018c9f27621b6ead1"
+    translation: ""
+    translationHash: ""
+  canShadow:
+    source: "Whether units can draw shadows over this."
+    sourceHash: "sha256:491d9706ffbec6a7e2b9e03b6f510eef3bc56da75c0be57924b77e101d8dbde4"
+    translation: ""
+    translationHash: ""
+  damageTaken:
+    source: "Damage taken per tick on this tile."
+    sourceHash: "sha256:cb86b9a5260ec5226b324c446c8d2feadfde32c3e7be4e16cadcaec77e4e913b"
+    translation: ""
+    translationHash: ""
+  decoration:
+    source: "Decoration block. Usually a rock. May be air."
+    sourceHash: "sha256:84332640c1807d32e0d6b0ece2a1a7471d27ace3c45acea4e339b65a77232222"
+    translation: ""
+    translationHash: ""
+  dragMultiplier:
+    source: "Multiplies unit drag by this when walked on."
+    sourceHash: "sha256:17678a22c630fae0951875b02e144548256badab0d765581c7c979101c47789e"
+    translation: ""
+    translationHash: ""
+  drawEdgeIn:
+    source: "If true (default), this floor will draw edges of other floors on itself."
+    sourceHash: "sha256:04c565fa2a8bec9f4351bf893673056c39cdbb32e516e6f667af44f72528fc1d"
+    translation: ""
+    translationHash: ""
+  drawEdgeOut:
+    source: "If true (default), this floor will draw its edges onto other floors."
+    sourceHash: "sha256:8febb6a31300dd8e0741aab8c13a25c01b1d9de8c0d1bd8066399d2b0aafd1d0"
+    translation: ""
+    translationHash: ""
+  drownTime:
+    source: "How many ticks it takes to drown on this. 0 to disable."
+    sourceHash: "sha256:d9eaa5f85547f65f98cac80e46b91bd4e408dca46ba0c2ea875e7d4c6d2a5dd0"
+    translation: ""
+    translationHash: ""
+  drownUpdateEffect:
+    source: "Effect displayed when drowning on this floor."
+    sourceHash: "sha256:7460d3379c30a4a2b2befc52b8597da14cb955051cf4ea8fb1fb814862a14c0b"
+    translation: ""
+    translationHash: ""
+  edge:
+    source: "edge fallback, used mainly for ores"
+    sourceHash: "sha256:4e4dc81e8afc349f532fa9d44eb34fdd6e3ba04782efcc67b0dcbc13f2cbc0ea"
+    translation: ""
+    translationHash: ""
+  forceDrawLight:
+    source: "If true, this floor ignores the obstructsLight flag of overlays."
+    sourceHash: "sha256:2c53edd4e4da77bfb178f08a10ebfd6c0d02e2a370d5a5c7377786b85c6d847c"
+    translation: ""
+    translationHash: ""
+  isLiquid:
+    source: "whether this block is liquid."
+    sourceHash: "sha256:74535816226f16c38210a5923f85dc6dd642fe053caba926085270b48c690647"
+    translation: ""
+    translationHash: ""
+  liquidDrop:
+    source: "liquids that drop from this block, used for pumps."
+    sourceHash: "sha256:3b41e6f8236a98942f0a83a27b02f78bb645a196706f68a1bd5da4ccf69a9464"
+    translation: ""
+    translationHash: ""
+  liquidMultiplier:
+    source: "Multiplier for pumped liquids, used for deep water."
+    sourceHash: "sha256:2d2b268fbc2c32a07f63c1a60207828a119088d4b22fe638b66f26972221319a"
+    translation: ""
+    translationHash: ""
+  needsSurface:
+    source: "Whether this overlay needs a surface to be on. False for floating blocks, like spawns."
+    sourceHash: "sha256:3544937da021c89d37b33efdcfd08d2a2bd30ed7edf942226a1208b65340848e"
+    translation: ""
+    translationHash: ""
+  oreDefault:
+    source: "Whether this ore generates in maps by default."
+    sourceHash: "sha256:260fc9f9a865ac6e621199e6d7e94414907e7104eaf043fff8357e66b2555b14"
+    translation: ""
+    translationHash: ""
+  oreScale:
+    source: "Ore generation params."
+    sourceHash: "sha256:88b705acd8e4b569762629b88ec4f9a165bfc01013104b08d3c66b2300eb3fe2"
+    translation: ""
+    translationHash: ""
+  oreThreshold:
+    source: "Ore generation params."
+    sourceHash: "sha256:88b705acd8e4b569762629b88ec4f9a165bfc01013104b08d3c66b2300eb3fe2"
+    translation: ""
+    translationHash: ""
+  overlayAlpha:
+    source: "for liquid floors, this is the opacity of the overlay drawn on top."
+    sourceHash: "sha256:3e00b8fece43deed34e2f27c5783ab50fecf8214bae2ecd70d35cd24401c0369"
+    translation: ""
+    translationHash: ""
+  shallow:
+    source: "shallow water flag used for generation"
+    sourceHash: "sha256:f059ffc037a9ae1c10490ecd38b307e23ec1accd7821ff63ec639446c7e9ca4c"
+    translation: ""
+    translationHash: ""
+  speedMultiplier:
+    source: "Multiplies unit velocity by this when walked on."
+    sourceHash: "sha256:55aa5e07e2b29a51b5c30bfb068a7c23a518a96b85ca03e2ffc8984809197175"
+    translation: ""
+    translationHash: ""
+  statusDuration:
+    source: "Intensity of applied status effect."
+    sourceHash: "sha256:73ed3aa0dc102068f691cfa6649ba9fe55f5dc171b478f16378f9ff8ccbd07aa"
+    translation: ""
+    translationHash: ""
+  supportsBeingOverlaid:
+    source: "if false, this floor can't be used as an overlay (liquid underlay), even if the floor it's placed on supports it"
+    sourceHash: "sha256:67a09de5da1ec6a04db9b4118b76d84d7f6922574d331c481620123eff5e5d70"
+    translation: ""
+    translationHash: ""
+  supportsOverlay:
+    source: "whether this floor supports an overlay floor"
+    sourceHash: "sha256:06153dae91592b94e0d35948790e2c256348aa7f5d5126e5836e286634c91c8f"
+    translation: ""
+    translationHash: ""
+  tilingVariants:
+    source: "If >0, this floor is drawn as parts of a large texture."
+    sourceHash: "sha256:820727adbe8ef7b7d997791bbf77b10fd04a988922be212ca050fccc1d415d32"
+    translation: ""
+    translationHash: ""
+  walkEffect:
+    source: "Effect when walking on this floor."
+    sourceHash: "sha256:eb8f047da38fce399b409699961707f785d897f3247f901e66af06e738c68df8"
+    translation: ""
+    translationHash: ""
+  walkSound:
+    source: "Sound made when walking."
+    sourceHash: "sha256:9ec9000de516aba1660a037041e9295002bca5ad3d840a5ce1644734323d4511"
+    translation: ""
+    translationHash: ""
+  walkSoundPitchMax:
+    source: "Volume of sound made when walking."
+    sourceHash: "sha256:85cecadd40a793447ca4fdba16bffc2c06967086e22aa207e6fefdeec26f424d"
+    translation: ""
+    translationHash: ""
+  walkSoundPitchMin:
+    source: "Volume of sound made when walking."
+    sourceHash: "sha256:85cecadd40a793447ca4fdba16bffc2c06967086e22aa207e6fefdeec26f424d"
+    translation: ""
+    translationHash: ""
+  walkSoundVolume:
+    source: "Volume of sound made when walking."
+    sourceHash: "sha256:85cecadd40a793447ca4fdba16bffc2c06967086e22aa207e6fefdeec26f424d"
+    translation: ""
+    translationHash: ""
+  wall:
+    source: "Wall variant of this block. May be Blocks.air if not found."
+    sourceHash: "sha256:c05802298b77f0b67375c4639f2aa2770c8dc834e2b23f27d36368ccb762b846"
+    translation: ""
+    translationHash: ""
+  wallOre:
+    source: "If true, this ore is allowed on walls."
+    sourceHash: "sha256:1c8db1d86cbf41c7297ff9afd67ccaf69148f5f796fe10d47c5d69b4776e767a"
+    translation: ""
+    translationHash: ""
+removed: {}

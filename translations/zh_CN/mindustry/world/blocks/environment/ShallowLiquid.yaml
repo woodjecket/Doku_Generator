@@ -1,0 +1,25 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.environment.ShallowLiquid"
+doc:
+  source: "Blends water together with a standard floor. No new mechanics."
+  sourceHash: "sha256:693e6aed9f5fb68d80101eff48c81dd3e62260665898442b0ff407c504e842c0"
+  translation: ""
+  translationHash: ""
+fields:
+  floorBase:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  liquidBase:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  liquidOpacity:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

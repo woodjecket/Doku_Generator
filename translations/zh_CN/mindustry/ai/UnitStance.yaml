@@ -1,0 +1,30 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.ai.UnitStance"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  icon:
+    source: "Name of UI icon (from Icon class)."
+    sourceHash: "sha256:b1e44d2da88f7dde4aaf7470702b4fedbf36a771a118ba42b5f71a621598a15f"
+    translation: ""
+    translationHash: ""
+  incompatibleCommands:
+    source: "Commands that are mutually exclusive to this stance. This is used for convenience, for writing only!"
+    sourceHash: "sha256:fa99c9491c1d75f60f99e085813196606138f9815f683544879d00fd312d71c6"
+    translation: ""
+    translationHash: ""
+  incompatibleStances:
+    source: "Stances that are mutually exclusive to this stance. This is used for convenience, for writing only!"
+    sourceHash: "sha256:3de603ce6f511bdaa3fc7e3738848a7a25f077716531801207e57ef157c13ce2"
+    translation: ""
+    translationHash: ""
+  toggle:
+    source: "If true, this stance can be toggled on or off."
+    sourceHash: "sha256:8477a2b7da7f7066d430c07698b448aa6f7ff08b97bf9b5495df543961bc2455"
+    translation: ""
+    translationHash: ""
+removed: {}

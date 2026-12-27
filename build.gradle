@@ -1,0 +1,100 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'woodjecket'
+version = '2.0'
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+def mindustryRoot = file('../Mindustry')
+def mindustryJar = file('../Mindustry/desktop/build/libs/Mindustry.jar')
+
+dependencies {
+    // The legacy MediaWiki publishers and the runtime default-value extractor are
+    // compiled against the jar produced from the sibling Mindustry source checkout.
+    // No Mindustry jar is stored in this repository. The new Types scanner/renderer
+    // do not touch Mindustry classes at compile time.
+    compileOnly files(mindustryJar)
+
+    implementation 'com.github.javaparser:javaparser-core:3.29.0'
+    implementation 'org.yaml:snakeyaml:2.7'
+
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+application {
+    mainClass = 'dokugen.Main'
+}
+
+tasks.named('run', JavaExec) {
+    workingDir = projectDir
+    javaLauncher = javaToolchains.launcherFor {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+def classIdsBefore = null as byte[]
+
+tasks.register('prepareMindustryJar', Exec) {
+    onlyIf { !mindustryJar.exists() }
+    workingDir = mindustryRoot
+
+    def windows = System.getProperty('os.name').toLowerCase().contains('win')
+    def wrapper = new File(mindustryRoot, windows ? 'gradlew.bat' : 'gradlew')
+    if(windows){
+        commandLine 'cmd.exe', '/c', wrapper.absolutePath, 'desktop:dist', '--console=plain'
+    }else{
+        commandLine wrapper.absolutePath, 'desktop:dist', '--console=plain'
+    }
+    ignoreExitValue = true
+
+    doFirst {
+        if(!new File(mindustryRoot, 'core/src/mindustry').isDirectory()){
+            throw new GradleException("Mindustry source not found at ${mindustryRoot.absolutePath}. Prepare the latest Mindustry source in the sibling directory.")
+        }
+        if(!wrapper.isFile()){
+            throw new GradleException("Mindustry Gradle wrapper not found: ${wrapper.absolutePath}")
+        }
+        def java21 = javaToolchains.launcherFor {
+            languageVersion = JavaLanguageVersion.of(21)
+        }.get()
+        environment 'JAVA_HOME', java21.metadata.installationPath.asFile.absolutePath
+        def classIds = new File(mindustryRoot, 'annotations/src/main/resources/classids.properties')
+        classIdsBefore = classIds.isFile() ? classIds.bytes : null
+    }
+
+    doLast {
+        try{
+            def classIds = new File(mindustryRoot, 'annotations/src/main/resources/classids.properties')
+            if(classIdsBefore != null){
+                classIds.bytes = classIdsBefore
+            }
+        }finally{
+            int exit = executionResult.get().exitValue
+            if(exit != 0){
+                throw new GradleException("Mindustry Gradle build failed with exit code ${exit}")
+            }
+            if(!mindustryJar.isFile()){
+                throw new GradleException("Mindustry Gradle build did not produce ${mindustryJar.absolutePath}")
+            }
+        }
+    }
+}
+
+compileJava.dependsOn prepareMindustryJar
+
+test {
+    useJUnitPlatform()
+}

@@ -1,0 +1,105 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.power.PowerGenerator"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  drawer:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explodeEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explodeSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionBreaksProps:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionDamage:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionFireballs:
+    source: "Extra number of fireballs spawned from explosions."
+    sourceHash: "sha256:549c311abc2914d5aa3a27a744deccd30e8d47b053f4e0e7d5f8c80971447247"
+    translation: ""
+    translationHash: ""
+  explosionIgnitionChance:
+    source: "Chance for each tile in the explosion radius to catch on fire."
+    sourceHash: "sha256:71dcec9ef05fd0254280267d4b68d950038b6ce2515fafe4f0ed82a71151d6b1"
+    translation: ""
+    translationHash: ""
+  explosionMinWarmup:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionPuddleAmount:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionPuddleLiquid:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionPuddleRange:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionPuddles:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionRadius:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionScaleIgnitionChance:
+    source: "If true, the ignition chance decreases with distance."
+    sourceHash: "sha256:32276dd36a7543de09d7228b9811a60406951dcb1c0b09d7079da7880d79da21"
+    translation: ""
+    translationHash: ""
+  explosionScorchSize:
+    source: "Size of scorch effect on the ground after explosion. Value from 1-9. < 1 to disable."
+    sourceHash: "sha256:44994629c1071eaebf2ee9965304d5d386583694234b937cf43e0d83a451a9f0"
+    translation: ""
+    translationHash: ""
+  explosionShake:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionShakeDuration:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  explosionSpeed:
+    source: "The speed at which ignition spreads."
+    sourceHash: "sha256:01902892ac5bb31047f71611be531b9944347690a97d9d9124fa9908c9ae9444"
+    translation: ""
+    translationHash: ""
+  powerProduction:
+    source: "The amount of power produced per tick in case of an efficiency of 1.0, which represents 100%."
+    sourceHash: "sha256:aabc64df802591167580e46ddd076616e549b0b0eac5f634ed98509baf84b983"
+    translation: ""
+    translationHash: ""
+removed: {}

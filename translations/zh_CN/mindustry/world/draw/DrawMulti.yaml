@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawMulti"
+doc:
+  source: "combined several DrawBlocks into one"
+  sourceHash: "sha256:5d17469f71773d5446ffab93f2a1f82f7b3b647926dd157d8611cd8761736e20"
+  translation: ""
+  translationHash: ""
+fields:
+  drawers:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

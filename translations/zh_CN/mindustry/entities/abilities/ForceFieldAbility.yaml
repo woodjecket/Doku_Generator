@@ -1,0 +1,55 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.ForceFieldAbility"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  breakSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  cooldown:
+    source: "Cooldown after the shield is broken, in ticks."
+    sourceHash: "sha256:48ce1339fb7b996b73c558038db9e21e3cc87f335067388257d8481cc15d7441"
+    translation: ""
+    translationHash: ""
+  hitSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  hitSoundVolume:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  max:
+    source: "Maximum shield."
+    sourceHash: "sha256:4ac12b272ea63035ce9a8cb4977ad2249b34d054f089925f60bb6aa71626d32f"
+    translation: ""
+    translationHash: ""
+  radius:
+    source: "Shield radius."
+    sourceHash: "sha256:8ab5ba5752cde9aabef5220dcb70f0be88558183b5ec5985bf9c1d010a1651ba"
+    translation: ""
+    translationHash: ""
+  regen:
+    source: "Shield regen speed in damage/tick."
+    sourceHash: "sha256:b3ab3b50e718155301fd02e078436bee9761f5cd6ab5523721171e1543700661"
+    translation: ""
+    translationHash: ""
+  rotation:
+    source: "Rotation of shield."
+    sourceHash: "sha256:3ed0a219e78cf4fd15b08e7e59f6713fcd67c8b7b9817b7344909ebbe8550882"
+    translation: ""
+    translationHash: ""
+  sides:
+    source: "Sides of shield polygon."
+    sourceHash: "sha256:94ecbd578bfe5dff94f77ae55d0f6b62a94be99a3dcd3b96102b58ea42ce1f19"
+    translation: ""
+    translationHash: ""
+removed: {}

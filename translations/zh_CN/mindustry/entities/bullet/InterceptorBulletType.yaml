@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.bullet.InterceptorBulletType"
+doc:
+  source: "This class can only be used with PointDefenseBulletWeapon. Attempting to spawn it in outside of that weapon will lead to standard behavior."
+  sourceHash: "sha256:8d91c3da0ec997d4690510cc24615f519cb4963296d509914c1c3d1e924a5c41"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

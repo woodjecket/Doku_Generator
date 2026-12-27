@@ -1,0 +1,25 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.draw.DrawFrames"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  frames:
+    source: "Number of frames to draw."
+    sourceHash: "sha256:658bbc0556187894b7de08b6c2f51720eee4d7c054d8da5d80b8a7d4ca62a08e"
+    translation: ""
+    translationHash: ""
+  interval:
+    source: "Ticks between frames."
+    sourceHash: "sha256:aa59f0c63104109da1723cd4d971a8af28cce088b8e180d066fa7eb5390f4e93"
+    translation: ""
+    translationHash: ""
+  sine:
+    source: "If true, frames wil alternate back and forth in a sine wave."
+    sourceHash: "sha256:4e112f650067e6132f7374eec8db4baaa7d2a33823d409eed2d1d6dd15df041e"
+    translation: ""
+    translationHash: ""
+removed: {}

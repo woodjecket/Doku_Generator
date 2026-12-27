@@ -1,0 +1,15 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.units.UnitCargoUnloadPoint"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  staleTimeDuration:
+    source: "If a block is full for this amount of time, it will not be flown to anymore."
+    sourceHash: "sha256:22c56f8fb4e3720fe7dd4b123445c828308eb5d63e8dfc15c7ea3dbb766c2e52"
+    translation: ""
+    translationHash: ""
+removed: {}

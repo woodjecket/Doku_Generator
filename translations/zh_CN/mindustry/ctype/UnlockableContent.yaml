@@ -1,0 +1,85 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.ctype.UnlockableContent"
+doc:
+  source: "Base interface for an unlockable content type."
+  sourceHash: "sha256:36daeb2ff13808d088c17a705f33e37299bab57c4b83218ad1900fe5609a1bfc"
+  translation: ""
+  translationHash: ""
+fields:
+  allDatabaseTabs:
+    source: "If true, this content will appear in all database tabs."
+    sourceHash: "sha256:dafcfcb9b4a740f678b49f34c98589caa57f3f2102cf6ce929d49b01828b94a3"
+    translation: ""
+    translationHash: ""
+  alwaysUnlocked:
+    source: "Whether this content is always unlocked in the tech tree."
+    sourceHash: "sha256:b322adf97a8053011f5f30c26180fc1e6acfc899976a7b24ed05140a5dd0b720"
+    translation: ""
+    translationHash: ""
+  credit:
+    source: "Localized description & details. May be null."
+    sourceHash: "sha256:c6e8802846f2f2b354ee486c608980c542b636233bbae43924e65a6aff3cf37e"
+    translation: ""
+    translationHash: ""
+  databaseCategory:
+    source: "Content category. Defines the primary category of content classification in core database. For example, \"block\", \"liquid\", \"unit\". Uses getContentType().name() as a fallback when the value is null or empty."
+    sourceHash: "sha256:e72dd77c6b312993e6c91d74a223d2761e91d3afbbc2d433b8640fdcde421286"
+    translation: ""
+    translationHash: ""
+  databaseTag:
+    source: "Category tags. Secondary category of content classification in core database. For example, \"turret\", \"wall\" under databaseCategory \"block\", \"core-unit\", \"ground-unit\" under databaseCategory \"units\". Uses \"default\" as a fallback when the value is null or empty. When using \"default\", no extra tag label are displayed."
+    sourceHash: "sha256:2e2fcfbe11339913fd7e293fa8bb9c621d4a96d4bdf9278f78c446bb0422a6c4"
+    translation: ""
+    translationHash: ""
+  description:
+    source: "Localized description & details. May be null."
+    sourceHash: "sha256:c6e8802846f2f2b354ee486c608980c542b636233bbae43924e65a6aff3cf37e"
+    translation: ""
+    translationHash: ""
+  details:
+    source: "Localized description & details. May be null."
+    sourceHash: "sha256:c6e8802846f2f2b354ee486c608980c542b636233bbae43924e65a6aff3cf37e"
+    translation: ""
+    translationHash: ""
+  fullOverride:
+    source: "Override for the full icon. Useful for mod content with duplicate icons. Overrides any other full icon."
+    sourceHash: "sha256:e3bc242385b42e1701f344ab2597698ba08672667561588e0c8bb286f5c06eef"
+    translation: ""
+    translationHash: ""
+  generateIcons:
+    source: "If false, all icon generation is disabled for this content; createIcons is not called."
+    sourceHash: "sha256:20394ea598ff2158692eb603ccdd68cdada49023499e9a156747c102ccffa9dd"
+    translation: ""
+    translationHash: ""
+  hideDatabase:
+    source: "Whether this is hidden from the Core Database."
+    sourceHash: "sha256:2f32f88d99321d8ded4797415a0a3a557f0dcfc69272c4130bec3006e2f661d5"
+    translation: ""
+    translationHash: ""
+  hideDetails:
+    source: "Whether details are hidden in custom games if this hasn't been unlocked in campaign mode."
+    sourceHash: "sha256:64296a0962609374624e009c81e9fbaf40fcf28df2337e60eaaa3aefe6bd75bd"
+    translation: ""
+    translationHash: ""
+  inlineDescription:
+    source: "Whether to show the description in the research dialog preview."
+    sourceHash: "sha256:01cacccf3f59f5edadd7916f1f9dd3e1d1dbedbc089fd83905f0f2ce3f858bc9"
+    translation: ""
+    translationHash: ""
+  localizedName:
+    source: "Localized, formal name. Never null. Set to internal name if not found in bundle."
+    sourceHash: "sha256:059a863d1bcf3b460448b72157afedb0bcba8f62b242d2625f3b1a8a5a4c5f6f"
+    translation: ""
+    translationHash: ""
+  selectionSize:
+    source: "How big the content appears in certain selection menus"
+    sourceHash: "sha256:88fa9635a38e61ada8008cba950f07d126a579f097d6bb5eaafe0da00f52e5ac"
+    translation: ""
+    translationHash: ""
+  shownPlanets:
+    source: "Planets that this content is made for. If empty, a planet is decided based on item requirements. Currently, this is only meaningful for blocks."
+    sourceHash: "sha256:82458dfd80701d02e6087127186f60d774e6371e6ec6c8efca3975571702e11b"
+    translation: ""
+    translationHash: ""
+removed: {}

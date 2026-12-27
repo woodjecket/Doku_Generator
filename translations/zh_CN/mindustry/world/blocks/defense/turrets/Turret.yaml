@@ -1,0 +1,300 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.defense.turrets.Turret"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  accurateDelay:
+    source: "If true, this turret will accurately target moving targets with respect to shoot.firstShotDelay."
+    sourceHash: "sha256:73368bcc0d27a2cd7ccd60ed80a570dc9c84adad2c65a0e304e6788b2380c675"
+    translation: ""
+    translationHash: ""
+  alwaysShooting:
+    source: "If true, the turret will always shoot when it has ammo, regardless of targets in range or any control."
+    sourceHash: "sha256:e6a4a328f8191763cc37b639dd8ed2b7572aa606bec71f3af7cf527c9d5dc227"
+    translation: ""
+    translationHash: ""
+  ammoEjectBack:
+    source: "Backwards Y offset of ammo eject effect."
+    sourceHash: "sha256:0a3c001bf8ecdf40d6c6178ddfe9821cb28871ebd155fdf7526fcb491c7d7253"
+    translation: ""
+    translationHash: ""
+  ammoPerShot:
+    source: "Ammo units used per shot."
+    sourceHash: "sha256:724e927aaa33d7fe2b165d39b550d2f319d8dbd892d82140ea5f3f32830496d5"
+    translation: ""
+    translationHash: ""
+  ammoUseEffect:
+    source: "Effect created when ammo is used. Not optional."
+    sourceHash: "sha256:3422e8fe30cf990de5193a2306cfd4101592bb7efa7609f3e585b4e997b00580"
+    translation: ""
+    translationHash: ""
+  chargeSound:
+    source: "Sound emitted when shoot.firstShotDelay is >0 and shooting begins."
+    sourceHash: "sha256:49e818a854ebf4cf77ca8fe071db8524b1fcec038c3ba95132a9ccb40bda1e58"
+    translation: ""
+    translationHash: ""
+  consumeAmmoOnce:
+    source: "If true, ammo is only consumed once per shot regardless of bullet count."
+    sourceHash: "sha256:613d8fd600261766fc9d012f8a4a3ae5d3b517a66f0bca2fcae15f9d2681d0df"
+    translation: ""
+    translationHash: ""
+  cooldownTime:
+    source: "ticks to cool down the heat region"
+    sourceHash: "sha256:7065625e204a05cc5643394662e7070e72148e846ba925fb58cef2eee0e64789"
+    translation: ""
+    translationHash: ""
+  displayAmmoMultiplier:
+    source: "If true, this block will display ammo multipliers in its stats (irrelevant for certain types of turrets)."
+    sourceHash: "sha256:1647a9d7c8bac3b261f58f15e45ffa62fd53555d72b4e385844789394e4aab50"
+    translation: ""
+    translationHash: ""
+  drawMinRange:
+    source: "If true, a range ring is also drawn for minRange."
+    sourceHash: "sha256:52e999fd5c1031ca6658b70927c757ea966cc7807c6bfc7ba74621dc2f8d5412"
+    translation: ""
+    translationHash: ""
+  drawer:
+    source: "Defines drawing behavior for this turret."
+    sourceHash: "sha256:b9c9546158c40a247b2d2ebf9a6499627df0e4bcb0f7cdbaf60b755f7a451080"
+    translation: ""
+    translationHash: ""
+  elevation:
+    source: "Visual elevation of turret shadow, -1 to use defaults."
+    sourceHash: "sha256:6fadb16e8b076940c115e5b40569f1c7e7db36fec1f26f4f6589469d6dbdf55c"
+    translation: ""
+    translationHash: ""
+  extraLife:
+    source: "extra lifetime that is added as a fraction"
+    sourceHash: "sha256:e1e9cdf189e4fd81b00bef6c63aa58f384420cf08caa9acfd9c57aeb32fe3233"
+    translation: ""
+    translationHash: ""
+  extraVelocity:
+    source: "extra velocity that is added as a fraction"
+    sourceHash: "sha256:5adc10a5a41feced23ff80801cd0b77a991a835f6a8f1b12781a654459efc006"
+    translation: ""
+    translationHash: ""
+  heatColor:
+    source: "Color of heat region drawn on top (if found)"
+    sourceHash: "sha256:55d4751fff50ea8bce7f14c33f84fb8d485665e51ceff6cf5febea08a710fd28"
+    translation: ""
+    translationHash: ""
+  heatRequirement:
+    source: "Minimum input heat required to fire."
+    sourceHash: "sha256:606e6117202aa5772bdf8cff224311cc825f6461ae00eecd154c371e524b614a"
+    translation: ""
+    translationHash: ""
+  inaccuracy:
+    source: "Bullet angle randomness in degrees."
+    sourceHash: "sha256:266b17722a55d7f29e431ede9a40859565a164bc1d507860d1d329125ecf4af9"
+    translation: ""
+    translationHash: ""
+  lifeRnd:
+    source: "fraction of lifetime that is random"
+    sourceHash: "sha256:a95e8efc26ecab5aba154f424b9412b0c2f5529293ca821b917cdd65e5b92c57"
+    translation: ""
+    translationHash: ""
+  linearWarmup:
+    source: "If true, turret warmup is linear instead of a curve."
+    sourceHash: "sha256:87000548626ccc278e9a69c025f82a875d9440e01c5cb5a9fcf76b36ccd9eba6"
+    translation: ""
+    translationHash: ""
+  loopSound:
+    source: "The sound that this block makes while active. One sound loop. Do not overuse."
+    sourceHash: "sha256:befc83de64536277fe9540647bea67edba61bbf143848da3a3407156f653381f"
+    translation: ""
+    translationHash: ""
+  loopSoundVolume:
+    source: "Active sound base volume."
+    sourceHash: "sha256:49329fd83149660f4601b0024eac5bc9b1fb14beea96f2b5d03eac716c6e9b99"
+    translation: ""
+    translationHash: ""
+  maxAmmo:
+    source: "Maximum ammo units stored."
+    sourceHash: "sha256:92dc61808ed4f55cb04a9ca002b38770ce08376e9ee4e7ed70e0c7a3c52b9fe8"
+    translation: ""
+    translationHash: ""
+  maxHeatEfficiency:
+    source: "Maximum efficiency possible, if this turret uses heat."
+    sourceHash: "sha256:2acc9c07ce07de2b073f09dc37c414bcae64d878049f9fc8cd42ccb07f206fbd"
+    translation: ""
+    translationHash: ""
+  minRange:
+    source: "Minimum bullet range. Used for artillery only."
+    sourceHash: "sha256:452804dd0b09c14b954e257a5eeeaba50ac9795cb18e1be03194d09ade101885"
+    translation: ""
+    translationHash: ""
+  minWarmup:
+    source: "Minimum warmup needed to fire."
+    sourceHash: "sha256:eb85796860dbb7477a5c1be622bd5937c3bf30f94b040b5a0e3bf7fc2b69e51a"
+    translation: ""
+    translationHash: ""
+  moveWhileCharging:
+    source: "If false, this turret can't move while charging."
+    sourceHash: "sha256:06bd26bb0358cb2d9d2a7b50b28179311ab9cda063f3715a865deaae0029d463"
+    translation: ""
+    translationHash: ""
+  newTargetInterval:
+    source: "Target interval for when this turret already has a valid target. -1 = targetInterval"
+    sourceHash: "sha256:5194276e7c8e2dbea0d3042067b3ecf816ae1c3c1c9b8ecf2efdd53513e81258"
+    translation: ""
+    translationHash: ""
+  playerControllable:
+    source: "If true, this turret can be controlled by players."
+    sourceHash: "sha256:f2f0dbcb4b740f4286e0d0dcd490b27ec7de563918e14f7e2582ec6935d97221"
+    translation: ""
+    translationHash: ""
+  predictTarget:
+    source: "Whether this turret predicts unit movement."
+    sourceHash: "sha256:bc188e6841f4b3ab1b5aa295180e575aa2f71fe985e54713c0c8c03f31f95e3c"
+    translation: ""
+    translationHash: ""
+  recoil:
+    source: "Visual amount by which the turret recoils back per shot."
+    sourceHash: "sha256:c0d9fa5ad248a6eae65cdb0a869c090f2b5a03ea90883e49a569e063fcf626ea"
+    translation: ""
+    translationHash: ""
+  recoilPow:
+    source: "power curve applied to visual recoil"
+    sourceHash: "sha256:dfcdabdca925a2f96214922746a434c08cade47ab7b4221515e853a231d9d45e"
+    translation: ""
+    translationHash: ""
+  recoilTime:
+    source: "ticks taken for turret to return to starting position in ticks. uses reload time by default"
+    sourceHash: "sha256:cbfab511a4617ae74d12ec7222713ecf0b96206f5a0a768d2cebb7b123943341"
+    translation: ""
+    translationHash: ""
+  recoils:
+    source: "Number of additional counters for recoil."
+    sourceHash: "sha256:b6c426fc5e8d955c9c971b55f6bc098ac42a2f3e1333bc30ae89c38f19284cef"
+    translation: ""
+    translationHash: ""
+  reloadWhileCharging:
+    source: "If false, this turret can't reload while charging"
+    sourceHash: "sha256:bdb7aaa6be4520047671bfed3c15290e4c77650a1ef2d9f787e044304b7d160f"
+    translation: ""
+    translationHash: ""
+  scaleLifetimeOffset:
+    source: "Fraction of lifetime that is added to bullets with lifeScale."
+    sourceHash: "sha256:7fd5c5f6af639a7e473c76a2a3afee16c87e6d205424052e6c2f3150f101f646"
+    translation: ""
+    translationHash: ""
+  shake:
+    source: "How much the screen shakes per shot."
+    sourceHash: "sha256:131f2624d9796a986cb73ee75eec7ba8e34f17b73bc963531a486f6471f08143"
+    translation: ""
+    translationHash: ""
+  shoot:
+    source: "pattern used for bullets"
+    sourceHash: "sha256:3ef5cf6b8a200fead34470511f4eef1b7ab2d11ff1d9af3f8d2930875ddd2e06"
+    translation: ""
+    translationHash: ""
+  shootCone:
+    source: "Maximum angle difference in degrees at which turret will still try to shoot."
+    sourceHash: "sha256:ef31e651f4288458fc5a11185a845e8a8ad6ec9f17c5423a6caa5437a220b444"
+    translation: ""
+    translationHash: ""
+  shootEffect:
+    source: "Optional override for all shoot effects."
+    sourceHash: "sha256:cb5351da5cf335c5759862e9ad080c8e33fb03869698c42698326e444c833b39"
+    translation: ""
+    translationHash: ""
+  shootSound:
+    source: "Sound emitted when a single bullet is shot."
+    sourceHash: "sha256:d73f7b213dc833bee9e75676866913e8f4f5ca29925c85f24ea5f5ed3d0fa409"
+    translation: ""
+    translationHash: ""
+  shootSoundVolume:
+    source: "Volume of shooting sound."
+    sourceHash: "sha256:6ffee7dbf2cce625f3d069d8ca3836f2b94a40d559455dc52998fc61c7600cbf"
+    translation: ""
+    translationHash: ""
+  shootWarmupSpeed:
+    source: "Lerp speed of turret warmup."
+    sourceHash: "sha256:94a239dde1eb1cfd831af396d92ef3c161c2f811d50d60dcf907764584993b7c"
+    translation: ""
+    translationHash: ""
+  shootX:
+    source: "Turret shoot point."
+    sourceHash: "sha256:bd1f119712c69f353deea11059a98806d44cce8e5193cee514c9ed484f724af8"
+    translation: ""
+    translationHash: ""
+  shootY:
+    source: "Turret shoot point."
+    sourceHash: "sha256:bd1f119712c69f353deea11059a98806d44cce8e5193cee514c9ed484f724af8"
+    translation: ""
+    translationHash: ""
+  smokeEffect:
+    source: "Optional override for all smoke effects."
+    sourceHash: "sha256:1f69e8290ef6e7c86f315c9a2249bdf3ca45d6d05af81f9ad386a5d92172581e"
+    translation: ""
+    translationHash: ""
+  soundPitchMax:
+    source: "Range for pitch of shoot sound."
+    sourceHash: "sha256:89a38fde4fbbc6f93f5fe3ca025b64e04f52d2c863c14ee250e7773052995648"
+    translation: ""
+    translationHash: ""
+  soundPitchMin:
+    source: "Range for pitch of shoot sound."
+    sourceHash: "sha256:89a38fde4fbbc6f93f5fe3ca025b64e04f52d2c863c14ee250e7773052995648"
+    translation: ""
+    translationHash: ""
+  targetAir:
+    source: "If true, this block targets air units."
+    sourceHash: "sha256:1a7fd410942c7593252189f262ebd5d0850974981fecf75b066966a7b82f1225"
+    translation: ""
+    translationHash: ""
+  targetBlocks:
+    source: "If true, this block targets blocks."
+    sourceHash: "sha256:2f723412fafc57a1e77fd4d4b82059e31d882205502f34aec632a41e6abbcd0c"
+    translation: ""
+    translationHash: ""
+  targetGround:
+    source: "If true, this block targets ground units and structures."
+    sourceHash: "sha256:f57dd061fba5ec12b8eb0f7a27bee11fc84e1ef299844bacb2ff500cb87e4e02"
+    translation: ""
+    translationHash: ""
+  targetHealing:
+    source: "If true, this block targets friend blocks, to heal them."
+    sourceHash: "sha256:86cb535cba29d2898363d866953f11eee6614ecea032b6dea682db659f26761f"
+    translation: ""
+    translationHash: ""
+  targetInterval:
+    source: "Ticks between attempt at finding a target."
+    sourceHash: "sha256:81e634a68925d536d1359fd7a0c87c2528bdf85b915b122e9c278167966551a1"
+    translation: ""
+    translationHash: ""
+  targetUnderBlocks:
+    source: "If false, 'under' blocks like conveyors are not targeted."
+    sourceHash: "sha256:86cebbd8515912d3cbcea7c4a27446e60753f9a27b394c8abd4f0856bab0b756"
+    translation: ""
+    translationHash: ""
+  trackingRange:
+    source: "Range at which it finds and locks on to the target, but does not shoot."
+    sourceHash: "sha256:ea6ba6b9749ed921e80dc27e357f1a225886d815fe2ec0d964834f1783848cca"
+    translation: ""
+    translationHash: ""
+  unitSort:
+    source: "Function for choosing which unit to target."
+    sourceHash: "sha256:fcb69f509f5269894b6981bf24f0522e6a2a899e3b07d491b1f9ed70724a273b"
+    translation: ""
+    translationHash: ""
+  velocityRnd:
+    source: "Fraction of bullet velocity that is random."
+    sourceHash: "sha256:2b73432ffe77efe7441b37f64ef3e1f1520155d7de9103a9cf281a087dbadc60"
+    translation: ""
+    translationHash: ""
+  warmupMaintainTime:
+    source: "How long warmup is maintained even if this turret isn't shooting."
+    sourceHash: "sha256:7123cc01ce5b78f17d8b06c516ce8f83bc8d9516540fd203a5210f221812daf1"
+    translation: ""
+    translationHash: ""
+  xRand:
+    source: "Random spread on the X axis."
+    sourceHash: "sha256:6e909d6830fda9b4029172885c11840ba1409513b9c8c34ed1ab211750f351f5"
+    translation: ""
+    translationHash: ""
+removed: {}

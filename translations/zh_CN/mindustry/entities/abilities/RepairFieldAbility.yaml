@@ -1,0 +1,95 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.abilities.RepairFieldAbility"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  activeEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  amount:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  healEffect:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  healPercent:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  maxTargets:
+    source: "Maximum number of units healed."
+    sourceHash: "sha256:c3009a1161c1785fa3a6b8a259a4a606e4122beac3d9c837ec44aa8579f243db"
+    translation: ""
+    translationHash: ""
+  parentizeEffects:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  randDesync:
+    source: "Random initial reload multiplier to check for damaged units. Useful for desyncing healer timers once."
+    sourceHash: "sha256:1a4a4d8525588f2719dc4d0c13513ec6d9a0da320d4eea1f644c14c5ec7ff2e3"
+    translation: ""
+    translationHash: ""
+  range:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  reload:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  sameTypeHealMult:
+    source: "Multiplies healing to units of the same type by this amount."
+    sourceHash: "sha256:c6752f6c581221f0140bf16092d86a17052844d7b8f0bcdc02a8f8d558279abd"
+    translation: ""
+    translationHash: ""
+  smartDowntime:
+    source: "If all damaged units havent been hurt for at least this amount of time, force healing them, regardless of thresholds."
+    sourceHash: "sha256:34777cfe57211bdfb8555fb0dbac2f41648c5c74da4d5ac0a5d3212f579268de"
+    translation: ""
+    translationHash: ""
+  smartHeal:
+    source: "If true, this ability will consider missing hp, number of targets, cooldowns...etc."
+    sourceHash: "sha256:10663480e188b652a84c36207d78f1bce2567a6b72bb82c241b7ce486016ee6b"
+    translation: ""
+    translationHash: ""
+  smartHealPercent:
+    source: "If a damaged unit health % is lower than this heal it as soon as possible. Values close to 1f will likely waste healing potential."
+    sourceHash: "sha256:b7895cf81b7beae38198c44fd66b5edae31d8e9987059592d571943310922b13"
+    translation: ""
+    translationHash: ""
+  smartHealStrength:
+    source: "A multiplier on potential healing efficiency. High values -> efficient aoe healing. Low values -> efficient single target healing."
+    sourceHash: "sha256:09190b36ad5699bdaa848c7ef698fa817416d890d830fde4f119a36e6934aa22"
+    translation: ""
+    translationHash: ""
+  smartInterval:
+    source: "How often to check for healing when at least 1 damaged unit is found."
+    sourceHash: "sha256:d4a1cd89df153ab84774b92cb6ec822bff424dd68aa4a2ebf6366482dda81caf"
+    translation: ""
+    translationHash: ""
+  sound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  soundVolume:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

@@ -1,0 +1,50 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.defense.turrets.BaseTurret"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  activationTime:
+    source: "How much time to start shooting after placement."
+    sourceHash: "sha256:27ab028318ffb42809a798899e609d66deead54c80a464b3b7441abed7cdb848"
+    translation: ""
+    translationHash: ""
+  coolEffect:
+    source: "Effect displayed when coolant is used."
+    sourceHash: "sha256:265b6e3ccddb4ef54890c24d27a7c6c0cbfe0277ace9518301d0f04ce0f906dd"
+    translation: ""
+    translationHash: ""
+  coolantMultiplier:
+    source: "How much reload is lowered by for each unit of liquid of heat capacity."
+    sourceHash: "sha256:ab0128a3dc9b3dc1a4cef36c652e1b879e585a7a33f74cb7ddcd60fe983e348f"
+    translation: ""
+    translationHash: ""
+  disableOverlapCheck:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  fogRadiusMultiplier:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  placeOverlapMargin:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  range:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

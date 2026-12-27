@@ -1,0 +1,25 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.HeatCrafter"
+doc:
+  source: "A crafter that requires contact from heater blocks to craft."
+  sourceHash: "sha256:c799686b1e1659d3213c2780582d5f381679e1d045d03280f2936979d8f67003"
+  translation: ""
+  translationHash: ""
+fields:
+  heatRequirement:
+    source: "Base heat requirement for 100% efficiency."
+    sourceHash: "sha256:b812142aa443234c85404a3ec1c04fae2b1cba8d1e2345fc8a09d432bfe15604"
+    translation: ""
+    translationHash: ""
+  maxEfficiency:
+    source: "Maximum possible efficiency after overheat."
+    sourceHash: "sha256:2383e76b5bae9fd471f1231bb73732e31951f2b5a23622bbece0f298e4b62a3c"
+    translation: ""
+    translationHash: ""
+  overheatScale:
+    source: "After heat meets this requirement, excess heat will be scaled by this number."
+    sourceHash: "sha256:226d678da04558dcb515b51409ff4eeeb0645d0d10273ee10cc140a8947eb225"
+    translation: ""
+    translationHash: ""
+removed: {}

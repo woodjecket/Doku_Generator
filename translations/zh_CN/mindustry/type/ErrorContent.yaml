@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.ErrorContent"
+doc:
+  source: "Represents a blank type of content that has an error. Replaces anything that failed to parse."
+  sourceHash: "sha256:df1e46b0e10c1f78a20cd9c7ea931f947d20a5c11f12778cd8d489cd7d850013"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

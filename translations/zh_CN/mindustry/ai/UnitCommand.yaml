@@ -1,0 +1,45 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.ai.UnitCommand"
+doc:
+  source: "Defines a pattern of behavior that an RTS-controlled unit should follow. Shows up in the command UI."
+  sourceHash: "sha256:1013c8dd127063c5db09578f66b108f9ecf254d76402bc6192a680d90f6b1290"
+  translation: ""
+  translationHash: ""
+fields:
+  drawTarget:
+    source: "Whether to draw the movement/attack target."
+    sourceHash: "sha256:7b9e72dafecf86a3c6b385053aaa811935e33c5b641bcecb112bae81f4db0780"
+    translation: ""
+    translationHash: ""
+  exactArrival:
+    source: "If true, the unit will arrive at this command's exact endpoint."
+    sourceHash: "sha256:9d80d96b88870433d739a2af7ffa2bde8691dfbd299120aac142ceaefb2fbbe4"
+    translation: ""
+    translationHash: ""
+  extraStances:
+    source: "Extra stances that are available when this command is selected. These ignore incompatibleStances."
+    sourceHash: "sha256:1201a485026cc48253064a672273fae473fd02f9f91cd7913dc49c57427f848c"
+    translation: ""
+    translationHash: ""
+  refreshOnSelect:
+    source: "If true, this command refreshes the list of stances when selected TODO: do not use, this will likely be removed later!"
+    sourceHash: "sha256:bce8a01092e3d93d393c3edef0959de2642ace56c779371ce745a085a140d635"
+    translation: ""
+    translationHash: ""
+  resetTarget:
+    source: "Whether to reset targets when switching to or from this command."
+    sourceHash: "sha256:80451a9231156b66e639b82986b0a99c0dfeaca31b71db7cdca2b26a5602c4a3"
+    translation: ""
+    translationHash: ""
+  snapToBuilding:
+    source: "Whether to snap the command destination to ally buildings."
+    sourceHash: "sha256:f3891d1827fecdc6670d2170d50781fa7a8eaa9712f28eca5e9564480aaeb262"
+    translation: ""
+    translationHash: ""
+  switchToMove:
+    source: "If true, this unit will automatically switch away to the move command when given a position."
+    sourceHash: "sha256:982d7a25a06781fde9536084b9d27fc9c8bc32bc11d4fd0a5fc7f5de7552667a"
+    translation: ""
+    translationHash: ""
+removed: {}

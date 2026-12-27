@@ -1,0 +1,60 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.production.WallCrafter"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  attribute:
+    source: "Attribute to check for wall output."
+    sourceHash: "sha256:1dccb93ee8cbe73ce6ad9d34893688267f757cae7f49711c415e8f20f472c8a6"
+    translation: ""
+    translationHash: ""
+  boostItemUseTime:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  drillTime:
+    source: "Time to produce one item at 100% efficiency."
+    sourceHash: "sha256:11ebc4cc8f63d14f617079f026298b66fb9a28a9ac293fb59f63f16d16c94d1c"
+    translation: ""
+    translationHash: ""
+  hasLiquidBooster:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  itemBoostIntensity:
+    source: "How many times faster the drill will progress when boosted by items. Note: Using item and liquid boosters at once is not supported."
+    sourceHash: "sha256:8fa50e6c013d26bdc2a113163bcc283c48ba51f3861456a46ef5eb713005e81b"
+    translation: ""
+    translationHash: ""
+  liquidBoostIntensity:
+    source: "How many times faster the drill will progress when boosted by liquid."
+    sourceHash: "sha256:fd225b64fde74770eae3827ab541155fd79887271115c7266671fa35b38e382e"
+    translation: ""
+    translationHash: ""
+  output:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  rotateSpeed:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  updateEffect:
+    source: "Effect randomly played while drilling."
+    sourceHash: "sha256:c2fca6988b1e5d4ba39e1c46be0bc14038aafaf90a3837f8bcc10a92ca9c5c17"
+    translation: ""
+    translationHash: ""
+  updateEffectChance:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

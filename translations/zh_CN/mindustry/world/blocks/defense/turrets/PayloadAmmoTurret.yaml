@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.defense.turrets.PayloadAmmoTurret"
+doc:
+  source: "Do not use this class!"
+  sourceHash: "sha256:a29ae06c5e2857755b04ece720ffb63d7d2cfdca2a284c71b1b520df3eca2bd0"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

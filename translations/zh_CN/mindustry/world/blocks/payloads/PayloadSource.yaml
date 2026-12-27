@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.payloads.PayloadSource"
+doc:
+  source: "Generic building that produces other buildings."
+  sourceHash: "sha256:79a24efe3a7306fbde2ba42f3e00a1824f3a0d23762897208671ac7197a59c42"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

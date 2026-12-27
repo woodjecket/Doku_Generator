@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.unit.ErekirUnitType"
+doc:
+  source: "Config class for special Erekir unit properties."
+  sourceHash: "sha256:0da7137c760482fe01690829422a1e247840aca1741ef8aa44cfff50f485b158"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}

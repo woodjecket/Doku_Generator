@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.environment.StaticWall"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  autotile:
+    source: "If true, this wall uses autotiling; variants are not supported. See https://github.com/GglLfr/tile-gen"
+    sourceHash: "sha256:41a2561960455b12f92482ca37bbbc08bea2818d1b6b819f1484ec6219d2f6c5"
+    translation: ""
+    translationHash: ""
+  autotileMidVariants:
+    source: "If >1, the middle region of the autotile has random variants."
+    sourceHash: "sha256:bc717f8b669e7f6b04e4ef12750d906ad1f2f323c7a8aecaf9ff548b602616cd"
+    translation: ""
+    translationHash: ""
+removed: {}

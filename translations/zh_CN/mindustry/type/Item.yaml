@@ -1,0 +1,80 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.Item"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  buildable:
+    source: "If true, this material is used by buildings. If false, this material will be incinerated in certain cores."
+    sourceHash: "sha256:66aff77b6345fed61d85a348cff977ea0894f7e46c15337cc3183100fdb7a262"
+    translation: ""
+    translationHash: ""
+  charge:
+    source: "how electrically potent this item is."
+    sourceHash: "sha256:b574df79ce63b1843eebe52f3e0fa3df9b4c2a97c9f1ab7c6e7ce39cfe63560d"
+    translation: ""
+    translationHash: ""
+  color:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  cost:
+    source: "base material cost of this item, used for calculating place times 1 cost = 1 tick added to build time"
+    sourceHash: "sha256:0a0967d2fff6eaabbadc8be053e1d07b9fb1f253a0990715e6ab3fbe8cf3d628"
+    translation: ""
+    translationHash: ""
+  explosiveness:
+    source: "how explosive this item is."
+    sourceHash: "sha256:721bf6f3f38546830931820cac7edb7cae24eb55b469fc941c7d440444814ede"
+    translation: ""
+    translationHash: ""
+  flammability:
+    source: "flammability above 0.3 makes this eligible for item burners."
+    sourceHash: "sha256:2365fbe6c90c49c4ff32b2a5e8a905f4854a05b0c130bbb34b914f7208f76950"
+    translation: ""
+    translationHash: ""
+  frameTime:
+    source: "Ticks in-between animation frames."
+    sourceHash: "sha256:5cbcc31649ba4415603b337d84e0c77c4d33b0f52b6c28416b56f93b01de18c2"
+    translation: ""
+    translationHash: ""
+  frames:
+    source: "If >0, this item is animated."
+    sourceHash: "sha256:0f2c939ea9c1e66fffa2c7e3cd6f204e2ae05e4ed3e316b38a0afd3ad921e5f6"
+    translation: ""
+    translationHash: ""
+  hardness:
+    source: "drill hardness of the item"
+    sourceHash: "sha256:f46c63e7492b69051be1c248e0d4207ecc57651fee4cd853868ab674a9a37175"
+    translation: ""
+    translationHash: ""
+  healthScaling:
+    source: "When this item is present in the build cost, a block's **default** health is multiplied by 1 + scaling, where 'scaling' is summed together for all item requirement types."
+    sourceHash: "sha256:c03a189d2dbed6bf73f7d3e2c13a9e5c9f46f1ed32f14a664efae230360d4970"
+    translation: ""
+    translationHash: ""
+  hidden:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lowPriority:
+    source: "if true, this item is of the lowest priority to drills."
+    sourceHash: "sha256:17c9f0afe45afbb187dd2bcc757aef7b2125286146a6d3665d3eb55e030fb43a"
+    translation: ""
+    translationHash: ""
+  radioactivity:
+    source: "how radioactive this item is."
+    sourceHash: "sha256:7ab26c5a8642fd1b403f21673572ca75375c0efcaf9022467a3e51a86ead986e"
+    translation: ""
+    translationHash: ""
+  transitionFrames:
+    source: "Number of generated transition frames between each frame"
+    sourceHash: "sha256:0e765aaba5ba9c0660a72463c46e2b8683a0d74c9d15b6619e52d6dfbbf1d301"
+    translation: ""
+    translationHash: ""
+removed: {}

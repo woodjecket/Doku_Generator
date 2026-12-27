@@ -1,0 +1,20 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.entities.bullet.MultiBulletType"
+doc:
+  source: "A fake bullet type that spawns multiple sub-bullets when \"fired\"."
+  sourceHash: "sha256:f5756b997952a7951b4f23b802127925b5dd88cd29ab3989fa463ba20391386a"
+  translation: ""
+  translationHash: ""
+fields:
+  bullets:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  repeat:
+    source: "Amount of times the bullet array is repeated."
+    sourceHash: "sha256:5a80f4af54659f021eedf5e57688f2466cdf4dbac832d375cc3c88ae40884f31"
+    translation: ""
+    translationHash: ""
+removed: {}

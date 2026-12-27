@@ -1,0 +1,60 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.world.blocks.defense.Wall"
+doc:
+  source: ""
+  sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  translation: ""
+  translationHash: ""
+fields:
+  autotile:
+    source: "If true, this block uses autotiling; variants are not supported. See https://github.com/GglLfr/tile-gen"
+    sourceHash: "sha256:f3ac4f910a1274d9272d870f314367fd291049965c476c4f6dd9ab4becd7e3ab"
+    translation: ""
+    translationHash: ""
+  chanceDeflect:
+    source: "Bullet deflection chance. -1 to disable"
+    sourceHash: "sha256:4d878dbe1ec0d291b212d3b6f8262ca50fb0e8fd06eee5da7a6a0b6a55038d55"
+    translation: ""
+    translationHash: ""
+  deflectSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flashColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  flashHit:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightningChance:
+    source: "Lighting chance. -1 to disable"
+    sourceHash: "sha256:fac84af8bd5ab38dc611cdd0ddf0083ca97ebc2e4e99122f0ad989e3452f3da6"
+    translation: ""
+    translationHash: ""
+  lightningColor:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightningDamage:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightningLength:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+  lightningSound:
+    source: ""
+    sourceHash: "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    translation: ""
+    translationHash: ""
+removed: {}

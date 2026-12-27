@@ -1,0 +1,10 @@
+# Only edit translation values. source, sourceHash and translationHash are managed by Doku_Generator.
+schema: 1
+type: "mindustry.type.unit.MissileUnitType"
+doc:
+  source: "Field template for unit types. No new functionality."
+  sourceHash: "sha256:d36efef245cd5655859ea1757b11c88eb2403e0cbd83e18fed0b7d9dcb2ada58"
+  translation: ""
+  translationHash: ""
+fields: {}
+removed: {}
