@@ -55,6 +55,7 @@ class YamlSupportTest{
     void uiFileContainsEveryLabelAndPreservesTranslations() throws Exception{
         String content = YamlSupport.writeUi(Map.of("title", "类型"));
         assertTrue(content.contains("untranslated:"));
+        assertTrue(content.contains("contributeTranslations:"));
         assertTrue(content.contains("source: \"Types\""));
 
         Path file = temp.resolve("_ui.yaml");
