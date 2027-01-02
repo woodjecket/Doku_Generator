@@ -10,6 +10,7 @@ import dokugen.translation.TranslationStore;
 import dokugen.translation.TypeTranslation;
 import dokugen.util.FileUtil;
 import dokugen.util.GitUtil;
+import dokugen.util.OutputPaths;
 
 import java.io.IOException;
 import java.nio.file.Path;
@@ -68,6 +69,20 @@ public final class Main{
         if(!TranslationStore.isValidLanguage(language)){
             throw new UsageException("Invalid language code: " + language);
         }
+
+        if(options.has("out-dir") && options.value("out-dir").isBlank()){
+            throw new UsageException("--out-dir must not be empty");
+        }
+        Path explicitOut = options.has("out") ? resolve(options.value("out")) : null;
+        Path outDir = options.has("out-dir") ? resolve(options.value("out-dir")) : null;
+        String outName = options.value("out-name");
+        Path output;
+        try{
+            output = OutputPaths.resolve(explicitOut, outDir, outName, language);
+        }catch(IllegalArgumentException e){
+            throw new UsageException(e.getMessage());
+        }
+
         Path source = resolve(options.value("src", DEFAULT_SOURCE));
         SourceLayout layout = SourceLayout.locate(source);
         Path explicitJar = options.has("jar") ? resolve(options.value("jar")) : null;
@@ -110,9 +125,6 @@ public final class Main{
         GitUtil.Info git = GitUtil.info(layout.repoRoot());
         String markdown = TypesMarkdownRenderer.render(types, language, git, ui, translations, defaults);
 
-        Path output = options.has("out")
-            ? resolve(options.value("out"))
-            : Path.of("output", "TypesPublisher." + language + ".md").toAbsolutePath().normalize();
         boolean changed = FileUtil.writeIfChanged(output, markdown);
 
         int totalFields = types.stream().mapToInt(t -> t.fields().size()).sum();
@@ -189,13 +201,19 @@ public final class Main{
 
               --lang <code>      output language (default: en; en uses the source Javadoc)
               --src <dir>        Mindustry checkout or core/src directory (default: ../Mindustry)
-              --out <file>       output file (default: output/TypesPublisher.<lang>.md)
+              --out <file>       full output path (default: output/TypesPublisher.<lang>.md)
+              --out-dir <dir>    output directory (default: output)
+              --out-name <name>  output file name, including extension (default: TypesPublisher.<lang>.md)
               --jar <file>       use this Mindustry jar and skip the automatic build
               --rebuild          force the automatic Mindustry jar build
               --help             show this help
 
+            Use either --out or --out-dir/--out-name, not both.
             The command synchronizes all existing translations first, then renders one
             Markdown file for the requested language.
+
+            Example:
+              generate --lang zh_CN --out-dir ../docs/types --out-name TypesPublisher.zh_CN.md
             """);
     }
 
@@ -257,7 +275,7 @@ public final class Main{
                 }
 
                 switch(name){
-                    case "lang", "src", "out", "jar" -> {
+                    case "lang", "src", "out", "out-dir", "out-name", "jar" -> {
                         if(value == null){
                             if(i + 1 >= args.length) throw new UsageException("Missing value for --" + name);
                             value = args[++i];

@@ -31,6 +31,9 @@ Doku_Generator 读取本地 Mindustry 源代码，为指定语言生成一份 Ma
 ./gradlew run --args="generate --lang zh_CN --src ../Mindustry --out output/TypesPublisher.zh_CN.md"
 ./gradlew run --args="generate --lang zh_CN --jar ../Mindustry/desktop/build/libs/Mindustry.jar"
 
+# 将某语言页面输出到指定目录和文件名
+./gradlew run --args="generate --lang zh_CN --out-dir ../docs/types --out-name TypesPublisher.zh_CN.md"
+
 # 强制重新构建 Mindustry jar
 ./gradlew run --args="generate --lang zh_CN --rebuild"
 
@@ -46,14 +49,16 @@ Doku_Generator 读取本地 Mindustry 源代码，为指定语言生成一份 Ma
 | --- | --- | --- |
 | `--lang <code>` | `en` | 页面语言；`en` 直接使用英文源代码 Javadoc |
 | `--src <dir>` | `../Mindustry` | Mindustry 仓库根目录或它的 `core/src` 目录 |
-| `--out <file>` | `output/TypesPublisher.<lang>.md` | Markdown 输出文件 |
+| `--out <file>` | `output/TypesPublisher.<lang>.md` | 完整输出路径；不能和 `--out-dir`/`--out-name` 同时使用 |
+| `--out-dir <dir>` | `output` | 输出目录；不存在时会自动创建 |
+| `--out-name <name>` | `TypesPublisher.<lang>.md` | 输出文件名（包含扩展名）；不能包含目录分隔符 |
 | `--jar <file>` | 自动 | 使用已构建好的 Mindustry fat jar，跳过 jar 构建 |
 | `--rebuild` | 关闭 | 强制重新构建 Mindustry jar |
 | `--help` | | 显示帮助 |
 
 ## 输出文件
 
-每次运行写入一个文件：`output/TypesPublisher.<lang>.md`。`output/` 目录已被 git 忽略。
+默认每次运行写入一个文件：`output/TypesPublisher.<lang>.md`。可以使用 `--out-dir` 和 `--out-name` 指定输出目录和文件名，目录不存在时会自动创建。默认的 `output/` 目录已被 git 忽略。
 
 - 文件头记录 Mindustry 的 commit、clean/dirty 状态和输出语言。
 - 先是目录，然后按类型名排序，每个类型一节。

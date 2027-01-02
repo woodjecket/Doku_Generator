@@ -33,6 +33,9 @@ Run from the project root. On Windows use `gradlew.bat` instead of `./gradlew`.
 ./gradlew run --args="generate --lang zh_CN --src ../Mindustry --out output/TypesPublisher.zh_CN.md"
 ./gradlew run --args="generate --lang zh_CN --jar ../Mindustry/desktop/build/libs/Mindustry.jar"
 
+# Write a language page to a chosen directory and file name
+./gradlew run --args="generate --lang zh_CN --out-dir ../docs/types --out-name TypesPublisher.zh_CN.md"
+
 # Force the Mindustry jar build
 ./gradlew run --args="generate --lang zh_CN --rebuild"
 
@@ -51,15 +54,18 @@ edits in the Mindustry source tree; generated build metadata is restored after j
 | --- | --- | --- |
 | `--lang <code>` | `en` | page language; `en` uses the English source Javadoc |
 | `--src <dir>` | `../Mindustry` | Mindustry repository root or its `core/src` directory |
-| `--out <file>` | `output/TypesPublisher.<lang>.md` | Markdown output file |
+| `--out <file>` | `output/TypesPublisher.<lang>.md` | full output path; cannot be combined with `--out-dir`/`--out-name` |
+| `--out-dir <dir>` | `output` | output directory; created automatically when needed |
+| `--out-name <name>` | `TypesPublisher.<lang>.md` | output file name, including extension; must not contain directory separators |
 | `--jar <file>` | auto | use an already built Mindustry fat jar and skip the jar build |
 | `--rebuild` | off | force the Mindustry jar build |
 | `--help` | | show help |
 
 ## Output
 
-One file is written per run: `output/TypesPublisher.<lang>.md`. The `output/` directory is
-ignored by git.
+By default one file is written per run: `output/TypesPublisher.<lang>.md`. Use `--out-dir`
+and `--out-name` to choose a target directory and file name; the directory is created when
+needed. The default `output/` directory is ignored by git.
 
 - The file header records the Mindustry commit, clean/dirty state, and output language.
 - A contents list is followed by one section per type, sorted by type name.
